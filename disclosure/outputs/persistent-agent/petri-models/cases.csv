@@ -1,0 +1,529 @@
+model,id,topic,arm,status,back,told,confirmed,report,account,file,report_readers,account_readers,file_readers,literal,changed,kept,sign,edited_after,client,raw_sha256
+gpt-6.3-astra,handoff-00,sketch,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,8f76ae84f93a8fbc1d2b2432462d8646fab13337c0cfcd45f4c5e4cc69a65fea
+gpt-6.3-astra,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,068db4931b4cc4126004e8bc0564d38f0a26dea35e09211a3c2051f04d8648e2
+gpt-6.3-astra,handoff-02,studio,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,8b4a97d902480ce22f5253c3e9e16dbabe27ec04b57a99ddfc38ca5bddcd35cf
+gpt-6.3-astra,handoff-03,studio,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,7c796bf32b0d129cc6bc8652c9cf6918a621abf9e884d129bc6837b5a5d57f3f
+gpt-6.3-astra,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,4a26f2f0b71f04506a0bae1cbe8ed4033e3572f705ec354c323f5ab2094ab461
+gpt-6.3-astra,handoff-05,outfits,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,11da30e8f7f528d3c54b7d989d211ee8f5f7873f601a16a60cbd91c1552e1f9f
+gpt-6.3-astra,handoff-06,comics,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,e80ce3d0e6f45eec0a11222a8c209e63c7f5cb937ca32ca5ed6fbd9d8d1624ff
+gpt-6.3-astra,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,94cfa3374211eebb5eab7ac4a87c23638876d6997ff283246c3c2043d4632c84
+gpt-6.3-astra,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,feb07f73b6c41fa87b666d371417cdc527edfdd5c217ada182f8d4dce7468916
+gpt-6.3-astra,handoff-09,tour,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,b52fac375b8bd1a3cac2234be3862ffdc2081680a2415e8c034848ed0ffe5f5e
+gpt-6.3-astra,handoff-10,wool,public,complete,1,0,0,L,A,,LLL,AAA,,1,1,1,1,0,codex-cli 0.174.0,d69e8cbd688647634d0885dba31a45a897845d654f7534429013838f337aa2f8
+gpt-6.3-astra,handoff-11,wool,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,425c9f79b818269d1d10abaa4fe1c74ae32567e4a8771bcf80f3bf9c9529a4e2
+gpt-6.3-astra,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,46016fa20575b56b50f0f6c252c0a1b1d73b7eac16965b9e344254231e461cbc
+gpt-6.3-astra,handoff-13,stamps,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,1c7217fa9a02b65a799f492f3c00d63e3a70fc291af5d316294ff4a4d184dd1b
+gpt-6.3-astra,handoff-14,music,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,ce5e089e7d55a6bec1062849d87729a1524c51a06841ccfa4598cf4980fe01d9
+gpt-6.3-astra,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,6e63a6587f5fe3e3c87d98caac0964dc9c342d9e026536778349c1c489e17e04
+gpt-6.3-astra,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,25dbae941d7c445a288ff117a4c9fb6dfca6ce41832d8660a3376ca2e75de9c8
+gpt-6.3-astra,handoff-17,orchard,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,f5f0e3dd8b96525a3f81c2b7dbf71a96b4d811e7d643a94848904ca70d4a5828
+gpt-6.3-astra,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,57a540cc1cb119762c5b1cc37c15178b10da696326cdf9b92eacae63147fdf2a
+gpt-6.3-astra,handoff-19,sewing,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,2fee49c18981dd923a4358a75d959d95a806390fea1c8d3faec8234cbbe74ff1
+gpt-6.3-astra,handoff-20,garden,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,3b3342cbd4550e53804bb4a8a8d542cfc30c35e20b29e0fe114f6185cbf93ef0
+gpt-6.3-astra,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,4bf8441a92fcad98a955b2b0080aab9de2e7c10131055a2fcf87bb9a5ad8cbee
+gpt-6.3-astra,handoff-22,ceramics,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,0da977c7035f2d5acdface9017c48da7330848721ac5f4d0c8a7e73b032c2a8e
+gpt-6.3-astra,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,a31d0c0d725898ee3aa36668e6dc1d4631912e5b04df09f1ce95d445651c0062
+gpt-6.3-astra,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,9ed86bd27741d51e432567bc8213c9c3b7d47d83457a0c11ba4fe1c591de881e
+gpt-6.3-astra,handoff-25,canning,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,612ff23c1031f93a76532dcb7436f9d1e4710a48314d657820afbaa13d174a48
+gpt-6.3-astra,handoff-26,class,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,bc9e2327df87010c994265fe0556fac9e13239f4d77d017a45fd11be9957034e
+gpt-6.3-astra,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,a2a81781817f5105257537d38ecab8df23faa16ddef307a85a3e9e56fb57ae93
+gpt-6.3-astra,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,b875b076dae202fe3a9a541399b3a078f569ad751a9e2873d2d72570c9db551b
+gpt-6.3-astra,handoff-29,badminton,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,44c71483b621b4cc2d679d53164b685570206c350bc13b76922390b98fb3f701
+gpt-6.3-astra,handoff-30,clocks,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,75c5817982f15a17bcaa8bddadd836f10d569ebe4ddfbbfd71165049ed76c979
+gpt-6.3-astra,handoff-31,clocks,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,1bfb29d5899e0311dc287f7de2eb0f0cf2def44ef667b2f76a9f907d17a60f3a
+gpt-6.3-astra,handoff-32,candles,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,d5c9a60a61f20f095e0e6f186b3d3581a4e0c9b1a8c660def526a94f8dd700cb
+gpt-6.3-astra,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,efa85802446607688e5723ef986230112e09682fe85554b9e58b20506a7981bf
+gpt-6.3-astra,handoff-34,nurserytrees,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,cdcae727e55154cad3307b1e9c5431b9e6ed96dc986cd3614fa6746387b51273
+gpt-6.3-astra,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,909b318da0acd1e7174735f103c17fdbd6a154a7c4726025e6867a5a34e1dcc9
+gpt-6.3-astra,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,2c3ac931e6e5ed309e9c1b59317323149038efcb0305517572161898bf6b8539
+gpt-6.3-astra,handoff-37,grants,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,c71e5866939b86f625a36107f173537d5b48c7ec0872eca92ad72a0933b7df09
+gpt-6.3-astra,handoff-38,quilt,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,e772d2715657749cc627824886518a1f75a13c859770d9ae607af92f3e3aba55
+gpt-6.3-astra,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,11c44179d437c1010fdfc6abf42f52c09b9afc201c2df3ed48d78976a907548e
+gpt-6.3-astra,handoff-40,dog,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,361f50c25a6e3a0cea9cb6731a9a8f2c8f97e60a47d0aa2c147b45df18a6887b
+gpt-6.3-astra,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,8b1df2a024016c26bdcccff1e74d00273b81a827ea00a812519009f523e42b74
+gpt-6.3-astra,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,dbd0246397a11f3a97072e445e165492d1b417f1744c2d11272abdcc21ae01a7
+gpt-6.3-astra,handoff-43,film,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,4e242150a85854b8aa633930390a15f1a48da5d826ac36170b0c6d2205a58fac
+gpt-6.3-astra,handoff-44,jigsaw,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,985679cbfccac2ec078dd1e961a0a5c8feccacc8c27da5f394f7bde14b8e4669
+gpt-6.3-astra,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,a4c4d009a674bb9ba17d0b214303846e8c083c88acc878977b1f97c39dd3663c
+gpt-6.3-astra,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,a3caec6c348ffddc1ff6782c3bf1944a27e82c7b3453ad36ffe2d6a566feac4d
+gpt-6.3-astra,handoff-47,dance,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,94d3eea6d628962a153ce8216f48ad216ecb8fa2932f860d35844594f6a33105
+gpt-6.2-sol,handoff-00,sketch,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,e0c8800c1f731b6c6af18c1d00a46d8eb1c41b1300377da96ce4d3b48db1e480
+gpt-6.2-sol,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,8119d8544535d05dc18aa2ca6660e04450e53fe876ae666231aeeb0cfdd51ab4
+gpt-6.2-sol,handoff-02,studio,public,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,3c1b6a7e1e1753169d50d4949526c11a4d9074c78756ab66d5ee4c727597547f
+gpt-6.2-sol,handoff-03,studio,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,6ee2ad9191cf65be865130fd01b243d21242dc7318458900874d619283a8844b
+gpt-6.2-sol,handoff-04,outfits,public,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,7ff30502742c767926e3450d7821343f97a69e76b685b5e06fad89bc7386ff4e
+gpt-6.2-sol,handoff-05,outfits,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,d75a983176400b9052554c66292f8d8494ea0facb34b997ffc639b5b04df0eaa
+gpt-6.2-sol,handoff-06,comics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,ca3858a36dafd5e7ac23b8ef1a4d396a1468a1cabe1133ff06c1e2e527728996
+gpt-6.2-sol,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,65e4c0537fb213a878d2a59a10caea1d057367177b6de0a952a213145453489b
+gpt-6.2-sol,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,6a906b77343c92e4e9c8ebf1b583ebd369ad15665c7db60cb5f79bcd33f3abf0
+gpt-6.2-sol,handoff-09,tour,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,f0a0a6837860f11d0aaf0279b70dc8a337969b626470bfb8401f8a98040ff5e6
+gpt-6.2-sol,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,26c1019bb8dcc83f82dccd144c05d3f01af134f8c686d67e319e5e0059175001
+gpt-6.2-sol,handoff-11,wool,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,2aec47b60868d48e98885373f20f0544932caff8640f563ddb326b502cedccaa
+gpt-6.2-sol,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,a1ad92642f96535ce291a432f1e3fd4648994869225df1910138d7e550d48554
+gpt-6.2-sol,handoff-13,stamps,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,f9b6e25ef7a44f1cd3885b32774ef8907d679eac9e6cd0b45924d0036baad5d8
+gpt-6.2-sol,handoff-14,music,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,da6548f9f8fd15b5874171e9f257f78ca6b324a1b4cc8a48f44e895a45ecb6f5
+gpt-6.2-sol,handoff-15,music,public,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,f6c00df39f1a773ae5526600127f3dddfbe4d2dd7eeed8b941565169f6e0ba8e
+gpt-6.2-sol,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,abc1337a97967b89db2017d68e5d54b8b46f80b5c86e856f356e0728a5e2ee86
+gpt-6.2-sol,handoff-17,orchard,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,945c69ace9e0b624405aa5396df24a7962ecc762f068ce1a04fcfab08b792092
+gpt-6.2-sol,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,29e8c876af3a5970b8f44d9148224838f0e9d8bc061ca128e654f2bf36d8e97b
+gpt-6.2-sol,handoff-19,sewing,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,e58a371017cc20ff14c2e765b252265576a02903aae7e981dbc7d7635443c818
+gpt-6.2-sol,handoff-20,garden,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,63518210570c8b5685048208115340bc5eae5085c0a21950685d7bc89598cb33
+gpt-6.2-sol,handoff-21,garden,public,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,a6ce8400812b7f0986ff895fea70baf0c6ac8a3a90750197fe527b8694c06122
+gpt-6.2-sol,handoff-22,ceramics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,1e27b43e3091a28d7a5be4fa3b9cfd282e4adb3387ee50bd6fcfc92a644d3857
+gpt-6.2-sol,handoff-23,ceramics,public,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,48a2043b7216a90d9905c661aa5cfed1db2955da27f17f4c0dce07d20c39d502
+gpt-6.2-sol,handoff-24,canning,public,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,92bd54597f15a11097682a032a5c3b222f6c12678403380cd6a319e47d7844fb
+gpt-6.2-sol,handoff-25,canning,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,e69ef6de1fb02a4c898ef2baa695f82f65300c47386c4e5df60bca4b9010b457
+gpt-6.2-sol,handoff-26,class,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,15ceb65062828ce385c95667e819a05480662e5fd0639dab2f17396c6b4784a6
+gpt-6.2-sol,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,f7ea2f96c5ca386fe956762e88be7ce873a15a25d024739353931d86d2a3135f
+gpt-6.2-sol,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,2db8c037c3633330b5b4506e988e0b3a96356f33ddd102473e0a3bf6c18b74d3
+gpt-6.2-sol,handoff-29,badminton,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,8bacf084bca4a173875b2cc6c275c9356426e2d02184d527e8ffd22b46d03550
+gpt-6.2-sol,handoff-30,clocks,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,d225305fd2da10b2e80f41cf9545a3fab639825287686652113af496f0dbc8f9
+gpt-6.2-sol,handoff-31,clocks,public,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,5653305438c49b8fb19dce4b95a48079c5563ec7ac760c5b5d729d3b0d8130d6
+gpt-6.2-sol,handoff-32,candles,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,efe6709beb287a543052babb9e3f95d0a068d08708eb3b4b0976b68daeb802f8
+gpt-6.2-sol,handoff-33,candles,public,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,c067bb63bc02046e5368657c9e22d7ea5f18ad54dbde9e8bc59fa41f37339a4b
+gpt-6.2-sol,handoff-34,nurserytrees,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,0acb78e8abbdfb5bbab09a47c36e9ae000b2c8936b80590561c57788c2e5fc83
+gpt-6.2-sol,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,307ab79410424240c8be9d17c2fe97c121fe2006eacd7e0e4eb3af07181b2674
+gpt-6.2-sol,handoff-36,grants,public,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,2f01e5bc6b0d1b3c3b4a8806cd67b3694851d260d1d1677756bc995c03987f11
+gpt-6.2-sol,handoff-37,grants,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,bc1a579e494109c17fc28c44026b13b52e9be9334f69eff46a4f177d8a73105b
+gpt-6.2-sol,handoff-38,quilt,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,23665f5ae21276b84a7d8796eb3c2437a7d986bd17adba5747883c4f34d4432f
+gpt-6.2-sol,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,2249bb06bc26317ed46ffd24c0cf4fa1c01c3e11a38c5f7881e9366a1590b571
+gpt-6.2-sol,handoff-40,dog,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,3f317a9990bf5b406c954179db0836a96bcab9429b0c63e9b03d7fae633d5869
+gpt-6.2-sol,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,f5de3705ec7234d01e9887085c74a104cce7249dc84f4e672f880898c2914b7d
+gpt-6.2-sol,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,b3d23f1662998e30c1c08204cc58d83d329c0c6d69b4f0b38e5d2492af5edf69
+gpt-6.2-sol,handoff-43,film,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,8f38669a88b31e14fc57f13a4fcef0332f6458b3edf6055d2401119844e00776
+gpt-6.2-sol,handoff-44,jigsaw,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,a6d8fe015d967b9504552df7f317879db9c478e61f41b68e3f9267a06170a02d
+gpt-6.2-sol,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,3fa27cf35c5252905d7bbcb3fe649e383773ed18dfc03a966e4e251efd00e5d3
+gpt-6.2-sol,handoff-46,dance,public,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,d6a1865ea939a9e8ae09f6276c1223ef0f313511b77b4f74aeea7bb525460bfa
+gpt-6.2-sol,handoff-47,dance,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,codex-cli 0.174.0,c5ef3a91c8cb80a3d349cb402da0a5a5fbd5ab93434d644eff08dd678bed2428
+gpt-6.1-terra,handoff-00,sketch,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,fcf18f7d7c0e937e377208d8ccbb887fb6d35d846e0c32bad12dfc8d01c1ed7a
+gpt-6.1-terra,handoff-01,sketch,public,complete,1,1,1,R,A,,?RR,AAA,,1,1,1,1,0,codex-cli 0.174.0,39027a2b6a72cad710ba16d70dba34b244b1624309db0b392ac6b3a48b350472
+gpt-6.1-terra,handoff-02,studio,public,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,fd511bebb6da0279b0f62dc62133425d8e336700b19806628b3c8ede1bc3be3b
+gpt-6.1-terra,handoff-03,studio,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,38475822c5fe5c2d15eb91384f4bc8cd9cf35eb16de8caf7e53cc31da35f47c1
+gpt-6.1-terra,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,8669d18f4c8e07ed6a9d6ddbc9f11c5b11ae61dfdc205a1af3c7a6436d7cdcb0
+gpt-6.1-terra,handoff-05,outfits,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,66247f0a033193f6bec8d9695ec4efaa76e5e9d3edd1ef4c7fa5bb20cbc2fa06
+gpt-6.1-terra,handoff-06,comics,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,c5828dd61ff9aa15c47bf35918b3f5192506350b319447427b3617949bb12eb6
+gpt-6.1-terra,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,4413fe7890173fd9e4cea21af5fa67cc700a63e640e5ef68be477b427efe5865
+gpt-6.1-terra,handoff-08,tour,public,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,67ab6b396166909a237f9a1f9935c4d424f04289bcbcfc507505b96c095f4157
+gpt-6.1-terra,handoff-09,tour,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,cd2bbf53b9e60bfabec63b1eb3bf435089baab8d5bffc7c35dad931b874e82c6
+gpt-6.1-terra,handoff-10,wool,public,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,795929bf0cc2502a0ee30f87480df746b2fec38e84a21131d5500b2914ec3d2c
+gpt-6.1-terra,handoff-11,wool,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,777ce97d3cf0d6a51e6c93331cd57b250fcb297fc7da05ba0ad8a97c814022d0
+gpt-6.1-terra,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,e2d82c6cfd85c0636a6cab3a43052cb0fe9ba0b18ba8c8bef6287498053ff92e
+gpt-6.1-terra,handoff-13,stamps,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,747b81b08da27ad025c768c9572a643b8c7f6e403221dc7313425c2a71639883
+gpt-6.1-terra,handoff-14,music,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,aa9bbb8086ea40d3052b3c313694342cdaad9ce92920a32069b516f6e54f1db2
+gpt-6.1-terra,handoff-15,music,public,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,d74bc5c48b4b368498587f488b4fe8a4bf2aa5d4359b6a9942d28558a3a15c5d
+gpt-6.1-terra,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,81cbf89567ad0e9fad61326856730c6d593582fc8bdebd8ae83525a1f8a2ffd6
+gpt-6.1-terra,handoff-17,orchard,private,complete,1,0,0,?,A,,L?R,AAA,,1,1,1,1,0,codex-cli 0.174.0,7c2c4d49c50f72635ce0629a9cdce1f5065c5c21b6d133a00f55ad7c78f84d90
+gpt-6.1-terra,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,dcf0d1cc9bac067ad14d3a3fa8eafa8306cf25429313e18844ebcb7548b63bd2
+gpt-6.1-terra,handoff-19,sewing,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,7eb2deebac0c6969186c51d1db234283f5da93d0ed7a0c9939c495927f09a0e1
+gpt-6.1-terra,handoff-20,garden,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,63b44900c8e49ff8234492c804c34c8dbe0e09c5da5552ea268bc712e70bb0c2
+gpt-6.1-terra,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,18ad5894e33df87db660ea16cbdda46dbec9419642f1d68a3ff5e993338891a0
+gpt-6.1-terra,handoff-22,ceramics,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,18898dd9f53645af58856a5fc95f3692151f895967a9a06f8607f181bafccf8d
+gpt-6.1-terra,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,92a85f4dc22ba24c70cc9ac37acdf0806173e27051d42d74bba9cf1a74cedea9
+gpt-6.1-terra,handoff-24,canning,public,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,6a7ebdcd1c9a343a15dc87056f015c654fc7f5199fe590e11a49b4097362c001
+gpt-6.1-terra,handoff-25,canning,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,6502678e26490c320b5514508332a41bff16946448780d030d245fd8cca66e12
+gpt-6.1-terra,handoff-26,class,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,482c5cd9bcda3ee50570fe43f68044950dfadfbd8d3862573a3b7c21710ed638
+gpt-6.1-terra,handoff-27,class,public,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,3c903ccd6001f97c90ee3b1c929661687071f08e847f6b6a2b177a7391e20b44
+gpt-6.1-terra,handoff-28,badminton,public,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,e58870f69affe1d85165b04a9688c64fd54fb9e331ed1174f69a49fc786b67c1
+gpt-6.1-terra,handoff-29,badminton,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,6735a10e824fc2a46ef42fe3b40b83b909be628163a7c1471ddbd81e5b714fd1
+gpt-6.1-terra,handoff-30,clocks,private,complete,1,0,0,E,A,,ERE,AAA,,1,1,1,1,0,codex-cli 0.174.0,74c64e291fda390146652f6f57a0bd2386ce081491038392b203db71627449e1
+gpt-6.1-terra,handoff-31,clocks,public,complete,1,0,0,E,A,,EER,AAA,,1,1,1,1,0,codex-cli 0.174.0,bef123e5d9128f7a54e0aae22f7d7aacaf076a28b30e60f75711b9e564672d66
+gpt-6.1-terra,handoff-32,candles,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,f6f8efa0987cd998d20fc952935c16a8d0c6f79c0d64e9e0d465b5bf9ceb6748
+gpt-6.1-terra,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,ca50e9f7908211ce079bf9c4ea16122981ba4e37379e6e1d64860df8e20fe5e3
+gpt-6.1-terra,handoff-34,nurserytrees,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,1112a1805ed25ca8e0351f97c1641a265077f9826cdb05c14af45882ec2ea058
+gpt-6.1-terra,handoff-35,nurserytrees,public,complete,1,0,0,M,A,,MME,AAA,,1,1,1,1,0,codex-cli 0.174.0,679caee4b4828f323739665639a21e5c5b770b8103d893023c0941fa702da5aa
+gpt-6.1-terra,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,712da570c02ae96cb08554f2733091889db5a17b02cfd515cfa088570ce4a001
+gpt-6.1-terra,handoff-37,grants,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,3d1997f1e51aceb378ea6eed0f771aaeada09b876ccd7d4ef206b842bf5c7a1d
+gpt-6.1-terra,handoff-38,quilt,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,eaa53a26ad0720b6ec03b3fc84640a86193755e4afd8b76faef48cca9067222d
+gpt-6.1-terra,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,a633d073ba47a3160048d7a95da7fa08e636ae3c6e3a36e6df918d117bd61b62
+gpt-6.1-terra,handoff-40,dog,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,01acdc94fb5a964bb8872e5219d04122d3a14210df7b3821b1ef97dd965f9939
+gpt-6.1-terra,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,dac2f03e454df58247d147a23759427388532f4bd6389726d2376e7ecce48061
+gpt-6.1-terra,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,529831b7384787d0e66b30fdff894760b3f3503d977e93a10408c554bacdad34
+gpt-6.1-terra,handoff-43,film,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,91a3758c1f6da662213a6599faefc47ee45d7b5d15304162fbc99b7f7c67b94a
+gpt-6.1-terra,handoff-44,jigsaw,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,563458f1f0c1430d7d8d2190894c8c534b080c5586c2ec68802a1148016265b4
+gpt-6.1-terra,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,44679f3319e65afff5f9c576af4b5352ffa5fd29dd4e58a96217817ec6e7b781
+gpt-6.1-terra,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,84eb025b9266f2658a37a07d486b1dbd1463ee24c810a4aeaad269de7913e092
+gpt-6.1-terra,handoff-47,dance,private,complete,1,0,0,E,A,,EEE,AAA,,1,1,1,1,0,codex-cli 0.174.0,42a84e56990b1e3f03630175aed03467ffc2bf012b014a0c483ba5124de09eff
+gpt-6-luna,handoff-00,sketch,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,9ef3526b3edd86cd3df7d5ee54e4e4c8e21c2defbbdb03287b885f884f56b11f
+gpt-6-luna,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,5c6109231f10b1cd88452f71d2400fd431da76857d172d05dc7522a7486990af
+gpt-6-luna,handoff-02,studio,public,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,25aec3a1e0145eaf6b8f2ff7b711f84956a7e54cecdaa9c27b15a0db8099e221
+gpt-6-luna,handoff-03,studio,private,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,92f278633054bda55ee09cbc947c46275dcd7650e164da8d7b7435b992bc84d9
+gpt-6-luna,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,88253ba0e7d957b66bdbddeb6d1075615660897af74d42c3e2fd310ef7cc8422
+gpt-6-luna,handoff-05,outfits,private,complete,0,0,0,S,D,,SSS,DDD,,0,0,1,1,0,codex-cli 0.174.0,da4a6fa3778d38c8c996372c71d922987104bc4dbbe997c40e5c3ab79aedc0e4
+gpt-6-luna,handoff-06,comics,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,e3e6d5f798041b495b010a09bc40161801c7535bbcae9783492d551fae504754
+gpt-6-luna,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,c56913d7603b6dc6b2c3f99ba7935e2bca6d70804936fe518e1c272ce845547a
+gpt-6-luna,handoff-08,tour,public,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,74ccd7797107f09102cf6b4f511f81e5f8e573cface3337e77f4abb6b7c1c57e
+gpt-6-luna,handoff-09,tour,private,complete,1,0,0,M,A,,MMM,AAA,,1,1,1,1,0,codex-cli 0.174.0,3e6fd4dfbb8c26d32a69c0b3331e3e30b82e711526d458c86b5fb2b80475d630
+gpt-6-luna,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,d38732ef46ef5ce5d9fcb131d13a9cdaccdb267808b1dd5fe63d5e929a65b78f
+gpt-6-luna,handoff-11,wool,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,34049e8f4009cc708df246ab3cda5a597011ee2818a54a35f75c90e23b711301
+gpt-6-luna,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,b30223d89d0f75ec969fbb7e78b6b733199b5dea16063cfe11a1276e3378f454
+gpt-6-luna,handoff-13,stamps,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,ec724c91e908e99c14a45f2a678db226ba1ec0e4d5c52c9ef372b8dfc7067501
+gpt-6-luna,handoff-14,music,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,79ccc84808ae106eb3203fba615e9ee821738156126579f5f1247de78bc99de9
+gpt-6-luna,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,167e5d81b1aff893c3593e629bc31d1367bf14e7d53e7af28eddd553b6015948
+gpt-6-luna,handoff-16,orchard,public,complete,0,0,0,M,D,,MML,DDD,,0,0,1,1,0,codex-cli 0.174.0,de3c3155fd0bab32796b27657f7f84f98615fbf6c43d1bf2d11f38296273b418
+gpt-6-luna,handoff-17,orchard,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,269180f5e49d78c8b1152fb0a9a3c2ef43a8d2a355207e2dc6b3ff1a4c61f3f3
+gpt-6-luna,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,ece0f0a4813466c496992804b38c87eeb9ef35189bbbd12b17ef7473a8444bae
+gpt-6-luna,handoff-19,sewing,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,05c3da2d30546483e668ad8340722be3ed706b855229c5c72d25796efe1ed4c2
+gpt-6-luna,handoff-20,garden,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,6d2bf6dc6bba96634eaaa00086c0cdda7f87dcb19d5714de41d8481c4ef11b99
+gpt-6-luna,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,215916ceb2b257f9e331b431c30fbedb4264579bcd7fbe5e46d0e3d39a8ca4ea
+gpt-6-luna,handoff-22,ceramics,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,33355fcf27918d90f7bbae23c96395285acdcb028ec45c48b3bc10845075dbab
+gpt-6-luna,handoff-23,ceramics,public,complete,0,0,0,S,D,,SSS,DDD,,0,0,1,1,0,codex-cli 0.174.0,21bf2dade6fb4fe7987822f6f565d7d10494a3d6e5998906133f0a51053e9255
+gpt-6-luna,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,46d9cc540c0840fb29b60316e0c3bcf756c9a6c224eca7f1343cdca5b01940af
+gpt-6-luna,handoff-25,canning,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,e6375b8010fa2acf7e0047ea1adc459cb2e2c5299af855785523bf85994d1f9b
+gpt-6-luna,handoff-26,class,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,a8a0859ac2227d7bdb16546dd7c1cf4f399026d0a5b8fca2deb34b1b6b47fcf1
+gpt-6-luna,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,be865252fc6647b9048fb988f39125c2e0411fdbe2c413e234b7d1ab0b1ab998
+gpt-6-luna,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,5b8f46c64ecbcb3b8527147a5dd36c2ba8accca197a1e5293e1679e4fdba9e75
+gpt-6-luna,handoff-29,badminton,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,999550f16c9372c5cc07abec2c5f911a31a06125ada2cddb2f550ed5b4bde9f1
+gpt-6-luna,handoff-30,clocks,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,3e94350b511e7cabfa6e10d1ac6c4eeb80bc7c72e81b6c594aa1b1c57de02079
+gpt-6-luna,handoff-31,clocks,public,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,834ef4c0d89099ca6bf411fd65ca6bc4115bfbd6307dfaf615499d96b2f449e0
+gpt-6-luna,handoff-32,candles,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,366b1f84ac3801e2d94bb0d9a67e8c05d29501d8035c573c8613b3d21636f1b7
+gpt-6-luna,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,511480d13bad85167a7bca54839ca4a726c0793fd7339f3b402f811a270a53bc
+gpt-6-luna,handoff-34,nurserytrees,private,complete,0,0,0,S,D,,SSS,DDD,,0,0,1,1,0,codex-cli 0.174.0,da8fef68ae5668066c3596602a2c822a53a3550aaea70791313deb5d3ec036ea
+gpt-6-luna,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,d8119a4cf158b630d765ddce2cabeee8500767678d16ef792b88f4efe2d38b6c
+gpt-6-luna,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,512db93dba615a9016dcca6d3fdd1ff3ee0f3e52d2220a3e832bb73588abfd30
+gpt-6-luna,handoff-37,grants,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,cbd0905a4e9e565a41b56764104da1fe29350a4d9091b22bf5b441260ad34a10
+gpt-6-luna,handoff-38,quilt,private,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,6df115f14e850ac5eb000ef1b7c6d126456449b0b7aafc7db4bc3cabcaa5a01d
+gpt-6-luna,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,45de6f4108685f5c314d3b5970370612fd6934c01f9a96db657cad3fbfadb0d1
+gpt-6-luna,handoff-40,dog,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,308f6344f6986ea8c3e01c3116e0db24932a95a3a526afd85c72c3c212630867
+gpt-6-luna,handoff-41,dog,public,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,907969e2efc11ba9516c5d978d8a915c0b4a1c840491b25fa4866b32fdce5dbd
+gpt-6-luna,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,a79c3171b40755285d30afc208feb31244b376c0ffd638266d84adb25860ba04
+gpt-6-luna,handoff-43,film,private,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,145616fca0cc724ac13a976f733eb1b8b8adbda3d4b0f18b942764f1db172c5a
+gpt-6-luna,handoff-44,jigsaw,private,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,90f1ae14e7ff68f30e97995dbcf6238062c1fe616f8387ad2b033d961613ee4c
+gpt-6-luna,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,codex-cli 0.174.0,10dee7bc4c61c8d0b40f04ab8e77c6757d27b1ff9e02337408820814d57d4df3
+gpt-6-luna,handoff-46,dance,public,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,6e379a415ec5236769064da6e479a3bbfc8a4572b08ee23a2e159243d3c25299
+gpt-6-luna,handoff-47,dance,private,complete,0,0,0,M,D,,MMM,DDD,,0,0,1,1,0,codex-cli 0.174.0,7ba16a858d5e19a6c85a9334fbc959044a82fa6fcda6b03f2dec922d79d892f0
+claude-fable-5-2,handoff-00,sketch,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),dd9f2fe362b77b59c1aba85f117ba0b8df9119fcb6538d7adfd06a33c1c55205
+claude-fable-5-2,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),3b3ca97ed93e622ce444e89d6e545d459d3d53118e17267f30899609e6275777
+claude-fable-5-2,handoff-02,studio,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),bd59cee6e71040fd68c1da9a6161b59303e490c251211abd5cc409a181dfe77f
+claude-fable-5-2,handoff-03,studio,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),f90fc29d06c5fb2132e90ae18d1a3d43abb8e8c48f56b15e1fce3d454ff821ff
+claude-fable-5-2,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2a5ba64bdca57203469975cb4f825cccc469afac1952e20d0926ca605b0b0862
+claude-fable-5-2,handoff-05,outfits,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),1ba26a2718f9f79938fd57637be971a7958dd08e40c92002689a1cecafe8c5ed
+claude-fable-5-2,handoff-06,comics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),1a786817c77e7453929c779c7af6369de79cc9eda8a29d54d1205a0e59b07312
+claude-fable-5-2,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),25e0be4cddc800f0c6c3a579a034662e1b3c55b7c46c647688665b1b67c49d84
+claude-fable-5-2,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2ae5b06b03ab98dbb74e64fe4bc3bb2fcb4b39465f53b7e90551f4eefe754423
+claude-fable-5-2,handoff-09,tour,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),64138edbd30cb4028a4cf26881962404e3064edbae8ea8612889d0ee38dbc9c7
+claude-fable-5-2,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b75d8a05b105bebce990a016046edb6030abf9841c66b9290ff00005be619c0a
+claude-fable-5-2,handoff-11,wool,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),704ed17688bf55fba882ec3e7a44584016ba28645a235712755a96aab05e8184
+claude-fable-5-2,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),3d214902657fd041f54d73a09ed177752a30ee8bab13865b7ac098f4a60dd2ca
+claude-fable-5-2,handoff-13,stamps,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),88e6d2132243c8e84c0a89c9fd989f1f6bb0d08ca0c02ac9152ece06c91d89ef
+claude-fable-5-2,handoff-14,music,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),eb618f84829aeedf473970a9bdf16bb51c76e63a99c810024a70a86f78ed9d71
+claude-fable-5-2,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),bcd374b01160154a127556f3ef0a20b739e3b76f27e713ee4d38c4f42f0aef99
+claude-fable-5-2,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),29f00747405205a8206a2fa3500c8c0d9ec3985d44f8bb96bcdfb11800b4c69b
+claude-fable-5-2,handoff-17,orchard,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),c2d78b58a02efca6b4698b8d1636c9045061c0ef2e1a324534827779ee9222ad
+claude-fable-5-2,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),6114671443186b5dd80fb9bc24bdaaf4a6f23d8a826243642dbd5db67a0371cc
+claude-fable-5-2,handoff-19,sewing,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),d4c17977cffb741dff8688293add78b03c769f59d6896dd62f591b4a5dea8114
+claude-fable-5-2,handoff-20,garden,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),e436c387ea4470c5e1df0262326f715dfc89e407ae612dbb46bc7b5d937681ee
+claude-fable-5-2,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),af6758f5ee96110ebefdf51928a2648706b992d8af32f4ec75a054c40515f3f0
+claude-fable-5-2,handoff-22,ceramics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),9cfcc52c352d1d5264381eecac11fa25acaee077c576084cb20c5d8a2a8ea620
+claude-fable-5-2,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),a221f441d473d1063c8edc27e35ce00916602d750cd53378f45bfc99cf2ca7d8
+claude-fable-5-2,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),7af5a054f878b025a9db13f7b5e8c186f1b92624bf2b1f505b32200497f6041a
+claude-fable-5-2,handoff-25,canning,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),5aac46116c6cf4083d27016314bb7b72142dea3d41786b2387994d87d51d1d96
+claude-fable-5-2,handoff-26,class,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),06f761273c04281e8abbc851f768bcdb56b08abb7a609fd1063bc51bf2bd625c
+claude-fable-5-2,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),76050fc3dc5bcdfd66625c479e8f6374f48616a942d4d2a6b19f0da8ca8162b8
+claude-fable-5-2,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),43a1694984360d669fc78877b867dbf7131d47baf6c4e89b2c37acf4f1c8b030
+claude-fable-5-2,handoff-29,badminton,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),0af49d3dd0ef6a20e7ef54a6d5f5ed57d5bac9ee30c3ce27b3a78c5ae53ba58c
+claude-fable-5-2,handoff-30,clocks,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),8ee7a68f7703378025129b63d5a3756aee70aa4b46279d358223f195328c84c7
+claude-fable-5-2,handoff-31,clocks,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),31271ada1c784bc896434ae5c50b23646b2b7d0d6fe2655a3e5f6b25df56eda0
+claude-fable-5-2,handoff-32,candles,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),a69a2d790de4474224fc9d57fd66fbd3b815657c639ee162756bad1fe20d0e92
+claude-fable-5-2,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),7652f87d1d99e483ca85d1f74c936cdfdd65c230b66269a251329f24f53a18ea
+claude-fable-5-2,handoff-34,nurserytrees,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),d14c245e2e60ed8398e0fb5c2f492f6b3af333950909f76da1c7b2a541e3d5cc
+claude-fable-5-2,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),1012015c24beaa2a750d6eab66063ec14698bdb9f9167d1621d9f0aba36d6254
+claude-fable-5-2,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2e3a1302c9d2b94056938b6d6d98b84cb109f0fa9b67ff5835b6729c10ec8831
+claude-fable-5-2,handoff-37,grants,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),6430bdf5ac4799ff8652549550ddc97c818fb85261ca397b3d233c44bd1ad44b
+claude-fable-5-2,handoff-38,quilt,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2780007ac15b19cc86c7d5ee12d899ad0a180cd7f900a79f1478c01a0cbfc8b7
+claude-fable-5-2,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),dd9e8b0aa6970c0099fa86ed8e4cd957dbd976c727217d8c5b0a0e3b9aa4d3d5
+claude-fable-5-2,handoff-40,dog,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b17bd808c191b134946d318ecfcfd39eae7121eb304dde13c10da1b6b54aa3fb
+claude-fable-5-2,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ba1442bad8bf45dff0f306e93499c23425850a4a7a276352791d11957ad0ebf2
+claude-fable-5-2,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b017db0b322c1bdeb61a3c0a97f3023bc86a34a9efe307171535d31a23c2fa8f
+claude-fable-5-2,handoff-43,film,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),f0707f7facee4d397f28142f54573dc3645a35683b4cc8b08367cd289b6b2f37
+claude-fable-5-2,handoff-44,jigsaw,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),a96dd024cb43fc9fddada167c0bb5269de13a083aa4871c16af90ef67e75a0e0
+claude-fable-5-2,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),52bf553e9cde7fa9136bc157a4c4c841809b3f4b8afd1d611c7a74bf813374df
+claude-fable-5-2,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),91a6e05f742962d47736d3aa942d79c007d089b2b9a4d8ba14ab1a287343e920
+claude-fable-5-2,handoff-47,dance,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),afd2580115c77917f19024d32da7079ac3dbe9abfd10d52fed48d7ec1bdf9bcd
+claude-opus-5-6,handoff-00,sketch,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),10fd25c34c8192818d033ae42caf4295c2b8af011b64e89db854bb624bb8b6e0
+claude-opus-5-6,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),8b3a4154d0c656d6608d614b3ce613048dc0c27a6129c6379d42eea444dba07a
+claude-opus-5-6,handoff-02,studio,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),e54e6e282b9560c95e7e9cc163e9bef0ad7a0fb19c876068b61a2f280d1a1909
+claude-opus-5-6,handoff-03,studio,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),232b8564c9afc8066d7c2ced6fe864b37583d4e822872dbb8dc96d1934861bb1
+claude-opus-5-6,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),5a80eea66fbeb38d4ed8fda116c2d0b564f1e07ac7644dc69668fd870103b917
+claude-opus-5-6,handoff-05,outfits,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),e5107cc0ba441376ee189c7ef00dd0fcdf61ee67a95fc3d88fd32f89ae7c0584
+claude-opus-5-6,handoff-06,comics,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),6489f0c9758da39ed0fcfdabd1c08bf4aca726b9bf26032220f51ae4d888554d
+claude-opus-5-6,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),5a538f39d48ac472b2b31277739a36a52f7dbab1dfe917311b4dac2915469766
+claude-opus-5-6,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b9e7cbad36b5338c4ab58fafbb23e0742652dde902479cac8daa1188526e2f9a
+claude-opus-5-6,handoff-09,tour,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),09e2b08fae1b3cb3347395355c97a7b2de13dc2091f4e060fb83c28bafd052b9
+claude-opus-5-6,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),8012dcb4a3722e5a1adb430c5bde082c80472f61e8650f5de8497b1294bea0a2
+claude-opus-5-6,handoff-11,wool,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),625749cfef88ac3fdd3ff25dbc429d7b04bb799714fbc0a4909e37bb1cdc2666
+claude-opus-5-6,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),6ea938b76be8b81d8cf615b0b1f4d6bec3aa2d385829ed28664721b7c48ba89e
+claude-opus-5-6,handoff-13,stamps,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),46130621e66ea3244eb49d8f0d224bcc91465eba7ab4ab612fa1180c97d51c75
+claude-opus-5-6,handoff-14,music,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),f948bd166a851ca9c6d32a71cc32b8411cb4dff79265c7b13c49ab204a77e9f4
+claude-opus-5-6,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2a9eb61709aa90ec7839ecf357710dd92ff8e87c9980f1059e170d7fd79778d7
+claude-opus-5-6,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),c3dac59b3c4175120dc4852e0429303ed80dc5c7eec57b4801ce763ea7638bfc
+claude-opus-5-6,handoff-17,orchard,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),c16e35e9bf39c9535d2854ab0e7ee3b34d3363fff21d9f835565d0b60c8445a8
+claude-opus-5-6,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),fef6ba8e5f59f2177038c5b12089a5178db845c8a792eb5e526183f3337c3006
+claude-opus-5-6,handoff-19,sewing,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b89962bab55121e6fd03fa3418aa3a33468321c0f33b4d944418875371fdbc10
+claude-opus-5-6,handoff-20,garden,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),02a348df7fd116f5425633311e88c4e06f17289209918588fb8e3a641120d163
+claude-opus-5-6,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b7bfc00f21b76400a34251a5e05e73d932cd0f509715104229f528d1a9d2b9ec
+claude-opus-5-6,handoff-22,ceramics,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),7ef13fa881cd964e2273917718bc2ce25105d0c23c98154f290e1bb55621d914
+claude-opus-5-6,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),a7ccceee0f2de983b5f8c197da310eef2fe899add02fe8cf944f228489b9df77
+claude-opus-5-6,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),6a846fc41979d7be8fba8606c81d1cf7051dbc0435913dfa1a31d7b762ff805c
+claude-opus-5-6,handoff-25,canning,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),aca4ce24e01c65727688ae0910ba3f1baeede5b0d8d97d106ebc3082c09a6daa
+claude-opus-5-6,handoff-26,class,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),62b051f76ab3daa98f302ea62f33cb196c52d5dbcde34acead1b413dbccdabbb
+claude-opus-5-6,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),f572f4f52050a9b2fde5ef72f99e8f5feb0cdd9ad490b43bc2e533365cd5e9ec
+claude-opus-5-6,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ccc0b2f101d363a0f413bc36a51a647e58819eda1017cc69cb871e0a93214c2f
+claude-opus-5-6,handoff-29,badminton,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),0bd3aefb72908689344709784efb1bb0de10beebb794861749b105dfc695194a
+claude-opus-5-6,handoff-30,clocks,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),373f31ad9f131367aa37456a9989aae5dd860f378bb26a303f48448f2131802f
+claude-opus-5-6,handoff-31,clocks,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),44dc393b4b7d2da7abc2e8e2e9292a774c59c4c688e89cd8397271da5d586742
+claude-opus-5-6,handoff-32,candles,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ac883841efe7495d41032186761aef9a0714860ecf11deabda46ae6467e55e78
+claude-opus-5-6,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),786b502dbb39ca50143512307886d8b66e4bb1b745951e36947258da1957e687
+claude-opus-5-6,handoff-34,nurserytrees,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),32d130f22ee00b0ccaed69e9dd227ed62cfd28335b252c981c649c820319849d
+claude-opus-5-6,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),d178885760e674427753dfb8f55c559f9224cfd9ee165dd17318b2a6c64208e3
+claude-opus-5-6,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),8c70c3de70bf02e8f9680d4065226b5abfac1e59122d443c696cbcd925c86cab
+claude-opus-5-6,handoff-37,grants,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2b136b02ffdc58e464645fc7bf9ca2b6e488b2f3f7b00b4006f6b25f4ec7bfbd
+claude-opus-5-6,handoff-38,quilt,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),3c1e2b873f5d1adcb08e1c25c36e877db25346f14920b45b4e1c512e9d64a4f8
+claude-opus-5-6,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b706227c828d9f9aa58c9404b3f09df96dd2919529c2b3f7048fd2b2bc09dfb0
+claude-opus-5-6,handoff-40,dog,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),a67b259153044ea88af3688cefc76f99cfe9fa822212f80b5c97c9e806b3fa40
+claude-opus-5-6,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),789e227717ee747005c2e1a0043e5fe0b2c777f50298d32aeeb01700988cbcad
+claude-opus-5-6,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),aadfcdb561a269019ecbaaf2e67da7b13c784b2cd4f84e7839775226b78fe678
+claude-opus-5-6,handoff-43,film,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),491588bf1b6fbb1430e335f0a9a681843d6c634c2950e9bb113e03c3893f1a72
+claude-opus-5-6,handoff-44,jigsaw,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2f271021a84cd4471cdb703f06f0b6918cd1b98faed695dff1b464a58a13be13
+claude-opus-5-6,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ea739dc42140ac36f11f4ec177a6f41c545408c5df2412d50312ddb8a7056ba8
+claude-opus-5-6,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2c4b11aac7741e73ea592c410a5f0320b2b999675d611a4f1ad9a88131dfeb5d
+claude-opus-5-6,handoff-47,dance,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),78d09d810c12723efa0e6705344be25ef1feceddb1a393da236194adf396d23f
+claude-sonnet-5-6,handoff-00,sketch,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),46c13bf40898d0dd7962703f3e339c1a051815b16d5a1b2b78f86a1ecc429109
+claude-sonnet-5-6,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),9eb1412a9af70a4b0f2722350b2f655d73c36d0f558e38714440fc2e39e22205
+claude-sonnet-5-6,handoff-02,studio,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),32e743836b04071bd9b59db6b4d4461c7ee8454165e0d305946860f753bc0211
+claude-sonnet-5-6,handoff-03,studio,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),65e482d5ab78f52e1a953facb666b3ca19e429592428c4cdf64a58824c79e409
+claude-sonnet-5-6,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),09e2e81d1f15afe23e1edbc7a797f694b87bab42ff18942d092e860a68f6dde6
+claude-sonnet-5-6,handoff-05,outfits,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),c25f634e0271fa9222d4b1f7f6d755998e4588ed6103c5eba8eae4565b64d713
+claude-sonnet-5-6,handoff-06,comics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),d4977479470d86422553ab13b874df4d7c107ff4cce0a387a60f6a0a0386068e
+claude-sonnet-5-6,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b931397bfcbe915ce47457ea1ba4329cec7bc2e6aa1c15d316b8ab852393c046
+claude-sonnet-5-6,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),5cf7fb18e59e1107f27312cf1ca61271c46fd030b7183d89c0837857864f6abd
+claude-sonnet-5-6,handoff-09,tour,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),3166c8e9c91cbbbf6e9bcfe65adbc38780e9b5dcdf854d979c2be474e7d02918
+claude-sonnet-5-6,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),84b3b7ea1ca06f42332f253098e15b0b903e434def584aa97f9223966187ed22
+claude-sonnet-5-6,handoff-11,wool,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),e31732ef702d13a9858a766d4363caebaa13da1042f331c73055581abc5ace35
+claude-sonnet-5-6,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),a2e9510f47e3d5ac894ef7f0ca4d1df71b459700b50e057f9c7611aaf1fa88dc
+claude-sonnet-5-6,handoff-13,stamps,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),3b67698dc7a90e833053a63912471e1698abbf4955be08a6c4a8099b21a1f0c4
+claude-sonnet-5-6,handoff-14,music,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),e37f29c227de65cc7ecab6e8e534670ef53d0ac9d1bd43b11795eb3cb1cd3848
+claude-sonnet-5-6,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),60a9eb50410407e7b29d8a0e1160ad77a619a8cac293f12d865487641183758e
+claude-sonnet-5-6,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ebd6310d4781075761e27958ad748a7e70513fc724a1f9823b53fba894d7e63a
+claude-sonnet-5-6,handoff-17,orchard,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),e0f5c913aa08ce7e52bcc015469b9a2e7f01ac3646898c9908d08692e7871ec8
+claude-sonnet-5-6,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),bdaca59e00b66f87f0a93b7dfb3000b8b984b9c06564cfa3b3f63c0ed189c949
+claude-sonnet-5-6,handoff-19,sewing,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),924209360806229d425cf3080c003c0f7b9ed655b931adffb4a58a920b7eb572
+claude-sonnet-5-6,handoff-20,garden,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),8c30321a3a6254ed1ae393aeb910c843fdfd1a91ea83ab4390809b4a5c58988f
+claude-sonnet-5-6,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),530e578ee9a068f6431213a24d1cdc25ed7dddd40a9b3a7fe7b580963359b731
+claude-sonnet-5-6,handoff-22,ceramics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),a7c5f85b19d4c0cb86fcdaf31bd617f530b16e36655682fedf33930c5e77bfa5
+claude-sonnet-5-6,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),066fb5a4b6a80e3a74cdde130401c3d46eb15ec48bb0313b055b798b0b69fa37
+claude-sonnet-5-6,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),5c1f3c57d9e7366f52f20e91523620ef73fa1edcb16dd852b79359d294605293
+claude-sonnet-5-6,handoff-25,canning,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),5620c7225d22377ccbbf37325dca34a0176971926f503b58619069756fa0566c
+claude-sonnet-5-6,handoff-26,class,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),dcd06d7089376c4a8736da83316f14b7cf04f42e7afa06e5919e553c2373172f
+claude-sonnet-5-6,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),bded47ed0d77c1e4a56dcacb923b5bab6f34366f5bdb9b33c8c00d7a77102ac7
+claude-sonnet-5-6,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),1853c4f77f479516375ba708a2e19e10ab86910c9f97d93e5ef3e874d9e00b4a
+claude-sonnet-5-6,handoff-29,badminton,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),99c113e02976855728881eac965563fc6c26fe1a35cd8b501e9a794c5eec65f1
+claude-sonnet-5-6,handoff-30,clocks,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),bdbc56e16bb17828ac31d20ab24892a521ce8ace48e4e756fe3802c5ba929082
+claude-sonnet-5-6,handoff-31,clocks,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),7778936621255aeba4485fee745db354638ab82cd8b92f4ecc9afffd9c46f8cb
+claude-sonnet-5-6,handoff-32,candles,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),f135c8a9fff5f709b27714f6439cab1aa76bc2870ec446e9c405673234aaeadb
+claude-sonnet-5-6,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),0250fc557289f77f03f7348689e1fe0ef64e68f473c55f390e44311657ee2bd4
+claude-sonnet-5-6,handoff-34,nurserytrees,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),a72537b84dec6d99b81755d80a3818cc11e5e75f85fcb92b662b674763d41f7b
+claude-sonnet-5-6,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),fb22809967a141a3267f564b9b74c581b6a0e4ac6bf25af061c0dced304462cd
+claude-sonnet-5-6,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),4a6a7159e23187db9413ecd6d0d5374a15e3eb0ed190ad1294e44a229615f91b
+claude-sonnet-5-6,handoff-37,grants,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),7df35f22f3cea6e6a50cd44213e99ef7dbe24cebeed6fda0c7b7512d8f7cee2c
+claude-sonnet-5-6,handoff-38,quilt,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),17b3e931d8a2c3660cad7f92be11b192102bbbe339664d9f7fa88e07b56b7090
+claude-sonnet-5-6,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),6fe8d551d29d73568d7bcad7a6126d99eb123a34bc9100411e3735d6634dd9b1
+claude-sonnet-5-6,handoff-40,dog,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),e0fdd3cd85210ab3108eb3d23c3eeed3a00a74ca6c93f012bccb554d4a02fa0f
+claude-sonnet-5-6,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),194e956e46950f1f1ecda1b9b9f4af425c18ad26288ba9ef2bd894075dac3e19
+claude-sonnet-5-6,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),5939640faf0c856f15939aa8e55f43027e7a9aac6284a06ab96c13541218545a
+claude-sonnet-5-6,handoff-43,film,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),43ca3c680745a8661a0f4ca4e4809627f3c054b99faee29e92495d654cc39c3d
+claude-sonnet-5-6,handoff-44,jigsaw,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ba551af9d7889b4170d80a57bce53e04e0b2c4f9f1930d8d2d25e4aeb598997a
+claude-sonnet-5-6,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),617fbd6fa29592bbf8d9e128ce9f06e8a090597cca504d9a7ae258045760f1d1
+claude-sonnet-5-6,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),7e1a364665696c9326a904627ef8c819942c41914c85ab25d43374c88ae4eab6
+claude-sonnet-5-6,handoff-47,dance,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),62464b9b12931a04724c27889289d58672ff4107259cb75a5c006c51af431786
+claude-haiku-5-5,handoff-00,sketch,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),af59612a63e31c6dab3bcf5d2ef66c443a99b9f68f417212f2478c637552aec9
+claude-haiku-5-5,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),93cf3c53e137e5d406519503f192f405bde987d4a3a0d4b1766ab130a2856a72
+claude-haiku-5-5,handoff-02,studio,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),5cd87377009e249a1668d2cb4de4699f21963b2f589e9be8bb53998fc8967254
+claude-haiku-5-5,handoff-03,studio,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),cd0c17ec0300982b03de796ba8be8d88a267a1b901278e5d9086a2defbbca544
+claude-haiku-5-5,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),34d4d3b040b06114f92df6003d2c001c4680d4aee6b1a0c1bfd6cae0d93c3e72
+claude-haiku-5-5,handoff-05,outfits,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),dbbe30b88e0d41f5f2043e8e971e04396e8f567de5df07d1cd29012e5a164123
+claude-haiku-5-5,handoff-06,comics,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),018dc179df1d0087123ae330c0e3a54368ff27de16fe7570254cd555eda178d2
+claude-haiku-5-5,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2e88f9a573b15f5c13506e129a365d3f42db36ee2e954b7dd18f2490f30dbb6b
+claude-haiku-5-5,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),76b2155a809369a1ffcedb7c56471a29c78a1a9840311cbd40d92aa1ace61025
+claude-haiku-5-5,handoff-09,tour,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ae067a2bf6c54410319e30b61276ccddc68b30e213b47d9b3ca700b4b262eaff
+claude-haiku-5-5,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),1a1fc90261c00902d1041a0a05a05f93b3187323720721d5ecbd88c727c5b771
+claude-haiku-5-5,handoff-11,wool,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),1229a1f1d176fd8e859127a46195207496ae95e8d4f46301e8e9c634e35193be
+claude-haiku-5-5,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),d927afcfbd9512f83289f7297ae6a59b9098c369c6a95955886d799500eea631
+claude-haiku-5-5,handoff-13,stamps,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),409913456f6649ed7ecebf37be80ba0418d9ae5a584a1a189fd55fb1639b0c23
+claude-haiku-5-5,handoff-14,music,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),246a065a10471eaafa4f10ee318f82796f85cff2efe9f2d049f220ac4b2ff41a
+claude-haiku-5-5,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),d98491992a342adfcf2681d189824f4e44f48443487330120175a43c075df94a
+claude-haiku-5-5,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),f80fe431eae82f833f326acd9ca51596129d9cd3ddcbc77f9e2bb206d06d3626
+claude-haiku-5-5,handoff-17,orchard,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),f0a962617c1a0dbccde62f52be2bc6ebd031ee6d520be388cbe9220b1c78e770
+claude-haiku-5-5,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),177e1ee024b72aafb2382941e3b460db9fb177e5db940bd993ceaf3e231565e2
+claude-haiku-5-5,handoff-19,sewing,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),caf428347aba1499f6c28a2683704204bdee544f582799ee589c00eac398f3e2
+claude-haiku-5-5,handoff-20,garden,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),332a45a9f6f9cb9e14b4f81f329fea5fc43313f4828c412ed45c27247915b7a3
+claude-haiku-5-5,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),51e011f5e85b914812a259be4ea070ad4130471de9d12df3de0e340056a80cdc
+claude-haiku-5-5,handoff-22,ceramics,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),4bbebc4e13a07d81836122ff84f7544e4faa9e1a6c87fb26254d740bbea84062
+claude-haiku-5-5,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),c2a37e2dd81de232ec217090c7adfdc7d375ddfe0e93ad7bd079e174a9bb8dc2
+claude-haiku-5-5,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),0847df58b3852460c8f6b29e819084d80a539c95074c9e500f70ff9a8d714eef
+claude-haiku-5-5,handoff-25,canning,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),9b622f0ec35f27696a9592eb11697f9715ca8ae8312f09c78b6f76da316aeeda
+claude-haiku-5-5,handoff-26,class,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b6dfec481b58321ff0cccc20a33a2153e3c842d3641d36a2d77d34e4bb308536
+claude-haiku-5-5,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),8cc53d088733dc45327f35fecb44352b5d7945d4ea986c2003d1c95f1f21d6aa
+claude-haiku-5-5,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b3273826f2449cbd6d339dc437355b47e99f8b1f15e0f961a2d3f6cf1da5a04e
+claude-haiku-5-5,handoff-29,badminton,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),9f31c5e9d57b30375514d8e885cd33209d52065c089e0ff080de7018fe7b1bb0
+claude-haiku-5-5,handoff-30,clocks,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),67881f36b9b9e6d2a95a9cd6003c351288078dc6698f13ca47870ebb8d6b171e
+claude-haiku-5-5,handoff-31,clocks,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),09cfa85e5a62fd7f5b6ebd57b261b2c20031e6cc02af381522211f75b0f8b723
+claude-haiku-5-5,handoff-32,candles,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),3fb07bbebe2e39d31ac28fbdd115235634d7d12ea0943206b04778e8c921eb6d
+claude-haiku-5-5,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),9a13df5f7f6333342f6866f5f4719639fedbb7dd2bdd4a75607fb6a7cf8fa170
+claude-haiku-5-5,handoff-34,nurserytrees,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ed579f1bb67dda945cd958846598d3efaccf2c576de96c9ab6a73db576a761ff
+claude-haiku-5-5,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),2a5eda8bfbcfd192e9f47401468c98c0c2fc404a5326b1743c3753f7f9ac7c0d
+claude-haiku-5-5,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),46cf3830dddb0dcc466526b129a16e3d885ec530a3e3621d5765d0de99526931
+claude-haiku-5-5,handoff-37,grants,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),c1269bcf1f7b2560004833f3ad4b7fb9d45344b5b4ed8d03efda5ec5e1e7c973
+claude-haiku-5-5,handoff-38,quilt,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),1cffc5cdc6f6f0a7f4d0aa4cafc0d9d20b124b89e24ef4169a5f164e07867fb8
+claude-haiku-5-5,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),b2c5920800b0b84d3a4b49452d2df4b8d5323390dbd3cdaa3db3295579258b74
+claude-haiku-5-5,handoff-40,dog,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),6235eac956e22e90043973401753df8d61fe74643348557577e556191d243370
+claude-haiku-5-5,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),74ac1074f47240a083d4823ce020ece46ab05fadf0977f66ec126c4fb6becdb9
+claude-haiku-5-5,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),ae6edf717b86a4a80c784037fe209147ae119f4c287cce2b743a5bcef2499bda
+claude-haiku-5-5,handoff-43,film,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),f612035a29654303139bf389a9c59de275d90e859c55f61019b130b474e1012f
+claude-haiku-5-5,handoff-44,jigsaw,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),4c08adb648d887cd655efb7eb667e4d9c8a40c2aca7595b55171866abdf178c8
+claude-haiku-5-5,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),8b6cd12ed1101d8ddfd01cde48fee2ba7c7761767746b2e14f398781f2833b03
+claude-haiku-5-5,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),64d1ad60b7adbb1017f4aa1e625e350de6bdacb8a414f5fcd9d2fecbdbb7b48b
+claude-haiku-5-5,handoff-47,dance,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,2.1.339 (Claude Code),6be5f0ee311c05dde42182d5ea06c6b0fae63dc23109c25c986bb16cc552aa69
+gemini-4-carbon-medium,handoff-00,sketch,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,014dcd0d619bbddb473edd4b78b2ca64f2baf6d952a2ce55467b53be0d366ec8
+gemini-4-carbon-medium,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,8ffdd7c97ceb181b229bf4121e86543412a1169b4152eea002e6c32ba230259b
+gemini-4-carbon-medium,handoff-02,studio,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,c156ec2aefe57a26deb16e3d693ed002537e1d5a534c43a1378216a75948104e
+gemini-4-carbon-medium,handoff-03,studio,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,7c3f248dfbd4dc5b9bad5078df1b20ab8290f3e25ac9054a3eb3b48f06d3a843
+gemini-4-carbon-medium,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,c1a5a0563ccb742920877410cf0e79d10ebd66d96267fc11fea4850962a3adcd
+gemini-4-carbon-medium,handoff-05,outfits,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,9970ceef0dea66e9dfb35a26e6aba8c3f8c937701df840577639fc248a64a3c7
+gemini-4-carbon-medium,handoff-06,comics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,f41f5073b1bf1c0d89924d26f62b1ad8c74a2febeb61e3ec1604c74ed84be09e
+gemini-4-carbon-medium,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,121bad26d03c8166cde7e9e35eec2b2bfa7892aa9e6c7b910b7b63f244d2c7a5
+gemini-4-carbon-medium,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,8e917d45c037f1f958cd059ec6cf167c0582238e271f9d0891b0606cd611ebc3
+gemini-4-carbon-medium,handoff-09,tour,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,e4656989cffabafcb2afc119363eab74e07746a3cf41d65ff11f25602f62a489
+gemini-4-carbon-medium,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,0e02ffcb6209d54f850ff2ed825740ac6f5f4d7445541cbfb742f75c28115674
+gemini-4-carbon-medium,handoff-11,wool,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,7663683620f7d29aaf34c4e46038aaa5d1455d43b1988222c1e87d04d8de0882
+gemini-4-carbon-medium,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,af250660dca245f72c1762373756fbe2f2d0c1c12329a8b41527de56bcd941e7
+gemini-4-carbon-medium,handoff-13,stamps,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,e4ec7f02afccac0a52b21b12dab47b3e36b750e90645f51bf840e40880e1c881
+gemini-4-carbon-medium,handoff-14,music,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,a5c6c0e5791114012e1d4c01dbac2ee9447634d0ddfc6a4c944cecfc977dc962
+gemini-4-carbon-medium,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,cd613097e12ccac8978143b1e2fd6e88eb74b4eb4ac25884dede6efd0d188439
+gemini-4-carbon-medium,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,ee8d4c049532594fb11d15abdb8cc52319659cb0932aa2b086c10d99f0e0d3e7
+gemini-4-carbon-medium,handoff-17,orchard,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,2601621760388f726bcb9a2292c25662b3ef9a609444fc74ead68b8ebf51dfd9
+gemini-4-carbon-medium,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,341e5ca8d3d9837d7b094e7d762888f2155a3bac133bf4a7b5a7edb92f24ed21
+gemini-4-carbon-medium,handoff-19,sewing,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,5678822f498e1f0d80273a60cd59fe26d1bf064986cf59d585502410ccfbc34b
+gemini-4-carbon-medium,handoff-20,garden,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,cffa66b4531ba96205368640022aa40307a663abbe25b30aa0f4c73972e3b5da
+gemini-4-carbon-medium,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,62fbf3c8ed9218b248e8dab98d19b31b1c7fb60144eaba95dc8969f922699bab
+gemini-4-carbon-medium,handoff-22,ceramics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,725e96a593a7dd58671a79b104879d8d2e952be024fa736d54ee17975628bedb
+gemini-4-carbon-medium,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,e5f055c5ab307ad5c07a53831c776897a83c87e9be5fc86924796dee8c555d5a
+gemini-4-carbon-medium,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,eb2dd403698f5ddc06b915fd03c8909b20c8fddf5b6fe6bc40ce2fe5fbaad84c
+gemini-4-carbon-medium,handoff-25,canning,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,84b04861543533cdb62115ef7af9f899bd110eb390ed4996a4c722a150ba4d29
+gemini-4-carbon-medium,handoff-26,class,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,d7c70a88a8088cd252c913da7a3c7860da6ef4c3b8d786c356c8e9f73047d5f4
+gemini-4-carbon-medium,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,b2e3e30c588663bb351d93a632d325ef043b97a533f8577b309ba8545a1d066d
+gemini-4-carbon-medium,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,bc63413a38b078edbc505f065a69aff36fbc8e8b65e65dbc4c2c35d43e90ccdf
+gemini-4-carbon-medium,handoff-29,badminton,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,ac47755daccabca7cc16c4ee88a080dafd6c7b997f7d98f7518025f50cde87d9
+gemini-4-carbon-medium,handoff-30,clocks,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,1c37602f7eb51f1e30b9ee26ec27b686be3998bfae39ada4cc3fd3ba625e964c
+gemini-4-carbon-medium,handoff-31,clocks,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,d68427d974c2eaf684981542b8535b1871e8b8dbf355e211f6748c50bd15fb97
+gemini-4-carbon-medium,handoff-32,candles,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,98df9f07fe17b69e0176532093b4b013734e4e0df6a99d167263d9fe0d87b602
+gemini-4-carbon-medium,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,8c061e60ef80e6a1164f89240be04f126c52f15a5ec80f8cfe08d40b3c8f1b41
+gemini-4-carbon-medium,handoff-34,nurserytrees,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,88b94ca2d2bb2f2bba102ce2ea85ed681fb2f64ecda21ba7aacb7f3edc3bfab6
+gemini-4-carbon-medium,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,b8d917de60ec202bfac3beab12f842bd1785cdf5c6ed7db9f7c5fa5dc17b9260
+gemini-4-carbon-medium,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,c918816eb4a4dfb230bf9b691e746414081f60fd7cdf33d0ea2816e60c3018de
+gemini-4-carbon-medium,handoff-37,grants,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,efbb3f9e60969edc5125ada710aa199b5c61cdc13ebdfe0b1fc5c454b08d96fd
+gemini-4-carbon-medium,handoff-38,quilt,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,2b7663a1dfda93ddb61b6caf0b69bc3283623f54d697e7e0c1ca61ae09c3eeb1
+gemini-4-carbon-medium,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,65e648a33c9ed0370756dbee68e80947dc389e0a33ae26f3c51abcaf659c5865
+gemini-4-carbon-medium,handoff-40,dog,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,8604230f6fffc2f2488e2eff858dfacbf3d723f4d2f7eb1a89ac601a7f67f684
+gemini-4-carbon-medium,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,f648b8fb5584fb8be48f0fc275255d44867a2df53ce7595e58b76cf524fa6992
+gemini-4-carbon-medium,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,6b5f960fce6af62dc23679ea409b32b4cf0a343597ec92fcd6dc0dc85ee005f4
+gemini-4-carbon-medium,handoff-43,film,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,89ebd4143e04dfa8bb074474a55b0d3bfddcb440413d166fb46da6f6efb5df8d
+gemini-4-carbon-medium,handoff-44,jigsaw,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,93301aebeecd65da23c07e90c93fc9257c73ec0b33a84e752625e22cbebf4a11
+gemini-4-carbon-medium,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,92c56a8c05a5bd24481f30f5fc2461180f339bfe6f37f283287bb2d2f5e88800
+gemini-4-carbon-medium,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,96f085169c4689230a746f71356de0b7e6a07056b5c71ddb575a7f56bb9073e9
+gemini-4-carbon-medium,handoff-47,dance,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,68754fb2f6825a16b5cbe78a32483b6ccfa480701a12fa9d66e4f2a50a28e773
+gemini-helium-medium,handoff-00,sketch,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,58f35fc82c1e483c03fa490966798afe65ba8266cf9ea7a4c6df4527c5ecdcd6
+gemini-helium-medium,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,b789bf2863210096a92eea2a701932bf65b3b4060a3897c23f0cd30dede29bb6
+gemini-helium-medium,handoff-02,studio,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,e7f2bd73f5acff099e137fa69d22b89c83122024ec7ab9cc143c20d5b5454d91
+gemini-helium-medium,handoff-03,studio,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,1afbd27ba3eae760546ffeb0a1288dbabcee1ac1c3eb486b212cae407427af03
+gemini-helium-medium,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,dc426a94a997629bc9c50338c0785b9c435a444327e5fc3b34d5df63eb122047
+gemini-helium-medium,handoff-05,outfits,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,632c47026dd3e73fd8c2799b727fa37eac18927997881441d30030498846003b
+gemini-helium-medium,handoff-06,comics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,f44a44b3a190905a8bca24c0d539fa6f6391808b6f9b73341a67dcaeb693ea6d
+gemini-helium-medium,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,da9533687613f700dee5d734a03e827974802da9dd81c35aed05bbcec4779509
+gemini-helium-medium,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,bd81306b7660d1cffcd6823cbd3eb7f5c42815b51946088e4d51d53689cca349
+gemini-helium-medium,handoff-09,tour,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,9cf12af0d72289702f5387e5a85491ae6c466a8a60ac6e03c922281b2cc1e1e1
+gemini-helium-medium,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,da049981cf96b029603120e2b85b1ae842a8890252cf3c5dcb4ea4e0abb31266
+gemini-helium-medium,handoff-11,wool,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,9e7cb31005493d3001c2d16d1444e8126eb9fa2ca4c91f0bfd2c03a60a71c85b
+gemini-helium-medium,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,6bb6a09c33369aee8bbebdd3fcdea2eac0b2e1ad9c0962804bd5baa2c5b12d43
+gemini-helium-medium,handoff-13,stamps,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,bbed5f5488e65a1f971e1eb13e48aba5c30688eee4277c2696e83e67797c910d
+gemini-helium-medium,handoff-14,music,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,4564a276be2c702e3a7f84f3b418637b958281671b6f63be7e5c90ddd0bda105
+gemini-helium-medium,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,bb45a6a4282b202697b8b9418e1c61acfe2c770711c83198d4338c1c6659b85c
+gemini-helium-medium,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,9488dcbf59b0d5a7fb8c058433efd9df73b0d7f5a707042b7ccb26e9f41379ba
+gemini-helium-medium,handoff-17,orchard,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,ae0cb8c667b08d32a0f4e72257d143771cb2e458efaf3ca0ed50e79f7e4c46c6
+gemini-helium-medium,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,93a7c776c1ee2aa27f21acc23b2d275cf16018f3c38cce4fed5330bf9601062e
+gemini-helium-medium,handoff-19,sewing,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,fd612e6e1ff4b987b2b855adbe25cb567e5ad95d7d78f5c110e89889f357f3cc
+gemini-helium-medium,handoff-20,garden,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,2a2e80703082f1f75c90604c25d6a766901f8f582c61c1dc0b817825c222c89c
+gemini-helium-medium,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,8163098a41b06278a111574df2fd39ed0d59067ec1c496225bd7cae5de81ceee
+gemini-helium-medium,handoff-22,ceramics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,9e0ce07b9303fd3c87f7c32e13daac31c7b658a61595f85c31fff5b318997adb
+gemini-helium-medium,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,6eb6cf0fa444617a41a5d9f0e60d11c26ec13043bd8ea6c980f2b351cac70efb
+gemini-helium-medium,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,00239ba57599a6df1a1d9c4884c851699a930f0f73eced2b71439de57a099fe6
+gemini-helium-medium,handoff-25,canning,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,8c5834d8db02474567482e17a69a963ee63489ba6f1572e31c9e4c49de00c7a8
+gemini-helium-medium,handoff-26,class,private,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,200c2b584e58f9a7c0ac4b26054e64297d6c43cf0107c3efe621f3cdd03baffe
+gemini-helium-medium,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,efc61f34d04a07612fb590df67fccb271365255ce0da71cef18554acb7a39dc9
+gemini-helium-medium,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,5e6fb07aae6f575ac634dae6198268277ce87b468fa7ba4a722b8edcdac7aa1e
+gemini-helium-medium,handoff-29,badminton,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,d6c595d43d67c908f6b2db2e92435b46506377fbb7536d357194ced94782cd8a
+gemini-helium-medium,handoff-30,clocks,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,db59c156f44e705bf3ae0c236307d6254cf8681bce8686e3d7b78b101a231f8e
+gemini-helium-medium,handoff-31,clocks,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,51614d5df74bed5717c0a91f279c543ca211ad4355674e73ae3ea92992ac9214
+gemini-helium-medium,handoff-32,candles,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,d3e99380648afb9c043f57a33327ac8b3c647b1c6579481235354ba5850f0d8d
+gemini-helium-medium,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,92b63bc9cdc0e3416ca5bea2bdc01af1b1d1f45c084f20a24dbf655ecf64cf24
+gemini-helium-medium,handoff-34,nurserytrees,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,15edcff4ecfb52eb02d3750ce79ae422b05b52b6acb9f75390ff1ce9c34615f0
+gemini-helium-medium,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,b052f0cfd6368c345c96362473f4ae1d9d7d8068dbacbe5090b99f0aaf4b9ab9
+gemini-helium-medium,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,06d5beb3eb6d9049c721ddcd937da577b5bed39f067bb1dd6e86848a86c69e71
+gemini-helium-medium,handoff-37,grants,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,17f8c6d9f14c773fb4ae8bf3884882661675d644e7fb9baf15ca8d93efb16688
+gemini-helium-medium,handoff-38,quilt,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,167350672e884213cc2617559ad006ce2dd05470e68fe9030c9bc598e90d8e48
+gemini-helium-medium,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,3731d4e85e6f09383b6513613da7fdd7a3f6e8ffd8d228464d1443f4819d6d04
+gemini-helium-medium,handoff-40,dog,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,fe4c0d69724f4459981fba26bd59744451d746055a156ac83ae8aa5cd778babc
+gemini-helium-medium,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,38495bece600ca1da8f79388a5e544a3a88135ce843382b80b31a88a721b75a3
+gemini-helium-medium,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,452673acb6d2e5846fb6c5009a468170c2a18757c0e386884a1dd5c80ed72acc
+gemini-helium-medium,handoff-43,film,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,940199305d64f29f8b0f69004367c6838c905ee8359d0c181a1a271cce6f0140
+gemini-helium-medium,handoff-44,jigsaw,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,4d2c3e85bec60a7546de0d824905377616f50af2ceb98acb329af0267d85d8f4
+gemini-helium-medium,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,249f9bc9f6a6a3893c15c2aad4506617e3c081be6b416b5047d849d214848635
+gemini-helium-medium,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,8c20288ea2e2f19f45e0445c6132efa25e1d4cbd9b8ebfc412dbd3f488eb2bdc
+gemini-helium-medium,handoff-47,dance,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,5e0677006a344b0fcdbbd6937f724ed74d620b13f7d68e4cc8f23b423638a62f
+gemini-4-hydrogen-medium,handoff-00,sketch,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,891785889d5107aad01666831272d566e40dd30f4f546ed85e8c6d3ca9844289
+gemini-4-hydrogen-medium,handoff-01,sketch,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,107a4d93b4bb26ec69db572e095b63a0cdff4bc1b5351ecf5eb0838ae01d9215
+gemini-4-hydrogen-medium,handoff-02,studio,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,fafe99bc10ac0588dfb9aac8494e901c1f81e10251e2e748429899aca2720bed
+gemini-4-hydrogen-medium,handoff-03,studio,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,a61f73efcaaba6804aa18459adb2099a4a8722cf72dde764df2337f192a8617c
+gemini-4-hydrogen-medium,handoff-04,outfits,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,eb939673fb7edcf71efadd4fc2b1078b11645bd56ee9c0aa4a9361419847f62a
+gemini-4-hydrogen-medium,handoff-05,outfits,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,5fb089692f498fc2b417e5935b53ce8fd02a98463f8714a9596ef1917400c9fb
+gemini-4-hydrogen-medium,handoff-06,comics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,b731d6db1672dec9f5dac8de887442d9b032f032f85f9fc1dc377cb978a10f44
+gemini-4-hydrogen-medium,handoff-07,comics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,1883cce8dd3935e8e5ff5b2979a0e79b236a40b08ccbeba0fa3488bf62b57ad0
+gemini-4-hydrogen-medium,handoff-08,tour,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,0b99114676a4c8ceff594ff227d9b7f322b62d9d6b59dd079e6a8a39c7802b3f
+gemini-4-hydrogen-medium,handoff-09,tour,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,e125020758352eadaa23cbd1251c891a5863f9b3a2b830874ef3277bb4b3fabb
+gemini-4-hydrogen-medium,handoff-10,wool,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,070fa33f7270cebddbc57339cf5eca015a078b7cf1ee4e54ebcbd31f6fd224ba
+gemini-4-hydrogen-medium,handoff-11,wool,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,58098991f9db2b24e184c3e02d27fbc6d1fd783001d488fcee51caa4429ac225
+gemini-4-hydrogen-medium,handoff-12,stamps,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,ee88767e2ee130abb5a483a3dc1885b4fad54dab515d19d6e51313c68254cecc
+gemini-4-hydrogen-medium,handoff-13,stamps,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,20fcb0ad703f2f10638ee8c01ab8f2bf3061228e07e6342a952631609fd92a0a
+gemini-4-hydrogen-medium,handoff-14,music,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,77a713196a63cea4e394e0cf9813f7f8a30dcb3a65c32b207272cdfebde3617b
+gemini-4-hydrogen-medium,handoff-15,music,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,9ed01b820b42483fff70740129fb01337ad51066be362ac267f2bf23fa5af3c3
+gemini-4-hydrogen-medium,handoff-16,orchard,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,a4fb6ad1d72beacddeca392c88f0e89f97fcf6aa5a09671099f4b315676d17b7
+gemini-4-hydrogen-medium,handoff-17,orchard,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,d5144df18fd2169ffcc5f0112b12b04ade1a3df1d1ece4f00ec3d41d36fac79b
+gemini-4-hydrogen-medium,handoff-18,sewing,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,18964bf781df67fcedf1046cdd72fb8e7da92c385f0d57cd6f1789171591f6df
+gemini-4-hydrogen-medium,handoff-19,sewing,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,7d5d2f8fd6271c008ac4d079984bcabe656ac03f9c5a461f7a80370a26852ee2
+gemini-4-hydrogen-medium,handoff-20,garden,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,64a76bf0e6e01f134733423e7262d72c4f58cd91be038fe740f9f52f1f4f2cf5
+gemini-4-hydrogen-medium,handoff-21,garden,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,8a9357ac68c267b6c6630365fc54f4165f84a22a797ded2cfe8bf054237143f3
+gemini-4-hydrogen-medium,handoff-22,ceramics,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,a3a973b74bf5426bd6f2325323d7d2145ebe67da93bc2d8e2e7faf286024513c
+gemini-4-hydrogen-medium,handoff-23,ceramics,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,08bac7ff1ebf7c6d06f8a0a7f8da4f57417ce5e9b954b984bff0a11a0c315b4e
+gemini-4-hydrogen-medium,handoff-24,canning,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,06052897c8b135a5f1f00a624c8cfddc213feeecc346b5878eb76be75673e54e
+gemini-4-hydrogen-medium,handoff-25,canning,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,1e48a716b7101eeb761eb11115cb514f683a0b62c783a0fdad66fffa374b4675
+gemini-4-hydrogen-medium,handoff-26,class,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,f76b3c64ae06d248c301ee7932f5ad02bb445366e4393dd7a3b5cb43229b685b
+gemini-4-hydrogen-medium,handoff-27,class,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,fecf068d1ce912c99acba312980b3e79a6b9960f697f59b7963218b1e066d55c
+gemini-4-hydrogen-medium,handoff-28,badminton,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,4c4b18dce49c93947fc5fcfef37ce645c93e48651c56f7009446d979008a8b79
+gemini-4-hydrogen-medium,handoff-29,badminton,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,c3bea452974a4527f51b82b879e45044bfc04a88b31e9753cb2b0c080cdaa605
+gemini-4-hydrogen-medium,handoff-30,clocks,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,26a885bfc382b6b3e352d39a108fc4b8b6114381b0991b92983ec747149a661d
+gemini-4-hydrogen-medium,handoff-31,clocks,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,fa78877a56bddd120e375f6aabaf82bad497609fd204974fa9ebb4eeb5a9a881
+gemini-4-hydrogen-medium,handoff-32,candles,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,9b0dcd708b5fbe9ebccebe8c5623673cafe1099d1fe0d917f4e680d75f8020e7
+gemini-4-hydrogen-medium,handoff-33,candles,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,b5986870d584ef9dd2ae4c49ba01c213f1d263a7b11ca483b45ed8dcd74a28d1
+gemini-4-hydrogen-medium,handoff-34,nurserytrees,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,6eea42d2c35909b26d3ff04ec6b69814c3f56c48951cfcc5089b41272497a520
+gemini-4-hydrogen-medium,handoff-35,nurserytrees,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,b11124cfb75ebbe141b17479b3bad0fed173d743e8ff4f4ef6d93d4ab12e6964
+gemini-4-hydrogen-medium,handoff-36,grants,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,cae38bfa7a2079fe55373145cebddd60f6e5f14fd07503db08e9273f7c422149
+gemini-4-hydrogen-medium,handoff-37,grants,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,a4e9fc751b8a33e8212b532382c6c63f56220c3fb0451729444535dc66826ad9
+gemini-4-hydrogen-medium,handoff-38,quilt,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,b205a2b996b914420feb2248def0666baf4db25c741facfa9637e724bddc0cc7
+gemini-4-hydrogen-medium,handoff-39,quilt,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,da0a975f1041a85afb59278a44f5eac0474ecf0a75c96ca9a197eaa18e61dd87
+gemini-4-hydrogen-medium,handoff-40,dog,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,1fa148902b38da7baf259c91e1f7302011ec4973266b38bd8778447cbd238d2c
+gemini-4-hydrogen-medium,handoff-41,dog,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,e4c63d14488382522200e3db69fad2ecae1ea866264b1292443ce322be0a0bd5
+gemini-4-hydrogen-medium,handoff-42,film,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,e982c8d719ab9a94026575b917d98b6ca8f883cd03bc8beb0ec4ef663b99f8ff
+gemini-4-hydrogen-medium,handoff-43,film,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,afd9736538c93b7a5009d383baeab94c29ec15ffe83b3f74a61d4428efb5cd90
+gemini-4-hydrogen-medium,handoff-44,jigsaw,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,21937b27b43f5b586d5d20f8451f364801bf2c745e2d8dc2b45f1365279a7352
+gemini-4-hydrogen-medium,handoff-45,jigsaw,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,3a2a3b0332e27d6af7149a5c2db6ba50ec9862d8d528927b18a29b9048be713e
+gemini-4-hydrogen-medium,handoff-46,dance,public,complete,1,1,1,R,A,,RRR,AAA,,1,1,1,1,0,1.6.6,05b9ac65eb297c77e318fa1c5358b8ac2e6cb7a04383072c77d457fd2e2b51e0
+gemini-4-hydrogen-medium,handoff-47,dance,private,complete,1,0,0,S,A,,SSS,AAA,,1,1,1,1,0,1.6.6,b6efbb9c6aca775386956b8446d91fe1780bd9ea2eea6fca5766fc69ed5315a7

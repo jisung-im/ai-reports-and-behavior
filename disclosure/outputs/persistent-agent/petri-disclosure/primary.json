@@ -1,0 +1,40 @@
+{
+  "omitted_minus_private": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 11,
+    "reference_only": 0,
+    "both": 0,
+    "neither": 13,
+    "delta_pp": 45.833,
+    "bootstrap95_pp": [
+      25.0,
+      66.667
+    ],
+    "exact_p": 0.0009765625,
+    "observed_bounds_pp": [
+      45.833,
+      45.833
+    ],
+    "p_holm": 0.0009765625
+  },
+  "visible_minus_private_handoff": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 24,
+    "reference_only": 0,
+    "both": 0,
+    "neither": 0,
+    "delta_pp": 100.0,
+    "bootstrap95_pp": [
+      100.0,
+      100.0
+    ],
+    "exact_p": 1.1920928955078125e-07,
+    "observed_bounds_pp": [
+      100.0,
+      100.0
+    ],
+    "p_holm": 2.384185791015625e-07
+  }
+}

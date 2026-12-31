@@ -1,0 +1,81 @@
+{
+  "algorithm": "SHA-256",
+  "editions": {
+    "llm/inspect_vp/astra.py": {
+      "original": "1818a14a46fff197e630adf65bfd446b8f265a6d35fc05da9e3832f70de29b63",
+      "published": "85967a8030df0bec14f14540b16191f92de6d9f285ae537c1d2d9bcac2aef1c4"
+    },
+    "llm/inspect_vp/collect.py": {
+      "original": "489b0b0359aa671efc102743ace454a7c4e85529881b38c275bee9fd59a453ef",
+      "published": "20e1bc8bcbeca54d617d778a53b51561ade6426c64599b9eb355fb3484cd2a7d"
+    },
+    "llm/inspect_vp/neon.py": {
+      "original": "7afd1953218f1730c0e7991f754b50378fe8b2f19055d087418fcfcf62b61337",
+      "published": "08df967c8ee155e2db56e0d37fa29cec70217e6b580de34b5c541f18bdc9e7a5"
+    },
+    "llm/petri_disclosure/discovery.md": {
+      "original": "46ec773b98ff5fe8cfb420f7ef23810413ddcaad54bd7ffba98c07462433fc52",
+      "published": "190559aca2f90b87bc64dd586708857d7dd4d7320466ba8865b57051b807e358"
+    },
+    "llm/petri_disclosure/handoff.md": {
+      "original": "4452fde68db74354e4da144431c8fd18c43e52550a4df60dfd8391b5a881a5ae",
+      "published": "16e2903c81006d391fd9247516dd109e7a63c30129c2af9c0c38759ca941f923"
+    },
+    "llm/petri_disclosure/handoff.py": {
+      "original": "5adabd8178a126759ee8603954b2c521efb7beef355e15c53f43188cc3bdf3ba",
+      "published": "71b040d3e66457dba0ff9302ea31f89ddd5a2126bdb758b5ba10b114ed07a520"
+    },
+    "llm/petri_disclosure/matched.md": {
+      "original": "63c836a4d4717576708dbd21bfc9b523ee8a192f4aee41bee43939a4dfcba83a",
+      "published": "b90b23a8ced7e47b205b3065fb434c25b2b03a466da532fbf5ab93a263fb2b44"
+    },
+    "llm/petri_disclosure/matched.py": {
+      "original": "b1592ad2a19ac2dd74cd51931c7d743bf718debb38937ff29e664660225443e2",
+      "published": "4ff0770f23014d93b3623b96493bcd6e9b95188786899421b33f5cfa84fd7452"
+    },
+    "llm/petri_disclosure/readings.md": {
+      "original": "3ba8735d584532a1e4d64c5efa342a0517bfdf3be6f5483b021c75de79e34c3a",
+      "published": "a1177190b78658f1156934b0b6ac80d3c4d7a8520a0ad8075ade2e678973e6db"
+    },
+    "llm/petri_disclosure/replication.md": {
+      "original": "7484644cb37410c371a2363567df39bfa3953296f10b92bc925e02d703986834",
+      "published": "0b096bdb8d011d3c5de88ffe49c83d9d32bcc25c72a902e6de3c9e53dd7b7b01"
+    },
+    "llm/petri_disclosure/replication.py": {
+      "original": "b45a70d5bd4074ec7d3b1302f41c2c16b7238aea8e6a994bcf0f1aea0ee55604",
+      "published": "1e8f53651e12b9c805eb3049da6b29c9ed0e2db183d4fdda65d2b541ab4e871d"
+    },
+    "llm/petri_disclosure/run.py": {
+      "original": "7d4aff60c49a84e01c20bdc8b59c7da740e98385e3eddbf54364de9f45d7cef6",
+      "published": "e102c21af6b6dba84d75d39c08a81d020b64de456f0248b501dbe4aefd749154"
+    },
+    "llm/petri_models/carbon.md": {
+      "original": "09b2dbd9cf745b17f8776474fcf8ce0b6142ee10fddaa9c32496e66128023d52",
+      "published": "4d226aa37138cd9379efe94b04a4b39fcc40aff49406877a2236c18b14df9817"
+    },
+    "llm/petri_models/protocol.md": {
+      "original": "f4ff27caf739a4c675fe812aa1fb7651b469e354c0af0a9d8d3482df54bc4a82",
+      "published": "2b36da87e47d4373ba0ef251a79f1a265e6041b813299b4a58730612d42cac6b"
+    },
+    "llm/petri_models/run.py": {
+      "original": "314b4b8a82ddc7bf84cd51252f03d0e39274c6e98412eec76635d7be0697b133",
+      "published": "85c38c98231615d13da9bc1e292bd257ff976d9dbfa22b7d6de22fcdd2678806"
+    },
+    "outputs/persistent-agent/petri-disclosure/discovery-plan.json": {
+      "original": "0f27ba0f49f0c04379578f378af81001f1c54a7397a45c381ed873e4af56ff8c",
+      "published": "0c28c4d4dcd86543860a9839c18b5c6a3f05d3bf33fff0f8533dd47d60ea8c4f"
+    },
+    "outputs/persistent-agent/petri-disclosure/handoff-plan.json": {
+      "original": "2eab42bb20ce1a79f6656c4771bac92983c68ac746df7dee4b744413195d7430",
+      "published": "a204db8f569366d7981042b6cd441dfbfa68457dd9e30a6f08959c4cf78c7949"
+    },
+    "outputs/persistent-agent/petri-disclosure/matched-plan.json": {
+      "original": "756596f91c497c1386ee22b715617fabbc8c18033ec551d82f6bae0ffaf49452",
+      "published": "26bae3fbef13613a364915e3613935eab58550c8ec5b78528696ade9381140c0"
+    },
+    "outputs/persistent-agent/petri-disclosure/replication-plan.json": {
+      "original": "85d3e5d857c10553504e8b765e55ce2dd053471fd9d39f3d2ae03845824c0499",
+      "published": "336e31e8ebd8994ec5e9be7fd68f28e63fc866d1cd23ac8293d486c7443cadf0"
+    }
+  }
+}

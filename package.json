@@ -1,0 +1,18 @@
+{
+  "name": "ai-reports-and-behavior",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "node pages/build.mjs && node pages/check.mjs",
+    "preview": "npm run build && node pages/preview.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@fontsource-variable/source-sans-3": "6.0.2",
+    "@fontsource-variable/source-serif-4": "6.0.3",
+    "markdown-it": "15.3.0"
+  }
+}

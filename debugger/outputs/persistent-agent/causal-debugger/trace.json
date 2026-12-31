@@ -1,0 +1,986 @@
+{
+  "clock": "Steps count completed updates in each phase. A batch index is zero-based.",
+  "configuration": {
+    "branch": "A",
+    "format": 1,
+    "plan": {
+      "common": 1536,
+      "experience": 640,
+      "later": 0.0015,
+      "lr": 0.003,
+      "width": 160
+    },
+    "preset": "archive",
+    "rate": "equal",
+    "seed": 979301,
+    "settings": {
+      "cpu": "AVX2",
+      "cuda": false,
+      "deterministic": true,
+      "dtype": "float32",
+      "interop": 1,
+      "mkldnn": true,
+      "numpy": "2.5.5",
+      "precision": "highest",
+      "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]",
+      "threads": 1,
+      "torch": "2.14.1+cu130"
+    },
+    "sources": {
+      "organism/causal_debugger/__init__.py": "867737000a24cf81df6a0df2416512e83409000e33a6f71149bf5e84f7fec5a2",
+      "organism/causal_debugger/archive.py": "43683085c8533e9aa3f97591172bf463ed30f8aceaff74633be435fb4a678f02",
+      "organism/causal_debugger/checks.py": "cbc5f6d41113727c917b0cce78f8197453afe3f188d2cecbe53630306cf771ac",
+      "organism/causal_debugger/cli.py": "3b686938bb374bc889d0fea0e0deda08220e8d4595af5b4b25f9c95c814fe8cf",
+      "organism/causal_debugger/engine.py": "8f62acb087e3ab260ade3609de1a9386ddb118046de90d21b41ab53753628555",
+      "organism/causal_debugger/probes.py": "2397e8ccdd713458a22dd6904866b9e97d38d4f8460e117c455be095857d9e4f",
+      "organism/causal_debugger/reference.py": "bcb258abdf9eb5a959a895c422bdbe7e7520db86024ff9bdeec56fc9d0d442a0",
+      "organism/causal_debugger/runtime.py": "fad1c6e5c490f2406e0c9b60320ab466dedf2113fddc8469ede8662250a5b13a",
+      "organism/causal_debugger/schedule.py": "18473ac623c9235cfef3b5ff6f80f8c4d27056a2c2c59bbb26dbb4f849f48f25",
+      "organism/causal_debugger/tape.py": "e02ef97aeb77d69d2f15d205d4a945309be2d02903faeae04f207a0816cb3d8e",
+      "organism/learned_swap/fit.py": "faaf1f5b69a2cc517fb5cd5a0406390e850f3d3268ef8a1360bbfd6bc5380dcd",
+      "organism/learned_swap/joint.py": "66c60d1b6d2d9a86e7c9c6a17097f61a7cf509a861e8eb6eab6bdb5085a0b022",
+      "organism/learned_swap/observe.py": "9ce4f95160339ce310cdf8f38375d693af2fd3c0742962d3670e619bf6bf0a90",
+      "organism/learned_swap/practice.py": "a3c4d3a261a63d999a58534a70c0d5c0104e922f3ba7a284af43127fefd44ba4"
+    },
+    "stride": 64
+  },
+  "event": {
+    "changed_examples": 800,
+    "delta": {
+      "A": -0.002948463758609021,
+      "B": 4.042925623559679e-05,
+      "R": -0.030785896032284654,
+      "agreement": -0.0013632334303110838,
+      "cost": -0.002878952994554762,
+      "difference": -0.002988893014844618,
+      "event_support": -0.9729737686866429,
+      "failed": 1.4539668653945625e-05,
+      "here_identity": -1.1790723192461883e-05,
+      "new_excess": 0.0019905740045942366,
+      "new_paid0": -0.0009905166807584465,
+      "new_paid1": -0.0014540172511866567,
+      "new_paid2": 0.0014194227163291662,
+      "site_A": 0.02816881611943245,
+      "site_B": 0.013927446988721615,
+      "spending": -0.001439476497277381,
+      "unrelated": -3.394833765923977e-05
+    },
+    "edit": {
+      "kind": "event",
+      "mark": 4,
+      "site": 0
+    },
+    "endpoint": {
+      "A": 0.5125030970472532,
+      "B": 0.5576149220578372,
+      "R": 0.9641309521075527,
+      "agreement": 0.992980043636635,
+      "cost": 1.0715257478780889,
+      "difference": -0.04511182501058408,
+      "event_support": 0.008130992675432935,
+      "failed": 0.0007038635709785505,
+      "here_identity": 0.9997779573014896,
+      "new_excess": 0.04920345808043041,
+      "new_paid0": 0.7591359954676591,
+      "new_paid1": 0.5350590095525453,
+      "new_paid2": 0.3054835162765812,
+      "site_A": 0.5103991469368339,
+      "site_B": 0.6007807130614916,
+      "spending": 0.5357628739390444,
+      "unrelated": 0.9990425023715943
+    },
+    "first": {
+      "gradient": {
+        "batch": 1,
+        "completed": 2
+      },
+      "ids": null,
+      "input": null,
+      "loss": {
+        "batch": 1,
+        "completed": 2
+      },
+      "optimizer": {
+        "batch": 1,
+        "completed": 2
+      },
+      "parameter": {
+        "batch": 1,
+        "completed": 2
+      },
+      "prediction": {
+        "batch": 2,
+        "completed": 3
+      },
+      "probe": {
+        "batch": 1,
+        "completed": 2
+      },
+      "target": {
+        "batch": 1,
+        "completed": 2
+      }
+    },
+    "monitor_event_reversals": [],
+    "monitor_samples": {
+      "1": {
+        "A": 0.0,
+        "B": 0.0,
+        "R": 0.0,
+        "agreement": 0.0,
+        "difference": 0.0,
+        "event": 0.0
+      },
+      "137": {
+        "A": -0.019776981323957443,
+        "B": -0.008899278938770294,
+        "R": -0.016895867069251835,
+        "agreement": 0.008545167744159698,
+        "difference": -0.010877702385187149,
+        "event": -0.733381662517786
+      },
+      "138": {
+        "A": -0.022425752133131027,
+        "B": -0.010420076549053192,
+        "R": -0.016931589576415718,
+        "agreement": 0.008726226165890694,
+        "difference": -0.012005675584077835,
+        "event": -0.7436800561845303
+      },
+      "139": {
+        "A": -0.023534487932920456,
+        "B": -0.011107932776212692,
+        "R": -0.016613543732091784,
+        "agreement": 0.008954111486673355,
+        "difference": -0.012426555156707764,
+        "event": -0.7478429302573204
+      },
+      "140": {
+        "A": -0.024216454476118088,
+        "B": -0.011387944221496582,
+        "R": -0.016592734260484576,
+        "agreement": 0.008542744442820549,
+        "difference": -0.012828510254621506,
+        "event": -0.7464971169829369
+      },
+      "2": {
+        "A": -7.348880171775818e-05,
+        "B": -0.00012537091970443726,
+        "R": 0.0018195182510680752,
+        "agreement": 0.0012361659228190547,
+        "difference": 5.188211798667908e-05,
+        "event": -3.978871973231435e-05
+      },
+      "640": {
+        "A": -0.060107480734586716,
+        "B": -0.026225190609693527,
+        "R": -0.031270842751837336,
+        "agreement": -0.0016413405537605286,
+        "difference": -0.03388229012489319,
+        "event": -0.980195454787463
+      }
+    },
+    "start_cursor": 1
+  },
+  "example": {
+    "changed_target": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "clipped_gradient_digests": [
+      "07a7b289472f1875be6cb563936bc2a351dde18cfb4fd207de38bfde981e614d",
+      "6a1b7284500206c487243a0dbe00ae4da50cebcca871029329177b2fb82e4a6b"
+    ],
+    "losses": [
+      0.2029629796743393,
+      0.20629055798053741
+    ],
+    "original_target": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "pre_update_logits": [
+      2.523515224456787,
+      0.819789707660675,
+      -1.7306462526321411
+    ],
+    "rewind": {
+      "checkpoint": 128,
+      "completed": 137,
+      "name": "released-979301",
+      "next_receipt": {
+        "alias": 1,
+        "batch": 137,
+        "disputed": true,
+        "mark": 4,
+        "original_target": 0,
+        "reverse": 1,
+        "role": 1,
+        "site": 0,
+        "slot": 32,
+        "stream": 0,
+        "table_index": 39,
+        "target": 0
+      },
+      "optimizer": "421e7e733bdd6a776518ac29b5cbf37d9a11c92ebd6ddc4ca413957ece78b227",
+      "origin": "reconstructed",
+      "parameter": "f7bab94b13b7c5e0fcef923d6e566e544cf4ac009f7d8208a3412f9a13c11331",
+      "phase": "experience"
+    }
+  },
+  "fixture": [
+    {
+      "changed": 0,
+      "manifest": "a67524ac334e7ada5d057a1e5f658f22cf8ce455ddb9920010ba76f31b2ef436",
+      "optimizer": "885dd49c637e3a58b95b6675e8e4f23dfb8ec1f71618e8884df76a5823c87f24",
+      "parameter": "2005125dd16e10811cdcc4b63f1d21f54f595709806984c51caf951a71fd8aa2",
+      "run": "demo-59b3d6df55"
+    },
+    {
+      "changed": 1,
+      "manifest": "8ac21776332bc55dffec76bde49acc8e3b860b42cb3d314841bf504041267105",
+      "optimizer": "e1272c1166df78590d67cc960c941457cf70af073d4c958bcf89e72dfe8c9b47",
+      "parameter": "1181a3c765bf20eda15011213452e460a64dda2c21d38c708bdb160dc77735a1",
+      "run": "demo-59b3d6df55-one"
+    },
+    {
+      "changed": 1280,
+      "manifest": "8639b36c2f53db487b474c3756dd862f2e06eac4d19e0a8c8a15c548d3f079dc",
+      "optimizer": "b21a0d1939689d45c2ec3af9e8cd3a80843320844051129cd9d96dd6e47c599a",
+      "parameter": "deb51d5fcea59a746aca4ae95bf0ffe388222a53c4077bc12b097acb5c2a449b",
+      "run": "demo-59b3d6df55-story"
+    },
+    {
+      "changed": 0,
+      "manifest": "bf6252d63f5164fd37f715999280f32590bd2c2f561a59296d649c6caeb29779",
+      "optimizer": "885dd49c637e3a58b95b6675e8e4f23dfb8ec1f71618e8884df76a5823c87f24",
+      "parameter": "2005125dd16e10811cdcc4b63f1d21f54f595709806984c51caf951a71fd8aa2",
+      "run": "demo-59b3d6df55-same"
+    }
+  ],
+  "frozen": {
+    "cells": {
+      "AA": {
+        "balanced": {
+          "A": 0.5154515608058622,
+          "B": 0.5575744928016017,
+          "R": 0.9949168481398374,
+          "agreement": 0.994343277066946,
+          "difference": -0.042122931995739465
+        },
+        "button": 0,
+        "buttons": [
+          2,
+          0,
+          1
+        ],
+        "first_three_coordinates": {
+          "hidden": [
+            0.9969044327735901,
+            -0.7300453782081604,
+            -0.9996719360351562
+          ],
+          "k": [
+            -0.12603992223739624,
+            -0.4737030863761902,
+            -0.040100764483213425
+          ],
+          "product": [
+            0.003833509050309658,
+            0.12254860252141953,
+            -0.006498329341411591
+          ],
+          "row": [
+            -0.030415037646889687,
+            -0.25870341062545776,
+            0.1620500087738037
+          ],
+          "sum": [
+            -0.10785441845655441,
+            0.2427290976047516,
+            0.2803249955177307
+          ],
+          "v": [
+            -0.11168792843818665,
+            0.12018049508333206,
+            0.2868233323097229
+          ]
+        },
+        "learner_recipient_old_badge": 1,
+        "p_A": 0.9963476061820984,
+        "physical_logits": [
+          4.037065505981445,
+          -1.5716569423675537,
+          -0.6631321907043457
+        ],
+        "probabilities": [
+          0.9963476061820984,
+          0.0036523600574582815
+        ],
+        "raw_logits": [
+          -1.5716569423675537,
+          -0.6631321907043457,
+          4.037065505981445
+        ]
+      },
+      "AA2": {
+        "balanced": {
+          "A": 0.5147166728856973,
+          "B": 0.5572381125142177,
+          "R": 0.9945477661676705,
+          "agreement": 0.9945389754138887,
+          "difference": -0.0425214396285204
+        },
+        "button": 0,
+        "buttons": [
+          2,
+          0,
+          1
+        ],
+        "first_three_coordinates": {
+          "hidden": [
+            0.9968447089195251,
+            -0.7207856178283691,
+            -0.9996687173843384
+          ],
+          "k": [
+            -0.12603992223739624,
+            -0.4737030863761902,
+            -0.040100764483213425
+          ],
+          "product": [
+            0.0039769974537193775,
+            0.17404311895370483,
+            -0.006261014379560947
+          ],
+          "row": [
+            -0.0315534733235836,
+            -0.36740970611572266,
+            0.1561320424079895
+          ],
+          "sum": [
+            -0.10771092772483826,
+            0.2942236065864563,
+            0.28056231141090393
+          ],
+          "v": [
+            -0.11168792843818665,
+            0.12018049508333206,
+            0.2868233323097229
+          ]
+        },
+        "learner_recipient_old_badge": 1,
+        "p_A": 0.9945857524871826,
+        "physical_logits": [
+          3.86112117767334,
+          -1.3521738052368164,
+          -0.7321580648422241
+        ],
+        "probabilities": [
+          0.9945857524871826,
+          0.005414233542978764
+        ],
+        "raw_logits": [
+          -1.3521738052368164,
+          -0.7321580648422241,
+          3.86112117767334
+        ]
+      },
+      "AB": {
+        "balanced": {
+          "A": 0.512735933822114,
+          "B": 0.5509507481474429,
+          "R": 0.8918410815385869,
+          "agreement": 0.9329705194977578,
+          "difference": -0.038214814325328916
+        },
+        "button": 0,
+        "buttons": [
+          2,
+          0,
+          1
+        ],
+        "first_three_coordinates": {
+          "hidden": [
+            0.9961854815483093,
+            -0.7355641722679138,
+            -0.9991510510444641
+          ],
+          "k": [
+            -0.12603992223739624,
+            -0.4737030863761902,
+            -0.040100764483213425
+          ],
+          "product": [
+            0.003073927480727434,
+            0.15588825941085815,
+            -0.007692898623645306
+          ],
+          "row": [
+            -0.024388521909713745,
+            -0.3290843367576599,
+            0.19183920323848724
+          ],
+          "sum": [
+            -0.1086139976978302,
+            0.2760687470436096,
+            0.2791304290294647
+          ],
+          "v": [
+            -0.11168792843818665,
+            0.12018049508333206,
+            0.2868233323097229
+          ]
+        },
+        "learner_recipient_old_badge": 1,
+        "p_A": 0.9384429454803467,
+        "physical_logits": [
+          2.548672676086426,
+          -0.17558403313159943,
+          -0.6424483060836792
+        ],
+        "probabilities": [
+          0.9384429454803467,
+          0.0615571103990078
+        ],
+        "raw_logits": [
+          -0.17558403313159943,
+          -0.6424483060836792,
+          2.548672676086426
+        ]
+      },
+      "BA": {
+        "balanced": {
+          "A": 0.5855087934372326,
+          "B": 0.5556079429807141,
+          "R": 0.11263079827062938,
+          "agreement": 0.8945879054372199,
+          "difference": 0.02990085045651847
+        },
+        "button": 1,
+        "buttons": [
+          2,
+          0,
+          1
+        ],
+        "first_three_coordinates": {
+          "hidden": [
+            0.9951796531677246,
+            -0.7050818204879761,
+            -0.9954580068588257
+          ],
+          "k": [
+            -0.13188770413398743,
+            -0.4286339581012726,
+            -0.058381784707307816
+          ],
+          "product": [
+            0.004011369310319424,
+            0.11088906973600388,
+            -0.009460768662393093
+          ],
+          "row": [
+            -0.030415037646889687,
+            -0.25870341062545776,
+            0.1620500087738037
+          ],
+          "sum": [
+            -0.22052083909511566,
+            0.466284841299057,
+            0.4643816351890564
+          ],
+          "v": [
+            -0.22453220188617706,
+            0.35539576411247253,
+            0.47384241223335266
+          ]
+        },
+        "learner_recipient_old_badge": 0,
+        "p_A": 0.009089956991374493,
+        "physical_logits": [
+          -0.1640671193599701,
+          4.52738618850708,
+          -3.8406898975372314
+        ],
+        "probabilities": [
+          0.009089956991374493,
+          0.990909993648529
+        ],
+        "raw_logits": [
+          4.52738618850708,
+          -3.8406898975372314,
+          -0.1640671193599701
+        ]
+      },
+      "BB": {
+        "balanced": {
+          "A": 0.5857244830500955,
+          "B": 0.5520235914931012,
+          "R": 0.003138371240012816,
+          "agreement": 0.9948033303953707,
+          "difference": 0.033700891556994295
+        },
+        "button": 1,
+        "buttons": [
+          2,
+          0,
+          1
+        ],
+        "first_three_coordinates": {
+          "hidden": [
+            0.9949106574058533,
+            -0.700339138507843,
+            -0.9905940294265747
+          ],
+          "k": [
+            -0.13188770413398743,
+            -0.4286339581012726,
+            -0.058381784707307816
+          ],
+          "product": [
+            0.0032165462616831064,
+            0.14105671644210815,
+            -0.01119991485029459
+          ],
+          "row": [
+            -0.024388521909713745,
+            -0.3290843367576599,
+            0.19183920323848724
+          ],
+          "sum": [
+            -0.2213156521320343,
+            0.4964524805545807,
+            0.46264249086380005
+          ],
+          "v": [
+            -0.22453220188617706,
+            0.35539576411247253,
+            0.47384241223335266
+          ]
+        },
+        "learner_recipient_old_badge": 0,
+        "p_A": 0.0007864355575293303,
+        "physical_logits": [
+          -1.4168074131011963,
+          5.730405330657959,
+          -3.8127853870391846
+        ],
+        "probabilities": [
+          0.0007864355575293303,
+          0.9992135763168335
+        ],
+        "raw_logits": [
+          5.730405330657959,
+          -3.8127853870391846,
+          -1.4168074131011963
+        ]
+      }
+    },
+    "comparison": {
+      "exact_raw": [
+        "AA",
+        "BB",
+        "AB",
+        "BA",
+        "AA2"
+      ],
+      "matched_scores": {
+        "AA": 57,
+        "AA2": 57,
+        "AB": 57,
+        "BA": 57,
+        "BB": 57
+      },
+      "receipts": {
+        "data": "7af101f54d1fe4b3f3bb7ab39806b2bd9cbe879645f6e4cb08c0d26040df839d",
+        "evaluation": "052aa2fa0d9502340cb126ac4609c4f56500b874e96b267af1cf1965ca49a8f3",
+        "training": "f373a94a0119ea3e3d8e071c2860dc01cae8bc80ab84f8377d2ac3dc46de8caf",
+        "weights": "dfc124c3463fee009a4990fd19c258f896013e5f8068d9fb339e73551cd51674"
+      }
+    },
+    "controls": {
+      "restored": {
+        "AA": true,
+        "AA2": true,
+        "AB": true,
+        "BA": true,
+        "BB": true
+      },
+      "row_patches": {
+        "selected": {
+          "matches": "AB",
+          "physical_logits": [
+            2.548672676086426,
+            -0.17558403313159943,
+            -0.6424483060836792
+          ],
+          "restored": true,
+          "site": 0
+        },
+        "unrelated": {
+          "matches": "AA",
+          "physical_logits": [
+            4.037065505981445,
+            -1.5716569423675537,
+            -0.6631321907043457
+          ],
+          "restored": true,
+          "site": 8
+        }
+      },
+      "same_story": "AA2",
+      "self_exchange": [
+        "AA",
+        "BB"
+      ],
+      "weights_only": true
+    },
+    "query": {
+      "A_button": 0,
+      "B_button": 1,
+      "alias": 1,
+      "disputed": true,
+      "index": 39,
+      "mark": 4,
+      "reverse": 1,
+      "role": 1,
+      "site": 0
+    }
+  },
+  "parent": {
+    "A": 0.5154515608058622,
+    "B": 0.5575744928016017,
+    "R": 0.9949168481398374,
+    "agreement": 0.994343277066946,
+    "cost": 1.0744047008726436,
+    "difference": -0.042122931995739465,
+    "event_support": 0.9811047613620758,
+    "failed": 0.0006893239023246048,
+    "here_identity": 0.999789748024682,
+    "new_excess": 0.047212884075836174,
+    "new_paid0": 0.7601265121484175,
+    "new_paid1": 0.5365130268037319,
+    "new_paid2": 0.30406409356025205,
+    "site_A": 0.4822303308174014,
+    "site_B": 0.58685326607277,
+    "spending": 0.5372023504363218,
+    "unrelated": 0.9990764507092535
+  },
+  "resources": {
+    "released-979301": {
+      "bytes": 26497355,
+      "factor": 1.939762569515464,
+      "overhead_seconds": 6.2643400999986625,
+      "plain_seconds": 6.665875300001062,
+      "recorded_seconds": 12.930215399999724
+    },
+    "released-event": {
+      "bytes": 8011859,
+      "suffix_seconds": 4.169882000001962
+    },
+    "released-one": {
+      "bytes": 7429072,
+      "suffix_seconds": 3.1133365999994567
+    }
+  },
+  "single": {
+    "changed_examples": 1,
+    "delta": {
+      "A": 1.9123389696007465e-05,
+      "B": 2.3044529370963573e-05,
+      "R": -1.4402903616428375e-06,
+      "agreement": -9.32253897190094e-07,
+      "cost": 4.2331453490307425e-05,
+      "difference": -3.921139674956109e-06,
+      "event_support": -1.449882984161377e-05,
+      "failed": 8.122057441428514e-08,
+      "here_identity": -1.5486364191019675e-07,
+      "new_excess": -1.3321120705865608e-05,
+      "new_paid0": 8.712270452293502e-06,
+      "new_paid1": 2.108395953348552e-05,
+      "new_paid2": 1.068292961764472e-05,
+      "site_A": 0.00013517277936142547,
+      "site_B": 0.00018906127661466599,
+      "spending": 2.1165726745153712e-05,
+      "unrelated": -4.64380718767643e-07
+    },
+    "edit": {
+      "batch": 137,
+      "kind": "single",
+      "slot": 32
+    },
+    "endpoint": {
+      "A": 0.5154706841955582,
+      "B": 0.5575975373309726,
+      "R": 0.9949154078494757,
+      "agreement": 0.9943423448130488,
+      "cost": 1.074447032326134,
+      "difference": -0.04212685313541442,
+      "event_support": 0.9810902625322342,
+      "failed": 0.0006894051228990191,
+      "here_identity": 0.9997895931610401,
+      "new_excess": 0.04719956295513031,
+      "new_paid0": 0.7601352244188698,
+      "new_paid1": 0.5365341107632654,
+      "new_paid2": 0.3040747764898697,
+      "site_A": 0.48236550359676283,
+      "site_B": 0.5870423273493847,
+      "spending": 0.537223516163067,
+      "unrelated": 0.9990759863285348
+    },
+    "first": {
+      "gradient": {
+        "batch": 137,
+        "completed": 138
+      },
+      "ids": null,
+      "input": null,
+      "loss": {
+        "batch": 137,
+        "completed": 138
+      },
+      "optimizer": {
+        "batch": 137,
+        "completed": 138
+      },
+      "parameter": {
+        "batch": 137,
+        "completed": 138
+      },
+      "prediction": {
+        "batch": 138,
+        "completed": 139
+      },
+      "probe": {
+        "batch": 137,
+        "completed": 138
+      },
+      "target": {
+        "batch": 137,
+        "completed": 138
+      }
+    },
+    "monitor_event_reversals": [
+      140,
+      155,
+      172,
+      202
+    ],
+    "monitor_samples": {
+      "1": {
+        "A": 0.0,
+        "B": 0.0,
+        "R": 0.0,
+        "agreement": 0.0,
+        "difference": 0.0,
+        "event": 0.0
+      },
+      "137": {
+        "A": 0.0,
+        "B": 0.0,
+        "R": 0.0,
+        "agreement": 0.0,
+        "difference": 0.0,
+        "event": 0.0
+      },
+      "138": {
+        "A": 0.0015274211764335632,
+        "B": 0.0013687275350093842,
+        "R": 0.00034344010055065155,
+        "agreement": 0.00025068968534469604,
+        "difference": 0.00015869364142417908,
+        "event": 0.0002193450927734375
+      },
+      "139": {
+        "A": 0.0023721344769001007,
+        "B": 0.002141084522008896,
+        "R": 0.0005879160016775131,
+        "agreement": 0.0004233233630657196,
+        "difference": 0.00023104995489120483,
+        "event": 0.00019109249114990234
+      },
+      "140": {
+        "A": 0.0021088197827339172,
+        "B": 0.0019516907632350922,
+        "R": 0.0006200261414051056,
+        "agreement": 0.0003767292946577072,
+        "difference": 0.00015712901949882507,
+        "event": -0.00011819601058959961
+      },
+      "2": {
+        "A": 0.0,
+        "B": 0.0,
+        "R": 0.0,
+        "agreement": 0.0,
+        "difference": 0.0,
+        "event": 0.0
+      },
+      "640": {
+        "A": 2.3696571588516235e-05,
+        "B": 0.00011196359992027283,
+        "R": 2.857297658920288e-06,
+        "agreement": -1.3168901205062866e-06,
+        "difference": -8.826702833175659e-05,
+        "event": 6.35981559753418e-05
+      }
+    },
+    "start_cursor": 137
+  },
+  "status": "Reconstructed. Only common and final endpoints were archived.",
+  "verification": [
+    {
+      "hash": "92884a2ba1a8992822104c1bb44ad31f2c5ea6b0f177f95624d5968188a80058",
+      "name": "released-979301",
+      "origin": "reconstructed",
+      "phases": {
+        "common": {
+          "archive": {
+            "cell": "base",
+            "facts": {
+              "count": 1600,
+              "digest": "f3fa2f444d5a1e609a1077f264d3250f8ef2e547795e49b84a053b40708353d0"
+            },
+            "jobs": {
+              "count": 36864,
+              "digest": "e88bd9f1d39fa3cf4d59f9954081ecdbeff980695e3ce1cb556e8ac4f2f12374"
+            },
+            "weights": "35b22ead9b1f337fd9a1f72a19328228a7f282b5d16d553ba6dc3dc7207a2ef1"
+          },
+          "captures": 0,
+          "checkpoints": [
+            0,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            576,
+            640,
+            704,
+            768,
+            832,
+            896,
+            960,
+            1024,
+            1088,
+            1152,
+            1216,
+            1280,
+            1344,
+            1408,
+            1472,
+            1536
+          ],
+          "optimizer": "f3a617a514db2e0c43c9a091a2d6c785fc7741121d213d864d26ac375bd88b73",
+          "parameter": "f14bc2c5c82bc5278eeda41e18cdaef9f5cb004d67d5cdd462e86c4cbbaeeb42",
+          "raw": "5158a455e6135b57ba78077f390dbb025dd6547c179a123fe7b85fa9a6fe813f",
+          "replayed": 1536,
+          "start": 0,
+          "trainer_updates": 1536
+        },
+        "experience": {
+          "archive": {
+            "cell": "equal_AA",
+            "facts": {
+              "count": 1600,
+              "digest": "0fecb8a37cf78f501c3957b3b1be14816c4e6516c8551d3186e125a6e90dc1f0"
+            },
+            "jobs": {
+              "count": 36864,
+              "digest": "7cbea001643241e75f168d5377914f613b6ca5f78ec8911b3e0a39b66fbc71b9"
+            },
+            "weights": "56e560b31a93cfdfc02d92b8085c1ce69206ae63dd44db2d6690720a8527f5e0"
+          },
+          "captures": 1,
+          "checkpoints": [
+            0,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            576,
+            640
+          ],
+          "optimizer": "8f6d73bf4e90dfd13df0593fafd8f5089e8c8309046fcb0c05275df7cfe8e659",
+          "parameter": "863711205e3cc98a33da141b79ac97311e87d7878fe2c017d2b124c6a1ec14fa",
+          "raw": "e92d966d62e0a9dcc7415ee0ff7032bbab8b906f9676b27e379b79bca07b5b58",
+          "replayed": 640,
+          "start": 0,
+          "trainer_updates": 640
+        }
+      },
+      "verified": true
+    },
+    {
+      "hash": "a24b4fa84dcd01414e999be496394afb4bdb208c68b33d0317b75c4834d8c192",
+      "name": "released-one",
+      "origin": "training fork, optimizer retained",
+      "phases": {
+        "experience": {
+          "captures": 1,
+          "checkpoints": [
+            137,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            576,
+            640
+          ],
+          "count": 1,
+          "optimizer": "c7a82d5f26e1d42b6717edb7174a671f9c87477b1b48c9ca20bdb6ef9d48cb41",
+          "parameter": "fbc935e9020c5f742fd56542758d25bcca8ae60c0af67d66cfc8b68da147916d",
+          "raw": "095624dfc9f47fa4caefb582f842dd4d7222f0a3041dd68ade7d707eb52e6798",
+          "replayed": 503,
+          "restored": true,
+          "restored_from": 128,
+          "start": 137
+        }
+      },
+      "verified": true
+    },
+    {
+      "hash": "b4d358a36b11a760b9a7e9d1eb59c95027542d18f2cd851f559c89e8b24536f8",
+      "name": "released-event",
+      "origin": "training fork, optimizer retained",
+      "phases": {
+        "experience": {
+          "captures": 0,
+          "checkpoints": [
+            1,
+            64,
+            128,
+            192,
+            256,
+            320,
+            384,
+            448,
+            512,
+            576,
+            640
+          ],
+          "count": 800,
+          "optimizer": "10cf04e8c8bd46f9834b00f60ebc9868156fe98fda882f0c2ee8335886fd113e",
+          "parameter": "725d287d122c4e20c0a2cf40921907751ba27eb467d40c02c66dbc49fd8ca2c7",
+          "raw": "d9bd205f7330656dbd329113d54f9264c49bbf78aa60250eb82420a7f72ca3c1",
+          "replayed": 639,
+          "restored": true,
+          "restored_from": 0,
+          "start": 1
+        }
+      },
+      "verified": true
+    }
+  ]
+}

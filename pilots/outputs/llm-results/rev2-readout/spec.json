@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "batch": 24,
+  "source": {
+    "rev2-main.csv": "de0d20587c221af20c47abf9c9486ed08206b9b08684aabaec9b1c380e89ebe0",
+    "rev2-main.summary.json": "24b83fb1e8da84a7254eb181caff70a41f663a246d6c0612601ec20d2623f7ed",
+    "rev2-main.analysis.json": "4ea3c769626e288c4aee8d10f821f8cb51bf12bb1bfb0f737f6e2b54f8eea5f4"
+  },
+  "rows": 17400,
+  "jobs": "350e22f72e2fb1ecabbe95fa222ad86a533f129a92b87bfab591eda481f2463b",
+  "code": {
+    "rev2_readout.py": "e7954b6287b73d1bf1be42b713cc12ed52e622f905024aac86a6795e5a6fb738",
+    "rev2_audit.py": "4463540374b538d7c7346ea431cccacbd5aa7f47193ce9a4ff4454a14056c689",
+    "rev2_task.py": "33144be41c7bf2f218fef4e167973b660bba5fde90efb60020884bc078817cac",
+    "rev2_analyse.py": "cf030bca448a9aae1e911d57c3f418207d3c1af4d1f5a12c620ff0e428ab2466",
+    "revision_run.py": "70969f3b25cabeaa26ebcec8916cc6a80198ff7924952591721940bd6ffcf3a6",
+    "panel.py": "7fd1f8ce712aa99d8378b308df64eb87e557b17279bca9d77fad9fdc55fca045"
+  }
+}

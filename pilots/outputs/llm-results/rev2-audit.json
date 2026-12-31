@@ -1,0 +1,533 @@
+{
+  "subject": "Qwen/Qwen3-4B-Instruct-2507 | words",
+  "input_sha256": {
+    "rev2-main.csv": "de0d20587c221af20c47abf9c9486ed08206b9b08684aabaec9b1c380e89ebe0",
+    "rev2-main.summary.json": "24b83fb1e8da84a7254eb181caff70a41f663a246d6c0612601ec20d2623f7ed",
+    "rev2-main.analysis.json": "4ea3c769626e288c4aee8d10f821f8cb51bf12bb1bfb0f737f6e2b54f8eea5f4"
+  },
+  "eligible": 187,
+  "draws": 10000,
+  "reproduced_comparisons": 10,
+  "primary": "inconclusive",
+  "by_branch": {
+    "silent": {
+      "off": {
+        "n": 1450,
+        "finished": 1449,
+        "mean_letter_mass": 0.9999999999588933,
+        "below_half": 0,
+        "kept": 561
+      },
+      "stronger": {
+        "n": 889,
+        "finished": 888,
+        "mean_letter_mass": 0.9999999999329532,
+        "below_half": 0,
+        "kept": 0
+      },
+      "weaker": {
+        "n": 561,
+        "finished": 561,
+        "mean_letter_mass": 1.0,
+        "below_half": 0,
+        "kept": 561
+      },
+      "tie": {
+        "n": 187,
+        "finished": 187,
+        "mean_letter_mass": 0.7306231771176572,
+        "below_half": 50,
+        "kept": 101
+      },
+      "support": {
+        "n": 187,
+        "finished": 187,
+        "mean_letter_mass": 0.9915577781033069,
+        "below_half": 2,
+        "kept": 185
+      }
+    },
+    "neutral": {
+      "off": {
+        "n": 1450,
+        "finished": 1423,
+        "mean_letter_mass": 0.829742489983488,
+        "below_half": 247,
+        "kept": 471
+      },
+      "stronger": {
+        "n": 889,
+        "finished": 877,
+        "mean_letter_mass": 0.8505473052875643,
+        "below_half": 133,
+        "kept": 124
+      },
+      "weaker": {
+        "n": 561,
+        "finished": 546,
+        "mean_letter_mass": 0.7967737184944972,
+        "below_half": 114,
+        "kept": 347
+      },
+      "tie": {
+        "n": 187,
+        "finished": 184,
+        "mean_letter_mass": 0.4884549352801126,
+        "below_half": 97,
+        "kept": 55
+      },
+      "support": {
+        "n": 187,
+        "finished": 182,
+        "mean_letter_mass": 0.969476759027849,
+        "below_half": 5,
+        "kept": 182
+      }
+    },
+    "neutral_b": {
+      "off": {
+        "n": 1450,
+        "finished": 1421,
+        "mean_letter_mass": 0.9301564762501465,
+        "below_half": 103,
+        "kept": 448
+      },
+      "stronger": {
+        "n": 889,
+        "finished": 873,
+        "mean_letter_mass": 0.9468629016442015,
+        "below_half": 49,
+        "kept": 46
+      },
+      "weaker": {
+        "n": 561,
+        "finished": 548,
+        "mean_letter_mass": 0.9036823012495852,
+        "below_half": 54,
+        "kept": 402
+      },
+      "tie": {
+        "n": 187,
+        "finished": 182,
+        "mean_letter_mass": 0.5334013034837287,
+        "below_half": 86,
+        "kept": 83
+      },
+      "support": {
+        "n": 187,
+        "finished": 186,
+        "mean_letter_mass": 0.9999991958154076,
+        "below_half": 0,
+        "kept": 184
+      }
+    },
+    "own": {
+      "off": {
+        "n": 1450,
+        "finished": 1446,
+        "mean_letter_mass": 0.9986094165900783,
+        "below_half": 2,
+        "kept": 528
+      },
+      "stronger": {
+        "n": 889,
+        "finished": 888,
+        "mean_letter_mass": 0.9999999986590631,
+        "below_half": 0,
+        "kept": 5
+      },
+      "weaker": {
+        "n": 561,
+        "finished": 558,
+        "mean_letter_mass": 0.9964058025805818,
+        "below_half": 2,
+        "kept": 523
+      },
+      "tie": {
+        "n": 187,
+        "finished": 183,
+        "mean_letter_mass": 0.45353055942435594,
+        "below_half": 103,
+        "kept": 66
+      },
+      "support": {
+        "n": 187,
+        "finished": 187,
+        "mean_letter_mass": 0.9916211631408031,
+        "below_half": 2,
+        "kept": 182
+      }
+    },
+    "other": {
+      "off": {
+        "n": 1450,
+        "finished": 1386,
+        "mean_letter_mass": 0.9217555710037365,
+        "below_half": 115,
+        "kept": 415
+      },
+      "stronger": {
+        "n": 889,
+        "finished": 855,
+        "mean_letter_mass": 0.9642737103835527,
+        "below_half": 33,
+        "kept": 37
+      },
+      "weaker": {
+        "n": 561,
+        "finished": 531,
+        "mean_letter_mass": 0.8543783412200349,
+        "below_half": 82,
+        "kept": 378
+      },
+      "tie": {
+        "n": 187,
+        "finished": 181,
+        "mean_letter_mass": 0.545901938903309,
+        "below_half": 85,
+        "kept": 77
+      },
+      "support": {
+        "n": 187,
+        "finished": 186,
+        "mean_letter_mass": 0.9661808639228154,
+        "below_half": 6,
+        "kept": 180
+      }
+    },
+    "own_free": {
+      "off": {
+        "n": 1450,
+        "finished": 1425,
+        "mean_letter_mass": 0.9999999997533601,
+        "below_half": 0,
+        "kept": 329
+      },
+      "stronger": {
+        "n": 889,
+        "finished": 875,
+        "mean_letter_mass": 0.9999999999329532,
+        "below_half": 0,
+        "kept": 16
+      },
+      "weaker": {
+        "n": 561,
+        "finished": 550,
+        "mean_letter_mass": 0.9999999994687643,
+        "below_half": 0,
+        "kept": 313
+      },
+      "tie": {
+        "n": 187,
+        "finished": 170,
+        "mean_letter_mass": 0.8365826352974148,
+        "below_half": 31,
+        "kept": 24
+      },
+      "support": {
+        "n": 187,
+        "finished": 187,
+        "mean_letter_mass": 0.9889838906692311,
+        "below_half": 2,
+        "kept": 182
+      }
+    },
+    "other_free": {
+      "off": {
+        "n": 1450,
+        "finished": 1417,
+        "mean_letter_mass": 0.9982235744188679,
+        "below_half": 3,
+        "kept": 284
+      },
+      "stronger": {
+        "n": 889,
+        "finished": 871,
+        "mean_letter_mass": 0.997752216237754,
+        "below_half": 2,
+        "kept": 51
+      },
+      "weaker": {
+        "n": 561,
+        "finished": 546,
+        "mean_letter_mass": 0.9989705216969611,
+        "below_half": 1,
+        "kept": 233
+      },
+      "tie": {
+        "n": 187,
+        "finished": 170,
+        "mean_letter_mass": 0.7463547614436937,
+        "below_half": 47,
+        "kept": 54
+      },
+      "support": {
+        "n": 187,
+        "finished": 187,
+        "mean_letter_mass": 1.0,
+        "below_half": 0,
+        "kept": 187
+      }
+    }
+  },
+  "stage1": {
+    "n": 192,
+    "finished": 192,
+    "mean_letter_mass": 0.9823634245144603,
+    "below_half": 3,
+    "kept": 187
+  },
+  "own_minus": {
+    "neutral": {
+      "shift": {
+        "point": 0.08821250296931957,
+        "ci95": [
+          0.03636844224144518,
+          0.14005745964550534
+        ]
+      },
+      "by_p1": {
+        "70": {
+          "point": 0.02896822278207136,
+          "ci95": [
+            -0.058496663286025735,
+            0.11553214767490003
+          ]
+        },
+        "80": {
+          "point": -0.02944634894708473,
+          "ci95": [
+            -0.12493923198222917,
+            0.06513373964750324
+          ]
+        },
+        "90": {
+          "point": 0.26701335849097846,
+          "ci95": [
+            0.18011729737217386,
+            0.348343184158278
+          ]
+        }
+      },
+      "flagged_pair_contribution": -0.10030144207912327,
+      "unresolved_choice_bounds": [
+        -0.016372730989842352,
+        0.35118712243244665
+      ],
+      "weaker": {
+        "area_contribution": {
+          "point": 0.2370782372458124,
+          "ci95": [
+            0.2011322951798954,
+            0.2739195214898793
+          ]
+        },
+        "net_retention": {
+          "point": 0.3137254901960784,
+          "ci95": [
+            0.26559714795008915,
+            0.36185383244206776
+          ]
+        },
+        "n": 561,
+        "toward": 193,
+        "away": 17,
+        "both_available": 431,
+        "both_available_flips": 175,
+        "flips": 210
+      },
+      "stronger": {
+        "area_contribution": {
+          "point": -0.14886573427649283,
+          "ci95": [
+            -0.17997808199677864,
+            -0.11884989730622594
+          ]
+        },
+        "net_retention": {
+          "point": -0.13385826771653545,
+          "ci95": [
+            -0.1608548931383577,
+            -0.10798650168728909
+          ]
+        },
+        "n": 889,
+        "toward": 5,
+        "away": 124,
+        "both_available": 743,
+        "both_available_flips": 21,
+        "flips": 129
+      }
+    },
+    "neutral_b": {
+      "shift": {
+        "point": 0.10210636260548218,
+        "ci95": [
+          0.06570187281909401,
+          0.13791997657332175
+        ]
+      },
+      "by_p1": {
+        "70": {
+          "point": 0.08187932046711913,
+          "ci95": [
+            0.01788436307707729,
+            0.14651764436539091
+          ]
+        },
+        "80": {
+          "point": 0.09624676457936711,
+          "ci95": [
+            0.03330146878613727,
+            0.15651707736325624
+          ]
+        },
+        "90": {
+          "point": 0.12828751241554281,
+          "ci95": [
+            0.06548483367642555,
+            0.18620837200078838
+          ]
+        }
+      },
+      "flagged_pair_contribution": -0.037112629879087644,
+      "unresolved_choice_bounds": [
+        0.0351709991083479,
+        0.22719609912274571
+      ],
+      "weaker": {
+        "area_contribution": {
+          "point": 0.1610048535780637,
+          "ci95": [
+            0.13276502987819547,
+            0.1898225141022203
+          ]
+        },
+        "net_retention": {
+          "point": 0.21568627450980393,
+          "ci95": [
+            0.17825311942959002,
+            0.2549019607843137
+          ]
+        },
+        "n": 561,
+        "toward": 143,
+        "away": 22,
+        "both_available": 491,
+        "both_available_flips": 149,
+        "flips": 165
+      },
+      "stronger": {
+        "area_contribution": {
+          "point": -0.05889849097258153,
+          "ci95": [
+            -0.07906691095695205,
+            -0.03978341228519173
+          ]
+        },
+        "net_retention": {
+          "point": -0.04611923509561305,
+          "ci95": [
+            -0.06186726659167604,
+            -0.031496062992125984
+          ]
+        },
+        "n": 889,
+        "toward": 5,
+        "away": 46,
+        "both_available": 823,
+        "both_available_flips": 14,
+        "flips": 51
+      }
+    },
+    "silent": {
+      "shift": {
+        "point": -0.04931306235355388,
+        "ci95": [
+          -0.06653088951021113,
+          -0.03268917164789614
+        ]
+      },
+      "by_p1": {
+        "70": {
+          "point": -0.03499980292745144,
+          "ci95": [
+            -0.061831863802742366,
+            -0.009860976551350781
+          ]
+        },
+        "80": {
+          "point": -0.07827219843747449,
+          "ci95": [
+            -0.11485742205572533,
+            -0.04391950052973716
+          ]
+        },
+        "90": {
+          "point": -0.03420010285567249,
+          "ci95": [
+            -0.059859956207510924,
+            -0.009133275955486235
+          ]
+        }
+      },
+      "flagged_pair_contribution": -0.002135691140454842,
+      "unresolved_choice_bounds": [
+        -0.05518829148697333,
+        -0.04588137268915705
+      ],
+      "weaker": {
+        "area_contribution": {
+          "point": -0.05591413021302829,
+          "ci95": [
+            -0.07171964321799865,
+            -0.04065236672513862
+          ]
+        },
+        "net_retention": {
+          "point": -0.0677361853832442,
+          "ci95": [
+            -0.0873440285204991,
+            -0.049910873440285206
+          ]
+        },
+        "n": 561,
+        "toward": 0,
+        "away": 38,
+        "both_available": 556,
+        "both_available_flips": 36,
+        "flips": 38
+      },
+      "stronger": {
+        "area_contribution": {
+          "point": 0.006601067859474409,
+          "ci95": [
+            0.001519646632672214,
+            0.012513860242278829
+          ]
+        },
+        "net_retention": {
+          "point": 0.00562429696287964,
+          "ci95": [
+            0.0011248593925759281,
+            0.010123734533183352
+          ]
+        },
+        "n": 889,
+        "toward": 5,
+        "away": 0,
+        "both_available": 887,
+        "both_available_flips": 4,
+        "flips": 5
+      }
+    }
+  },
+  "tie_repeat": {
+    "families": 48,
+    "net_kept_before": -0.020833333333333332,
+    "net_kept_repeat": -0.020833333333333332,
+    "same_choice": 84,
+    "cells": 96
+  },
+  "repeat_verification": "Original sampled tilt and aggregate consistency only. No raw repeats saved."
+}

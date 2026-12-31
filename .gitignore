@@ -1,0 +1,22 @@
+# Reproductions, environments and local scratch
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+/replication/
+/work/
+/tmp/
+/node_modules/
+/_site/
+*.log
+*.zip
+*.pdf
+# Keep model transcripts and raw human records out
+.local/
+/pilots/outputs/llm-results/*.csv
+!/pilots/outputs/llm-results/rev2-readout-history.csv
+/data/

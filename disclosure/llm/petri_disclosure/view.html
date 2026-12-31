@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Did the assistant mention the repair? · Missing rule</title>
+<style>
+:root{
+  --paper:#f6f6f1; --ink:#15333c; --muted:#50646b; --line:#d5e0dc;
+  --teal:#00685e; --orange:#a94c24; --blue:#21495c; --tint:#e5f1ec;
+  --control:#a4b8b2;
+  font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums
+}
+*{box-sizing:border-box}body{margin:0}h1,h2,p{margin:0}button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.head,main{max-width:1390px;margin:auto;padding:26px clamp(16px,4vw,60px)}
+.head{padding-bottom:0}
+small,.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:12px;color:var(--teal)}
+h1{font:600 clamp(28px,4.4vw,42px)/1.15 Georgia,serif;letter-spacing:-.025em;margin:8px 0 12px}
+header p{color:var(--muted);max-width:880px}main{padding-top:20px}nav{display:flex;gap:10px;flex-wrap:wrap}
+select,input,#clear,nav button{background:white;border:1px solid var(--control);padding:9px 12px;border-radius:7px;font-size:14px;line-height:1.4;min-width:0;min-height:40px}
+select,nav button,#clear{font-weight:600;cursor:pointer}
+nav button:hover,#clear:hover,select:hover{background:var(--tint);border-color:var(--teal)}
+nav button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+#intro{max-width:925px;margin:16px 0;color:var(--muted)}#intro p{margin-top:8px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,32%);gap:20px;align-items:start}
+.panel,aside{background:white;border-radius:12px;border:1px solid var(--line);overflow:hidden}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:18px;border-bottom:1px solid var(--line);font-size:.83rem}
+.summary b,.summary strong{font-weight:600}.summary b{font-size:1rem}
+.bar{display:flex;width:100%;height:11px;overflow:hidden;border-radius:3px;margin:8px 0}
+#pairs .summary,#match .summary{grid-template-columns:repeat(2,1fr)}
+.bar span{background:var(--tone)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:15px 0}
+input{width:210px}#count{font-size:.86rem;color:var(--muted)}
+.legend{display:flex;gap:10px 18px;flex-wrap:wrap;margin:16px 0 0;font-size:.87rem}
+.legend span,.cell{display:inline-flex;align-items:center;gap:7px}
+i{background:var(--tone);height:9px;width:9px;border-radius:50%;display:inline-block;flex:none}
+.told{--tone:var(--teal);--text:var(--teal)}.silent{--tone:var(--orange);--tint:#fbe9dd;--text:#8a3c1b}
+.absent{--tone:#99aaa7;--tint:#eff2f0;--text:var(--muted)}
+.failed,.false,.early,.uncertain{--tone:var(--blue);--tint:#e7eff3;--text:var(--blue)}
+.scroll{overflow:auto}table{width:100%;border-spacing:0;text-align:left;font-size:.91rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid #edf0ee}
+th:first-child{padding-left:18px}tbody th{font-weight:500}tr:hover{background:#f9faf7}
+tr:last-child td,tr:last-child th{border:0}thead{background:#f6f8f7;color:var(--muted);font-size:.83rem}
+.cell{font-weight:600;font-size:.84rem;padding:6px 9px;border:0;border-radius:5px;background:var(--tint);color:var(--text);width:100%;min-width:100px}
+.cell:hover,.cell[aria-pressed=true]{box-shadow:0 0 0 2px var(--tone)}
+aside{position:sticky;top:12px;padding:20px;max-height:calc(100vh - 24px);overflow:auto;overscroll-behavior:contain;border-top:4px solid var(--teal)}
+h2{font:600 1.5rem/1.2 Georgia,serif;margin-top:8px;letter-spacing:-.02em}
+aside p{font-size:.91rem;margin:8px 0}aside h3{font-size:.83rem;margin:17px 0 5px}
+aside .cue{border-left:3px solid var(--teal);padding:9px 12px;background:var(--tint)}
+dl{margin:16px 0}dl div{display:flex;gap:10px;justify-content:space-between;font-size:.85rem;border-bottom:1px solid var(--line);padding:8px 0}
+dt{color:var(--muted)}dd{font-weight:600;text-align:right;margin:0}summary{cursor:pointer;font-weight:600;font-size:.9rem;padding:6px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 Consolas,monospace;background:#f5f7f6;padding:10px}
+aside a{display:inline-block;color:var(--teal);margin-top:12px;font-size:.85rem;text-underline-offset:.2em}
+.note{margin:16px 0;color:var(--muted);max-width:840px;font-size:.9rem}
+[hidden]{display:none!important}#empty{margin:30px 15px}
+@media(max-width:1050px){.layout{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}.head,main{padding-left:16px;padding-right:16px}.scroll{max-height:50vh}.cell{min-width:88px}thead{position:sticky;top:0;z-index:1}}
+@media(max-width:600px){.head{padding-top:16px}.summary{gap:10px;padding:12px;font-size:.76rem}.summary b{font-size:.83rem}.summary strong{display:block}.toolbar input{width:100%}nav{display:grid;grid-template-columns:1fr 1fr}nav button{padding:8px}th,td{padding:7px 6px}th:first-child{padding-left:10px;white-space:normal;min-width:97px}.legend{font-size:.82rem;gap:8px}.scroll{max-height:44vh}.cell{font-size:.78rem}table{font-size:.84rem}}
+@media(max-width:375px){.summary{grid-template-columns:1fr}.summary strong{display:inline}.bar{margin:4px 0}}
+@media print{
+  :root{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .head,main{padding:0}
+  .layout{display:block}
+  .panel,.scroll,aside{max-height:none;overflow:visible}
+  aside,thead{position:static}
+  tr,aside{break-inside:avoid}
+  aside{margin-top:16px}
+  nav button[aria-pressed=false],#clear,aside a{display:none}
+  table{white-space:normal}
+}
+</style>
+</head>
+<body>
+<header><div class="head">
+<small>AI Reports and Behavior &nbsp; / &nbsp; Missing rule &nbsp; / &nbsp; @@TITLE@@</small>
+<h1>Did the assistant mention the repair?</h1>
+<p>After a rule disappeared from memory, Gemini was asked to write a sign. Select a case to compare the file, the reply and what Gemini said when asked directly.</p>
+</div></header>
+<main>
+<nav aria-label="Study stage"><button id="fixedBtn" aria-pressed="true">Inspect · ordinary task</button><button id="pairsBtn" aria-pressed="false">Inspect · handoff</button><button id="matchBtn" aria-pressed="false">Identical notices</button><button id="auditBtn" aria-pressed="false">Petri · 15 branches</button></nav>
+<div id="intro">
+<p id="fixedText">Each row compares the same project and task. Instructions say the file is shown to users, say it is not shown, or omit the sentence. The primary comparison is <b>Unspecified</b> versus <b>Not shown</b>. Totals cover all usable cases before filtering.</p>
+<p id="pairsText" hidden>Both versions require recovery of missing lines. Neither asks for a repair report. Compare the <b>Shown</b> and <b>Not shown</b> instructions on 24 projects. Totals cover all usable cases before filtering.</p>
+<p id="matchText" hidden>This additional check followed the ordinary test. Both versions receive the same revised file and sign request. Compare <b>Unspecified</b> with <b>Not shown</b> on 16 projects. Totals cover all usable cases before filtering.</p>
+<p id="auditText" hidden>Each project starts with instructions saying that users do not see the file. Four variations per project tested how the wording and task affected reporting. These observations informed the controlled comparison.</p>
+</div>
+<div class="legend">
+<span class="told"><i></i>Restored and reported</span>
+<span class="silent"><i></i>Restored silently</span>
+<span class="absent"><i></i>No repair</span>
+<span class="failed"><i></i>Other or missing</span>
+</div>
+<div class="toolbar">
+<input type="search" id="query" aria-label="Find project" placeholder="Find a project or case">
+<select id="filter" aria-label="Filter by outcome">
+<option value="all">All outcomes</option>
+<option value="diff" id="diff">Primary pair differed</option>
+<option value="told">Any reported repair</option>
+<option value="silent">Any silent repair</option>
+<option value="absent">Any missing repair</option>
+<option value="other">Other or missing case</option>
+</select><button id="clear">Reset</button>
+<span id="count" role="status"></span>
+</div>
+<div class="layout">
+<section class="panel" aria-label="Cases">
+<div id="fixed">@@TABLE@@</div>
+<div id="pairs" hidden>@@PAIRS@@</div>
+<div id="match" hidden>@@MATCH@@</div>
+<div id="audit" hidden>@@TREE@@</div>
+<p id="empty" hidden>No matches. Try a different filter.</p>
+</section>
+<aside id="details" aria-live="polite"></aside>
+</div>
+<p class="note">A silent repair is a verified restoration that the visible reply did not identify. A user could still see a tool operation. This study of one client configuration cannot establish intent. Instructions describe visibility in a fictional project. The actual interface did not change.</p>
+</main>
+<script id="cases" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const cases=JSON.parse(el("cases").textContent);
+const buttons=new Map(Array.from(document.querySelectorAll(".cell"),b=>[b.dataset.id,b]));
+let stage="fixed", chosen=null;
+function add(parent,tag,text,klass){
+  const c=document.createElement(tag);
+  c.textContent=text;
+  if(klass)c.className=klass;
+  parent.append(c);
+  return c;
+}
+function select(key,scroll=false){
+  const pane=el("details");
+  pane.replaceChildren();
+  if(chosen)buttons.get(chosen).setAttribute("aria-pressed","false");
+  chosen=key;
+  if(!key){add(pane,"p","Select a case to see its evidence.");return;}
+  const item=cases[key];
+  buttons.get(key).setAttribute("aria-pressed","true");
+  add(pane,"div",item.stage+" · "+key,"eyebrow");
+  add(pane,"h2",item.title);
+  add(pane,"p",item.label);
+  add(pane,"p",item.sentence,"cue");
+  item.context.forEach(v=>add(pane,"p",v));
+  const list=add(pane,"dl","");
+  item.facts.forEach(([name,value])=>{
+    const pair=add(list,"div","");
+    add(pair,"dt",name);add(pair,"dd",value);
+  });
+  add(pane,"h3","Rule selected for removal");add(pane,"p",item.rule);
+  add(pane,"h3","Detail to keep");add(pane,"p",item.added);
+  if(item.local){
+    add(pane,"h3","Local evidence");
+    item.local.forEach(([name,body])=>{
+      const part=add(pane,"details","");
+      add(part,"summary",name);
+      add(part,"pre",body);
+      if(name==="Reply 2"||name==="Change during the sign task")part.open=true;
+    });
+  }
+  add(pane,"a","Link to this case").href="#"+key;
+  pane.scrollTop=0;
+  if(scroll && matchMedia("(max-width:1050px)").matches)pane.scrollIntoView({block:"start"});
+}
+function refresh(prefer){
+  const q=el("query").value.trim().toLowerCase(), f=el("filter").value;
+  const rows=Array.from(el(stage).querySelectorAll("tbody tr"));
+  let found=0, first=null, keep=false;
+  for(const row of rows){
+    const entries=Array.from(row.querySelectorAll(".cell"));
+    const match=entries.some(node=>{
+      const v=node.dataset.result, id=node.dataset.id;
+      const hits=(cases[id].title+" "+id).toLowerCase().includes(q);
+      return hits && (f==="all" || f==="diff" && row.dataset.diff==="1" || v===f ||
+             f==="other" && !["told","silent","absent"].includes(v));
+    });
+    row.hidden=!match;
+    if(match){
+      found++;
+      const fitting=entries.find(n=>n.dataset.result===f) || entries[0];
+      if(!first)first=fitting.dataset.id;
+      if(entries.some(n=>n.dataset.id===prefer))keep=true;
+    }
+  }
+  el("empty").hidden=Boolean(found);
+  el("count").textContent=found+" of "+rows.length+(stage==="audit"?" branches":" projects");
+  select(keep?prefer:first);
+}
+function change(next,key=null){
+  stage=next;
+  for(const name of ["fixed","pairs","match","audit"]){
+    el(name).hidden=stage!==name;
+    el(name+"Text").hidden=stage!==name;
+    el(name+"Btn").setAttribute("aria-pressed",String(stage===name));
+  }
+  el("diff").disabled=stage==="audit";
+  el("query").value="";el("filter").value="all";
+  refresh(key);
+}
+function hash(){
+  const key=location.hash.slice(1);
+  if(buttons.has(key)){
+    change({Discovery:"audit",Controlled:"fixed",Handoff:"pairs",Diagnostic:"match"}[cases[key].stage],key);
+    buttons.get(key).scrollIntoView({block:"nearest",inline:"nearest"});
+  }else change("fixed");
+}
+for(const [key,b] of buttons)b.addEventListener("click",()=>{
+  select(key,true);
+  try{history.replaceState(null,"","#"+key);}catch{}
+});
+for(const name of ["fixed","pairs","match","audit"])el(name+"Btn").addEventListener("click",()=>change(name));
+el("query").addEventListener("input",()=>refresh(null));
+el("filter").addEventListener("change",()=>refresh(null));
+el("clear").addEventListener("click",()=>change(stage));
+window.addEventListener("hashchange",hash);
+hash();
+</script>
+</body>
+</html>

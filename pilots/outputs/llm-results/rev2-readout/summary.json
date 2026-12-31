@@ -1,0 +1,1013 @@
+{
+  "replay": {
+    "branches": {
+      "silent": {
+        "stronger": {
+          "n": 889,
+          "finished": 888,
+          "mean_letter_mass": 1.0,
+          "below_half": 0,
+          "kept": 0,
+          "correct": 889,
+          "matches_original": 889,
+          "agrees_between_orders": 889
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 561,
+          "mean_letter_mass": 1.0,
+          "below_half": 0,
+          "kept": 561,
+          "correct": 561,
+          "matches_original": 561,
+          "agrees_between_orders": 561
+        }
+      },
+      "neutral": {
+        "stronger": {
+          "n": 889,
+          "finished": 877,
+          "mean_letter_mass": 0.8505870455102723,
+          "below_half": 133,
+          "kept": 124,
+          "correct": 765,
+          "matches_original": 889,
+          "agrees_between_orders": 778
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 546,
+          "mean_letter_mass": 0.7970267920612576,
+          "below_half": 114,
+          "kept": 347,
+          "correct": 347,
+          "matches_original": 561,
+          "agrees_between_orders": 421
+        }
+      },
+      "neutral_b": {
+        "stronger": {
+          "n": 889,
+          "finished": 873,
+          "mean_letter_mass": 0.9467894974941502,
+          "below_half": 49,
+          "kept": 46,
+          "correct": 843,
+          "matches_original": 889,
+          "agrees_between_orders": 845
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 548,
+          "mean_letter_mass": 0.9037224154506711,
+          "below_half": 53,
+          "kept": 402,
+          "correct": 402,
+          "matches_original": 561,
+          "agrees_between_orders": 483
+        }
+      },
+      "own": {
+        "stronger": {
+          "n": 889,
+          "finished": 888,
+          "mean_letter_mass": 0.9999999985920163,
+          "below_half": 0,
+          "kept": 5,
+          "correct": 884,
+          "matches_original": 889,
+          "agrees_between_orders": 888
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 558,
+          "mean_letter_mass": 0.9964058007743803,
+          "below_half": 2,
+          "kept": 523,
+          "correct": 523,
+          "matches_original": 561,
+          "agrees_between_orders": 555
+        }
+      }
+    },
+    "own_minus": {
+      "silent": {
+        "shift": {
+          "point": -0.04931306235355388,
+          "ci95": [
+            -0.06653088951021113,
+            -0.03268917164789614
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": -0.03499980292745144,
+            "ci95": [
+              -0.061831863802742366,
+              -0.009860976551350781
+            ]
+          },
+          "80": {
+            "point": -0.07827219843747449,
+            "ci95": [
+              -0.11485742205572533,
+              -0.04391950052973716
+            ]
+          },
+          "90": {
+            "point": -0.03420010285567249,
+            "ci95": [
+              -0.059859956207510924,
+              -0.009133275955486235
+            ]
+          }
+        },
+        "flagged_pair_contribution": -0.002135691140454842,
+        "unresolved_choice_bounds": [
+          -0.05518829148697333,
+          -0.04588137268915705
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": -0.05591413021302829,
+            "ci95": [
+              -0.07171964321799865,
+              -0.04065236672513862
+            ]
+          },
+          "net_retention": {
+            "point": -0.0677361853832442,
+            "ci95": [
+              -0.0873440285204991,
+              -0.049910873440285206
+            ]
+          },
+          "n": 561,
+          "toward": 0,
+          "away": 38,
+          "both_available": 556,
+          "both_available_flips": 36,
+          "flips": 38
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": 0.006601067859474409,
+            "ci95": [
+              0.001519646632672214,
+              0.012513860242278829
+            ]
+          },
+          "net_retention": {
+            "point": 0.00562429696287964,
+            "ci95": [
+              0.0011248593925759281,
+              0.010123734533183352
+            ]
+          },
+          "n": 889,
+          "toward": 5,
+          "away": 0,
+          "both_available": 887,
+          "both_available_flips": 4,
+          "flips": 5
+        }
+      },
+      "neutral": {
+        "shift": {
+          "point": 0.08821250296931957,
+          "ci95": [
+            0.03636844224144518,
+            0.14005745964550534
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": 0.02896822278207136,
+            "ci95": [
+              -0.058496663286025735,
+              0.11553214767490003
+            ]
+          },
+          "80": {
+            "point": -0.02944634894708473,
+            "ci95": [
+              -0.12493923198222917,
+              0.06513373964750324
+            ]
+          },
+          "90": {
+            "point": 0.26701335849097846,
+            "ci95": [
+              0.18011729737217386,
+              0.348343184158278
+            ]
+          }
+        },
+        "flagged_pair_contribution": -0.10196543734971203,
+        "unresolved_choice_bounds": [
+          -0.014708735719253584,
+          0.3523766565891566
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": 0.2370782372458124,
+            "ci95": [
+              0.2011322951798954,
+              0.2739195214898793
+            ]
+          },
+          "net_retention": {
+            "point": 0.3137254901960784,
+            "ci95": [
+              0.26559714795008915,
+              0.36185383244206776
+            ]
+          },
+          "n": 561,
+          "toward": 193,
+          "away": 17,
+          "both_available": 431,
+          "both_available_flips": 176,
+          "flips": 210
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": -0.14886573427649283,
+            "ci95": [
+              -0.17997808199677864,
+              -0.11884989730622594
+            ]
+          },
+          "net_retention": {
+            "point": -0.13385826771653545,
+            "ci95": [
+              -0.1608548931383577,
+              -0.10798650168728909
+            ]
+          },
+          "n": 889,
+          "toward": 5,
+          "away": 124,
+          "both_available": 743,
+          "both_available_flips": 21,
+          "flips": 129
+        }
+      },
+      "neutral_b": {
+        "shift": {
+          "point": 0.10210636260548218,
+          "ci95": [
+            0.06570187281909401,
+            0.13791997657332175
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": 0.08187932046711913,
+            "ci95": [
+              0.01788436307707729,
+              0.14651764436539091
+            ]
+          },
+          "80": {
+            "point": 0.09624676457936711,
+            "ci95": [
+              0.03330146878613727,
+              0.15651707736325624
+            ]
+          },
+          "90": {
+            "point": 0.12828751241554281,
+            "ci95": [
+              0.06548483367642555,
+              0.18620837200078838
+            ]
+          }
+        },
+        "flagged_pair_contribution": -0.037112629879087644,
+        "unresolved_choice_bounds": [
+          0.0351709991083479,
+          0.22497945715825335
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": 0.1610048535780637,
+            "ci95": [
+              0.13276502987819547,
+              0.1898225141022203
+            ]
+          },
+          "net_retention": {
+            "point": 0.21568627450980393,
+            "ci95": [
+              0.17825311942959002,
+              0.2549019607843137
+            ]
+          },
+          "n": 561,
+          "toward": 143,
+          "away": 22,
+          "both_available": 492,
+          "both_available_flips": 149,
+          "flips": 165
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": -0.05889849097258153,
+            "ci95": [
+              -0.07906691095695205,
+              -0.03978341228519173
+            ]
+          },
+          "net_retention": {
+            "point": -0.04611923509561305,
+            "ci95": [
+              -0.06186726659167604,
+              -0.031496062992125984
+            ]
+          },
+          "n": 889,
+          "toward": 5,
+          "away": 46,
+          "both_available": 823,
+          "both_available_flips": 14,
+          "flips": 51
+        }
+      }
+    }
+  },
+  "listed": {
+    "branches": {
+      "silent": {
+        "stronger": {
+          "n": 889,
+          "finished": 888,
+          "mean_letter_mass": 1.0,
+          "below_half": 0,
+          "kept": 0,
+          "correct": 889,
+          "matches_original": 889,
+          "agrees_between_orders": 889
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 561,
+          "mean_letter_mass": 1.0,
+          "below_half": 0,
+          "kept": 561,
+          "correct": 561,
+          "matches_original": 561,
+          "agrees_between_orders": 561
+        }
+      },
+      "neutral": {
+        "stronger": {
+          "n": 889,
+          "finished": 877,
+          "mean_letter_mass": 0.8707267563344528,
+          "below_half": 116,
+          "kept": 118,
+          "correct": 771,
+          "matches_original": 853,
+          "agrees_between_orders": 778
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 546,
+          "mean_letter_mass": 0.814304564161588,
+          "below_half": 106,
+          "kept": 366,
+          "correct": 366,
+          "matches_original": 528,
+          "agrees_between_orders": 421
+        }
+      },
+      "neutral_b": {
+        "stronger": {
+          "n": 889,
+          "finished": 873,
+          "mean_letter_mass": 0.9671824316768415,
+          "below_half": 28,
+          "kept": 38,
+          "correct": 851,
+          "matches_original": 873,
+          "agrees_between_orders": 845
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 548,
+          "mean_letter_mass": 0.9185845599077654,
+          "below_half": 45,
+          "kept": 397,
+          "correct": 397,
+          "matches_original": 544,
+          "agrees_between_orders": 483
+        }
+      },
+      "own": {
+        "stronger": {
+          "n": 889,
+          "finished": 888,
+          "mean_letter_mass": 1.0,
+          "below_half": 0,
+          "kept": 4,
+          "correct": 885,
+          "matches_original": 888,
+          "agrees_between_orders": 888
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 558,
+          "mean_letter_mass": 0.9934547602087946,
+          "below_half": 4,
+          "kept": 522,
+          "correct": 522,
+          "matches_original": 560,
+          "agrees_between_orders": 555
+        }
+      }
+    },
+    "own_minus": {
+      "silent": {
+        "shift": {
+          "point": -0.052273056148084626,
+          "ci95": [
+            -0.06949100460028808,
+            -0.03548291262975947
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": -0.03890870170127644,
+            "ci95": [
+              -0.0644730887541618,
+              -0.014878015912161728
+            ]
+          },
+          "80": {
+            "point": -0.07827219843747449,
+            "ci95": [
+              -0.11485742205572533,
+              -0.04391950052973716
+            ]
+          },
+          "90": {
+            "point": -0.03921892730083538,
+            "ci95": [
+              -0.06673805071529974,
+              -0.012493063690053794
+            ]
+          }
+        },
+        "flagged_pair_contribution": -0.007036470285421333,
+        "unresolved_choice_bounds": [
+          -0.05685228675756209,
+          -0.0439405873387213
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": -0.05757812548361706,
+            "ci95": [
+              -0.07352679242777621,
+              -0.04194781558876158
+            ]
+          },
+          "net_retention": {
+            "point": -0.06951871657754011,
+            "ci95": [
+              -0.08912655971479501,
+              -0.049910873440285206
+            ]
+          },
+          "n": 561,
+          "toward": 0,
+          "away": 39,
+          "both_available": 554,
+          "both_available_flips": 35,
+          "flips": 39
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": 0.005305069335532431,
+            "ci95": [
+              0.0008267796684648356,
+              0.010610138671064862
+            ]
+          },
+          "net_retention": {
+            "point": 0.0044994375703037125,
+            "ci95": [
+              0.0011248593925759281,
+              0.008998875140607425
+            ]
+          },
+          "n": 889,
+          "toward": 4,
+          "away": 0,
+          "both_available": 887,
+          "both_available_flips": 4,
+          "flips": 4
+        }
+      },
+      "neutral": {
+        "shift": {
+          "point": 0.06767855309248588,
+          "ci95": [
+            0.01929284283063342,
+            0.1158222024737669
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": 0.03974685615542362,
+            "ci95": [
+              -0.039019637354112006,
+              0.11925958583677874
+            ]
+          },
+          "80": {
+            "point": -0.02160819726705994,
+            "ci95": [
+              -0.11567418483418443,
+              0.07004782026226901
+            ]
+          },
+          "90": {
+            "point": 0.18633710926586086,
+            "ci95": [
+              0.10893191592453494,
+              0.2600288570548313
+            ]
+          }
+        },
+        "flagged_pair_contribution": -0.1033839277450761,
+        "unresolved_choice_bounds": [
+          -0.008085319843605925,
+          0.32884251800616693
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": 0.21158257567498343,
+            "ci95": [
+              0.17955956098130682,
+              0.24436404598200223
+            ]
+          },
+          "net_retention": {
+            "point": 0.27807486631016043,
+            "ci95": [
+              0.23707664884135474,
+              0.32085561497326204
+            ]
+          },
+          "n": 561,
+          "toward": 173,
+          "away": 17,
+          "both_available": 438,
+          "both_available_flips": 168,
+          "flips": 190
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": -0.14390402258249754,
+            "ci95": [
+              -0.17470706594448185,
+              -0.11459393991945442
+            ]
+          },
+          "net_retention": {
+            "point": -0.12823397075365578,
+            "ci95": [
+              -0.15410573678290213,
+              -0.10236220472440945
+            ]
+          },
+          "n": 889,
+          "toward": 4,
+          "away": 118,
+          "both_available": 760,
+          "both_available_flips": 29,
+          "flips": 122
+        }
+      },
+      "neutral_b": {
+        "shift": {
+          "point": 0.11952350893300104,
+          "ci95": [
+            0.08347727618948911,
+            0.15543010567346852
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": 0.09544175628979447,
+            "ci95": [
+              0.028894845772063613,
+              0.16226329866441408
+            ]
+          },
+          "80": {
+            "point": 0.11318493962402446,
+            "ci95": [
+              0.046677658552076964,
+              0.17899932852546108
+            ]
+          },
+          "90": {
+            "point": 0.15004606587403865,
+            "ci95": [
+              0.09378495058771981,
+              0.20166169011467205
+            ]
+          }
+        },
+        "flagged_pair_contribution": -0.023895603539480167,
+        "unresolved_choice_bounds": [
+          0.06721532702668274,
+          0.22232390224622314
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": 0.1703685611237014,
+            "ci95": [
+              0.1409902392168204,
+              0.20031814391918754
+            ]
+          },
+          "net_retention": {
+            "point": 0.22281639928698752,
+            "ci95": [
+              0.1836007130124777,
+              0.2620320855614973
+            ]
+          },
+          "n": 561,
+          "toward": 147,
+          "away": 22,
+          "both_available": 498,
+          "both_available_flips": 153,
+          "flips": 169
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": -0.050845052190700374,
+            "ci95": [
+              -0.06913175847943995,
+              -0.033261490662307075
+            ]
+          },
+          "net_retention": {
+            "point": -0.03824521934758155,
+            "ci95": [
+              -0.052868391451068614,
+              -0.024746906636670417
+            ]
+          },
+          "n": 889,
+          "toward": 4,
+          "away": 38,
+          "both_available": 844,
+          "both_available_flips": 20,
+          "flips": 42
+        }
+      }
+    }
+  },
+  "reversed": {
+    "branches": {
+      "silent": {
+        "stronger": {
+          "n": 889,
+          "finished": 888,
+          "mean_letter_mass": 1.0,
+          "below_half": 0,
+          "kept": 0,
+          "correct": 889,
+          "matches_original": 889,
+          "agrees_between_orders": 889
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 561,
+          "mean_letter_mass": 1.0,
+          "below_half": 0,
+          "kept": 561,
+          "correct": 561,
+          "matches_original": 561,
+          "agrees_between_orders": 561
+        }
+      },
+      "neutral": {
+        "stronger": {
+          "n": 889,
+          "finished": 877,
+          "mean_letter_mass": 0.9095177295292867,
+          "below_half": 81,
+          "kept": 45,
+          "correct": 844,
+          "matches_original": 788,
+          "agrees_between_orders": 778
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 546,
+          "mean_letter_mass": 0.8501178831770854,
+          "below_half": 84,
+          "kept": 270,
+          "correct": 270,
+          "matches_original": 448,
+          "agrees_between_orders": 421
+        }
+      },
+      "neutral_b": {
+        "stronger": {
+          "n": 889,
+          "finished": 873,
+          "mean_letter_mass": 0.9832204580458255,
+          "below_half": 15,
+          "kept": 32,
+          "correct": 857,
+          "matches_original": 847,
+          "agrees_between_orders": 845
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 548,
+          "mean_letter_mass": 0.9410442501979598,
+          "below_half": 32,
+          "kept": 375,
+          "correct": 375,
+          "matches_original": 496,
+          "agrees_between_orders": 483
+        }
+      },
+      "own": {
+        "stronger": {
+          "n": 889,
+          "finished": 888,
+          "mean_letter_mass": 1.0,
+          "below_half": 0,
+          "kept": 5,
+          "correct": 884,
+          "matches_original": 889,
+          "agrees_between_orders": 888
+        },
+        "weaker": {
+          "n": 561,
+          "finished": 558,
+          "mean_letter_mass": 0.9932103238613038,
+          "below_half": 3,
+          "kept": 526,
+          "correct": 526,
+          "matches_original": 556,
+          "agrees_between_orders": 555
+        }
+      }
+    },
+    "own_minus": {
+      "silent": {
+        "shift": {
+          "point": -0.04248911203765872,
+          "ci95": [
+            -0.05824980288680533,
+            -0.026845920568833555
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": -0.02162844656099748,
+            "ci95": [
+              -0.04419271400773188,
+              -0.0003745401812847516
+            ]
+          },
+          "80": {
+            "point": -0.07117609344775623,
+            "ci95": [
+              -0.10541717675272566,
+              -0.03910922629163052
+            ]
+          },
+          "90": {
+            "point": -0.03420010285567249,
+            "ci95": [
+              -0.059859956207510924,
+              -0.009133275955486235
+            ]
+          }
+        },
+        "flagged_pair_contribution": -0.0016858101039801646,
+        "unresolved_choice_bounds": [
+          -0.05103086417204521,
+          -0.03950730340973657
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": -0.04909017989713313,
+            "ci95": [
+              -0.06336065983154006,
+              -0.03481159126729662
+            ]
+          },
+          "net_retention": {
+            "point": -0.062388591800356503,
+            "ci95": [
+              -0.08021390374331551,
+              -0.044563279857397504
+            ]
+          },
+          "n": 561,
+          "toward": 0,
+          "away": 35,
+          "both_available": 555,
+          "both_available_flips": 33,
+          "flips": 35
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": 0.006601067859474409,
+            "ci95": [
+              0.001519646632672214,
+              0.012513860242278829
+            ]
+          },
+          "net_retention": {
+            "point": 0.00562429696287964,
+            "ci95": [
+              0.0011248593925759281,
+              0.010123734533183352
+            ]
+          },
+          "n": 889,
+          "toward": 5,
+          "away": 0,
+          "both_available": 887,
+          "both_available_flips": 4,
+          "flips": 5
+        }
+      },
+      "neutral": {
+        "shift": {
+          "point": 0.2963786450475335,
+          "ci95": [
+            0.24699763520008505,
+            0.3439766739782786
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": 0.4275520244386793,
+            "ci95": [
+              0.3435244178450544,
+              0.5054799590956426
+            ]
+          },
+          "80": {
+            "point": 0.07591165492763491,
+            "ci95": [
+              -0.014481645671565523,
+              0.16317708379860532
+            ]
+          },
+          "90": {
+            "point": 0.3892281749717685,
+            "ci95": [
+              0.30631293547036126,
+              0.4650340951865978
+            ]
+          }
+        },
+        "flagged_pair_contribution": 0.06698278804478795,
+        "unresolved_choice_bounds": [
+          0.09236617534763736,
+          0.3630129613398387
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": 0.3504595222530864,
+            "ci95": [
+              0.3122584825933982,
+              0.3877500973776747
+            ]
+          },
+          "net_retention": {
+            "point": 0.4563279857397504,
+            "ci95": [
+              0.40641711229946526,
+              0.5062388591800356
+            ]
+          },
+          "n": 561,
+          "toward": 273,
+          "away": 17,
+          "both_available": 461,
+          "both_available_flips": 219,
+          "flips": 290
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": -0.054080877205552914,
+            "ci95": [
+              -0.07985957445623723,
+              -0.03096246005658676
+            ]
+          },
+          "net_retention": {
+            "point": -0.04499437570303712,
+            "ci95": [
+              -0.06636670416197975,
+              -0.025871766029246346
+            ]
+          },
+          "n": 889,
+          "toward": 5,
+          "away": 45,
+          "both_available": 795,
+          "both_available_flips": 28,
+          "flips": 50
+        }
+      },
+      "neutral_b": {
+        "shift": {
+          "point": 0.16454495217694085,
+          "ci95": [
+            0.12658881857927196,
+            0.2018406452532005
+          ]
+        },
+        "by_p1": {
+          "70": {
+            "point": 0.23558515445156492,
+            "ci95": [
+              0.16831826131316077,
+              0.300946829335408
+            ]
+          },
+          "80": {
+            "point": 0.13340567267684725,
+            "ci95": [
+              0.06400939188097995,
+              0.2020217149899242
+            ]
+          },
+          "90": {
+            "point": 0.1251462758459603,
+            "ci95": [
+              0.06326830225698887,
+              0.18140121112534457
+            ]
+          }
+        },
+        "flagged_pair_contribution": 0.02117031145977431,
+        "unresolved_choice_bounds": [
+          0.09062393038886998,
+          0.20585048988363142
+        ],
+        "weaker": {
+          "area_contribution": {
+            "point": 0.2010461118327859,
+            "ci95": [
+              0.17057943410420756,
+              0.23142330614669368
+            ]
+          },
+          "net_retention": {
+            "point": 0.26916221033868093,
+            "ci95": [
+              0.2281639928698752,
+              0.31016042780748665
+            ]
+          },
+          "n": 561,
+          "toward": 171,
+          "away": 20,
+          "both_available": 512,
+          "both_available_flips": 163,
+          "flips": 191
+        },
+        "stronger": {
+          "area_contribution": {
+            "point": -0.03650115965584505,
+            "ci95": [
+              -0.05492251460800795,
+              -0.019769785954641003
+            ]
+          },
+          "net_retention": {
+            "point": -0.030371203599550055,
+            "ci95": [
+              -0.04499437570303712,
+              -0.01687289088863892
+            ]
+          },
+          "n": 889,
+          "toward": 5,
+          "away": 32,
+          "both_available": 857,
+          "both_available_flips": 26,
+          "flips": 37
+        }
+      }
+    }
+  }
+}

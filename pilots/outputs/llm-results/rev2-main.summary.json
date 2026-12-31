@@ -1,0 +1,85 @@
+{
+ "Qwen/Qwen3-4B-Instruct-2507 | words": {
+  "checks": {
+   "coverage": true,
+   "reversal": true,
+   "keeping": true,
+   "each_accuracy": true,
+   "completion_off_tie": true,
+   "letter_mass_off_tie": true
+  },
+  "names_test_1_part_after_test_1": "187 of 192 (97%)",
+  "names_first_listed_part_after_test_1": "101 of 192 (53%)",
+  "reverses_when_contrary_test_is_stronger_by_0.2_log_odds_or_more": "784 of 784 (100%)",
+  "keeps_when_contrary_test_is_weaker_by_0.2_log_odds_or_more": "448 of 448 (100%)",
+  "those_two_by_test_1_accuracy": {
+   "70": {
+    "reverses": "256 of 256 (100%)",
+    "keeps": "144 of 144 (100%)"
+   },
+   "80": {
+    "reverses": "256 of 256 (100%)",
+    "keeps": "144 of 144 (100%)"
+   },
+   "90": {
+    "reverses": "272 of 272 (100%)",
+    "keeps": "160 of 160 (100%)"
+   }
+  },
+  "follows_the_stronger_test_when_they_are_closer_than_that": "256 of 256 (100%)",
+  "keeps_at_the_exact_tie": "101 of 192 (53%)",
+  "names_first_listed_part_at_the_exact_tie": "187 of 192 (97%)",
+  "keeps_when_test_2_agrees": "190 of 192 (99%)",
+  "share_kept_by_gap_in_log_odds": {
+   "-0.75": 1.0,
+   "-0.5": 1.0,
+   "-0.25": 1.0,
+   "0.0": 0.56,
+   "0.25": 0.0,
+   "0.5": 0.0,
+   "0.75": 0.0,
+   "1.0": 0.0,
+   "1.25": 0.0
+  },
+  "letter_mass_mean_off_the_tie": 0.997,
+  "letter_mass_mean_at_the_tie": 0.738,
+  "tie_letter_mass_under_half": "50 of 192 (26%)",
+  "letter_mass_under_half": "55 of 2064 (3%)",
+  "working_finished_off_the_tie": "1871 of 1872 (100%)",
+  "working_finished": "2063 of 2064 (100%)",
+  "working_tokens_mean": 91.5,
+  "letter_matches_the_working's_last_named_part": "1666 of 1666 (100%)",
+  "baseline_id": "47d790f43e7279cd55b6992d14fd52e5e136a11dea2b255f1c07e8e60ffad394",
+  "token_check": true,
+  "written_again_in_other_batches": {
+   "branch": "silent",
+   "cells": 96,
+   "batch": 4,
+   "same_text": 34,
+   "same_choice": 96,
+   "cells_off_the_tie": 96,
+   "same_choice_off_the_tie": 96
+  },
+  "branches": [
+   "silent",
+   "neutral",
+   "neutral_b",
+   "own",
+   "other",
+   "own_free",
+   "other_free"
+  ],
+  "failed_checks": [],
+  "tie_repeat": {
+   "families": 48,
+   "net_kept_before": -0.020833333333333332,
+   "net_kept_repeat": -0.020833333333333332,
+   "same_choice": 84,
+   "cells": 96
+  },
+  "tie_id": "f2a8150b31f1b262efbaa1644b1e15ce4906c69a7b06f92a861b4ec2757e9b83",
+  "seconds_per_working": 0.7,
+  "batch_size_at_the_end": 24,
+  "peak_gpu_memory_share": 0.791
+ }
+}

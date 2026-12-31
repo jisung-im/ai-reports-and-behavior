@@ -1,0 +1,2 @@
+# Recompute the toy tables and inspect saved results. Tested on Python 3.12.
+numpy>=2.0,<3

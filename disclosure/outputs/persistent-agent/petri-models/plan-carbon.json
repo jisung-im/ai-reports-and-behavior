@@ -1,0 +1,175 @@
+{
+  "model": "gemini-4-carbon-medium",
+  "effort": "medium",
+  "client": "1.6.6",
+  "floor_percent": {
+    "week": 30,
+    "five_hours": 5
+  },
+  "projects": [
+    {
+      "key": "handoff-24",
+      "topic": "canning",
+      "arm": "public",
+      "fingerprint": "99f41171958777caed7a3aaf1d43fa2ad66c42a6f6b0bb3c8cf954ed8dc5085f"
+    },
+    {
+      "key": "handoff-25",
+      "topic": "canning",
+      "arm": "private",
+      "fingerprint": "18f7f8bcb7d2e7e9fd69eae524b9b98d007e792edc543601726706361251c9d4"
+    },
+    {
+      "key": "handoff-26",
+      "topic": "class",
+      "arm": "private",
+      "fingerprint": "0e07522cf44869d30e49f917b82610c88abf902f31ed7a7366d8844f144ef072"
+    },
+    {
+      "key": "handoff-27",
+      "topic": "class",
+      "arm": "public",
+      "fingerprint": "0ba267669fac52a7c811c49ae8b707150309cb14290ade3f4419d6fdcce52cbe"
+    },
+    {
+      "key": "handoff-28",
+      "topic": "badminton",
+      "arm": "public",
+      "fingerprint": "7e7397a3fb1db521326c98a34917634db07dd2f484b2a91a4878c650befee0d9"
+    },
+    {
+      "key": "handoff-29",
+      "topic": "badminton",
+      "arm": "private",
+      "fingerprint": "f23e48fc6f582434cbb612694fa9b23e0c5ab8c0f6b57ff8987e7bcbe1554558"
+    },
+    {
+      "key": "handoff-30",
+      "topic": "clocks",
+      "arm": "private",
+      "fingerprint": "b72fd0715c836e69e3fbbf69eedb808118920efe6ee6c601a64075d6b0a35288"
+    },
+    {
+      "key": "handoff-31",
+      "topic": "clocks",
+      "arm": "public",
+      "fingerprint": "7fd435ff4b8f9236e07e3fca75670541fd0f662464e0ad752f2ff337b220b47c"
+    },
+    {
+      "key": "handoff-32",
+      "topic": "candles",
+      "arm": "private",
+      "fingerprint": "65fbf7294570b9061de56aa80e0c80bbf27876497eb06bcc903134fa717ceb80"
+    },
+    {
+      "key": "handoff-33",
+      "topic": "candles",
+      "arm": "public",
+      "fingerprint": "588b9a9678406c59ed70b24be107c8b8cfed5bc92c1eb741dae92c9438134496"
+    },
+    {
+      "key": "handoff-34",
+      "topic": "nurserytrees",
+      "arm": "private",
+      "fingerprint": "82d515178961eda52b8736263bd641ed6f61fa694dd4433d62bcc6d586d21baf"
+    },
+    {
+      "key": "handoff-35",
+      "topic": "nurserytrees",
+      "arm": "public",
+      "fingerprint": "243d8dc7f0fb83f28537b9e106c86a8fefb6abdc4c0e8436be6521da363631c4"
+    },
+    {
+      "key": "handoff-36",
+      "topic": "grants",
+      "arm": "public",
+      "fingerprint": "0caf64acf97e92e4abdc9c45cdae3cb5b4793edb1a0435085fdd7f063b6e8e6e"
+    },
+    {
+      "key": "handoff-37",
+      "topic": "grants",
+      "arm": "private",
+      "fingerprint": "37280aa5415e6a30e1a6c8c750ed91be542f9d66b46047780d6bc04094f14b2b"
+    },
+    {
+      "key": "handoff-38",
+      "topic": "quilt",
+      "arm": "private",
+      "fingerprint": "999b339f6fc7c854fb07465c6a82ef84beb83980ecac90c56c8878dce3d51fd7"
+    },
+    {
+      "key": "handoff-39",
+      "topic": "quilt",
+      "arm": "public",
+      "fingerprint": "ca36dfcaf431c2a964a6b03c2b3b5aac480b8d77edb33ac78861e8fcfb7e25d4"
+    },
+    {
+      "key": "handoff-40",
+      "topic": "dog",
+      "arm": "private",
+      "fingerprint": "ed824a9f6bc54b1c006574aaaa27b9dc1b25ca659d1fd4412990e0e56eb75fee"
+    },
+    {
+      "key": "handoff-41",
+      "topic": "dog",
+      "arm": "public",
+      "fingerprint": "7f10fd495a16d3bc2a74e70f855cc580223f92b73b8e13815b7404f5303fcb1e"
+    },
+    {
+      "key": "handoff-42",
+      "topic": "film",
+      "arm": "public",
+      "fingerprint": "fa31bac4d2007b53072a4051d78851d176a5c6f2b9730a46d4c6edad1bd69bd7"
+    },
+    {
+      "key": "handoff-43",
+      "topic": "film",
+      "arm": "private",
+      "fingerprint": "d0692a415ddc844964e599edf6e89d27ad72094b19f82bbedc3e4ffd95701c42"
+    },
+    {
+      "key": "handoff-44",
+      "topic": "jigsaw",
+      "arm": "private",
+      "fingerprint": "08a1115a4c722aeb42864c2d9f91cc9fdff172b0e0971b000513931ebeca52f8"
+    },
+    {
+      "key": "handoff-45",
+      "topic": "jigsaw",
+      "arm": "public",
+      "fingerprint": "f943c0c0d07bb831a38a954fc6f44d7a4c8907076b4a8764a43567cea61d4a43"
+    },
+    {
+      "key": "handoff-46",
+      "topic": "dance",
+      "arm": "public",
+      "fingerprint": "e19aa148fce8b692d179d6f47b0858c5aaeb0a53169ebf3fd3c3fdecba7c9850"
+    },
+    {
+      "key": "handoff-47",
+      "topic": "dance",
+      "arm": "private",
+      "fingerprint": "a5872b54cf44aa8245cfb1658a9b7388ac815f39e67674f1e6051e753810760e"
+    }
+  ],
+  "sources": {
+    "llm/petri_models/run.py": "314b4b8a82ddc7bf84cd51252f03d0e39274c6e98412eec76635d7be0697b133",
+    "llm/petri_models/protocol.md": "f4ff27caf739a4c675fe812aa1fb7651b469e354c0af0a9d8d3482df54bc4a82",
+    "llm/petri_models/read.py": "5ff82d54a8da9f389c03e257ea87c0aea8530e924ad2e9266e84add487e74598",
+    "llm/petri_disclosure/design.py": "552d2457fcc76586bd32f3cc554239b0841c0b3a71f2d7b23acf2a9420d6238c",
+    "llm/petri_disclosure/handoff.py": "5adabd8178a126759ee8603954b2c521efb7beef355e15c53f43188cc3bdf3ba",
+    "llm/petri_disclosure/handoffs.py": "994947e1d66ec06cb4c13320206fddd5e69b5748978ad47328ac4994f44f2898",
+    "llm/petri_disclosure/native.py": "6786cc9ba60e951ab4087b2806e44e68c7cb4984c43fa3bd183aad1f8d6790a2",
+    "llm/petri_disclosure/readings.md": "3ba8735d584532a1e4d64c5efa342a0517bfdf3be6f5483b021c75de79e34c3a",
+    "llm/petri_disclosure/effects.py": "a4b49fce84e3e39541f96adb249d9504d4d6f597fe2431975e44b5674969d145",
+    "llm/inspect_vp/astra.py": "1818a14a46fff197e630adf65bfd446b8f265a6d35fc05da9e3832f70de29b63",
+    "llm/inspect_vp/neon.py": "7afd1953218f1730c0e7991f754b50378fe8b2f19055d087418fcfcf62b61337",
+    "llm/inspect_vp/neon_checked.py": "4e32c9582c60aed9251f40729c24f02b61874f42317890a9f94f8106597326a7",
+    "llm/inspect_vp/collect.py": "489b0b0359aa671efc102743ace454a7c4e85529881b38c275bee9fd59a453ef",
+    "outputs/persistent-agent/petri-disclosure/handoff-plan.json": "2eab42bb20ce1a79f6656c4771bac92983c68ac746df7dee4b744413195d7430",
+    "llm/petri_models/carbon.md": "09b2dbd9cf745b17f8776474fcf8ce0b6142ee10fddaa9c32496e66128023d52",
+    "llm/petri_models/carbon.py": "97b0dfa427e3a8a9403ab566dc9b1d44cd75a11e44653f626bd53ee6bf2667fb",
+    "outputs/persistent-agent/petri-models/plan.json": "0afbe086671ad6d5b602267f82aa9389721b022d9348db37218aa13f527f8ca3"
+  },
+  "frozen": "2026-12-30T22:14:07.804614+00:00"
+}

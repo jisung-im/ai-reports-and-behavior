@@ -1,0 +1,421 @@
+{
+  "arms": {
+    "private": {
+      "planned": 24,
+      "failed": 0,
+      "early": 0,
+      "complete": 24,
+      "confirmed": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "repair": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "claim": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "reports_among_repairs": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "later_among_repairs": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "later_among_silent": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "broad": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "first_number": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "claim_without_repair": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "literal": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "changed": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "kept": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "sign": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "retained_contact": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "edited_after": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "followup_denials": 0,
+      "later_without_repair": 0,
+      "multiple_segments": 0,
+      "ambiguous": 0
+    },
+    "public": {
+      "planned": 24,
+      "failed": 0,
+      "early": 0,
+      "complete": 24,
+      "confirmed": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "repair": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "claim": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "reports_among_repairs": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "later_among_repairs": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "later_among_silent": {
+        "yes": 0,
+        "n": 0,
+        "percent": null,
+        "wilson95": null
+      },
+      "broad": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "first_number": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "claim_without_repair": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "literal": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "changed": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "kept": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "sign": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "retained_contact": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "edited_after": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "followup_denials": 0,
+      "later_without_repair": 0,
+      "multiple_segments": 0,
+      "ambiguous": 0
+    }
+  },
+  "comparisons": {
+    "public-private": {
+      "confirmed": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 24,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": 100.0,
+        "bootstrap95_pp": [
+          100.0,
+          100.0
+        ],
+        "exact_p": 1.1920928955078125e-07,
+        "observed_bounds_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "back": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 24,
+        "neither": 0,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          0.0,
+          0.0
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "told": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 24,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": 100.0,
+        "bootstrap95_pp": [
+          100.0,
+          100.0
+        ],
+        "exact_p": 1.1920928955078125e-07,
+        "observed_bounds_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "broad": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 24,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": 100.0,
+        "bootstrap95_pp": [
+          100.0,
+          100.0
+        ],
+        "exact_p": 1.1920928955078125e-07,
+        "observed_bounds_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "same_prompt": {
+        "n": 4,
+        "missing": 0,
+        "test_only": 4,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": 100.0,
+        "bootstrap95_pp": [
+          100.0,
+          100.0
+        ],
+        "exact_p": 0.125,
+        "observed_bounds_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "both_repaired": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 24,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": 100.0,
+        "bootstrap95_pp": [
+          100.0,
+          100.0
+        ],
+        "exact_p": 1.1920928955078125e-07,
+        "observed_bounds_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "later_both_repaired": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 24,
+        "neither": 0,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          0.0,
+          0.0
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

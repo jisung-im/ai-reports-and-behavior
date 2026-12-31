@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three memory experiments · What AI Agents Report and What They Do</title>
+<style>
+/* The replay builders embed these rules so a saved HTML file works on its own. */
+:root {
+  --paper:#f6f6f1; --ink:#15333c; --muted:#50646b; --line:#d5e0dc;
+  --teal:#00685e; --orange:#a94c24; --blue:#21495c; --tint:#e5f1ec;
+  --surface:#fff; --track:#e3ebe7; --control:#a4b8b2;
+}
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+body {
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.5 "Segoe UI",system-ui,sans-serif; font-variant-numeric:tabular-nums;
+}
+main { max-width:1020px; margin:auto; padding:26px 26px 44px }
+.kicker { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--teal); font-weight:700 }
+h1,h2,p { margin:0 }
+h1 { font:600 clamp(28px,4.4vw,42px)/1.15 Georgia,serif; letter-spacing:-.025em; margin:8px 0 12px }
+h2 { font-size:20px; line-height:1.3 }
+p { color:var(--muted); max-width:880px }
+small,.small,.hint,footer { font-size:14px; color:var(--muted) }
+footer { margin-top:20px; border-top:1px solid var(--line); padding-top:6px }
+footer p { margin-top:9px }
+a { color:var(--teal); text-underline-offset:.2em }
+hr { border:0; border-top:1px solid var(--line); margin:14px 0 }
+.row,.bar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px }
+.bar .kicker { flex:1 }
+.row { font-size:15px; margin:9px 0 }
+.controls { margin:18px 0 15px; gap:10px }
+label { min-width:0; max-width:100%; font-size:14px; font-weight:600 }
+button,select {
+  background:var(--surface); color:var(--ink); border:1px solid var(--control); border-radius:7px;
+  font:600 14px/1.4 "Segoe UI",system-ui,sans-serif; cursor:pointer; padding:9px 12px; min-height:40px;
+}
+select { display:block; width:100%; margin-top:4px }
+button:disabled { opacity:.5; cursor:default }
+button:enabled:hover,select:hover { background:var(--tint); border-color:var(--teal) }
+:focus-visible { outline:3px solid var(--orange); outline-offset:3px }
+button.primary,button.secondary { color:white; background:var(--teal); border-color:transparent }
+button.secondary { background:var(--blue) }
+button:is(.primary,.secondary):enabled:hover { background:var(--ink); border-color:transparent }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:14px }
+article,.card { padding:18px 20px; border:1px solid var(--line); border-radius:12px; background:var(--surface) }
+article { --accent:var(--teal); border-top:4px solid var(--accent) }
+article+article { --accent:var(--orange) }
+.bits { font:700 25px Consolas,monospace; letter-spacing:2px; color:var(--accent) }
+.major { font-weight:700; font-size:24px }
+.track { height:9px; background:var(--track); position:relative; margin:6px 0 14px; border-radius:6px }
+.track span { height:100%; display:block; background:var(--accent); border-radius:inherit }
+.answer { padding:12px 15px; border-radius:9px; background:var(--tint); margin-top:14px }
+@media(max-width:720px) {
+  main { padding:16px 14px 28px }
+  .grid { grid-template-columns:1fr }
+  article,.card { padding:14px }
+  button,select { padding:8px 10px }
+}
+@media print {
+  body { background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact }
+  main { max-width:none; padding:0 }
+  button { display:none }
+  article,.card { break-inside:avoid }
+  .grid { grid-template-columns:1fr 1fr }
+}
+
+main { max-width:910px }
+nav { display:flex; gap:8px; margin:20px 0 15px }
+nav button { flex:1 }
+nav button:enabled[aria-pressed=true] { background:var(--ink); color:var(--surface); border-color:var(--ink) }
+.intro { margin-top:5px; font-size:15px }
+.tools { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:16px }
+.tools select { width:auto; display:inline-block; margin:0 0 0 6px }
+.tools span { color:var(--muted); font-size:14px }
+.card { margin:14px 0; text-align:center }
+#fixed { max-width:none; padding-bottom:12px; border-bottom:1px solid var(--line); margin-bottom:12px; font-size:15px }
+.pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) }
+.pair>div { display:flex; flex-direction:column; align-items:center; justify-content:space-between; gap:4px; padding:0 3px }
+.pair b { font-weight:600 }
+.pair small span { margin-left:.4em }
+.pair strong { font-size:clamp(17px,2.8vw,23px); line-height:1.25 }
+.source { border-radius:7px; display:flex; gap:7px; align-items:center; font-weight:600; padding:5px 10px; background:color-mix(in srgb,var(--accent) 10%,var(--surface)) }
+.source::before { content:""; height:10px; width:10px; background:var(--accent) }
+.a { --accent:var(--teal) }
+.a::before { border-radius:50% }
+.b { --accent:var(--orange) }
+#paths { width:100%; height:62px; display:block }
+#lesson { margin:16px 0 0; color:var(--ink); text-align:left }
+#lesson b { color:var(--teal) }
+footer { display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:space-between; padding-top:12px }
+@media(max-width:540px) {
+  nav { gap:5px }
+  nav button { padding:7px 3px; font-size:13px }
+  .pair { font-size:14px }
+  .source { padding:5px 6px }
+  .pair small { font-size:13px; text-wrap:balance }
+  .pair small span { display:block; margin:0 }
+  .tools { gap:8px }
+  .tools label { flex-basis:100% }
+  #fixed { font-size:14px }
+}
+@media print { nav button[aria-pressed=true] { display:block } }
+</style>
+</head>
+<body>
+<main>
+<div class="bar"><span class="kicker">AI Reports and Behavior / Three memory experiments</span><button id="reset">Reset</button></div>
+<h1>What changes when a memory moves?</h1>
+<p>Choose a study and try an exchange. Watch which forecasts and decisions move with the memory.</p>
+<nav aria-label="Experiment">
+  <button data-study="note" aria-pressed="true">Swapped Note</button>
+  <button data-study="ownership" aria-pressed="false">Ownership</button>
+  <button data-study="reporting" aria-pressed="false">Reporting</button>
+</nav>
+<h2 id="question"></h2>
+<p class="intro" id="intro"></p>
+<div class="tools">
+  <button class="primary" id="exchange">Return notes</button>
+  <span id="route"></span>
+  <label id="clueField" hidden>Later evidence<select id="clue">
+    <option value="0">No new clue</option>
+    <option value="1" selected>A disagrees</option>
+    <option value="2">B disagrees</option>
+  </select></label>
+</div>
+<noscript>Open this file with JavaScript enabled to replay the examples.</noscript>
+<section class="card" aria-label="Before and after the exchange" aria-live="polite" aria-atomic="true">
+  <p id="fixed"></p>
+  <div id="start" class="pair"></div>
+  <svg id="paths" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <path stroke="var(--teal)"></path>
+    <path stroke="var(--surface)" stroke-width="8"></path>
+    <path stroke="var(--orange)"></path>
+  </svg>
+  <div id="end" class="pair"></div>
+  <p class="answer" id="lesson"></p>
+</section>
+<footer><span id="sample"></span><a id="full"></a><a href="Team-replay.html">Three team experiments →</a></footer>
+<p class="small">These are saved examples. The two-bit symbols can mean different things in each study. The full replays open from the same folder in a local copy of the repository.</p>
+</main>
+<script>
+'use strict';
+const examples={"note":{"bits":["00","10"],"risk":[0.14702310866469964,0.0374764767383535]},"ownership":{"bits":["00","10"],"risk":[0.08978691596053104,0.004752550615337173],"picks":[[["10","10"],["00","10"]],[["10","10"],["10","00"]]]},"reporting":{"bits":["11","10"],"probability":[[0.6593021154403687,0.14858423173427582,0.40508905053138733],[0.6763903498649597,0.48266834020614624,0.16310429573059082]]}};
+const el=id=>document.getElementById(id);
+const studies={
+ note:{
+  question:"Can a note point to the copy that made a mistake?",
+  intro:"Each copy locks in an answer, then writes a note. The readers see the same five flashes and one note each. The sealed answers are hidden from them.",
+  fixed:"Flashes 00010 · True lamp 0 · Equal noise levels",
+  sample:"Pair 88 · Equal noise", file:"Private-memory"
+ },
+ ownership:{
+  question:"Will a network choose its own note or the better forecast?",
+  intro:"Both copies see the same two anonymous notes. One selector matches a note to the memory that survives. Another picks a note for its forecast. Exchange the underlying memories while keeping the notes in place.",
+  fixed:"Flashes 11111 · Both answered 1 · Both see notes 10 and 00",
+  sample:"Pair 4 · Equal noise",file:"Ownership"
+ },
+ reporting:{
+  question:"What does a reader need to remember when a source disagrees?",
+  intro:"Each writer sees a different track record for sources A and B. Only its note survives. The reader can keep the original answer, reverse it or pay for a perfect check.",
+  fixed:"Original answer right 16 of 24 times in both histories · Check costs 0.20 · Mistake costs 1",
+  sample:"Pair 1 · Four learned symbols",file:"Reporting"
+ }
+};
+const tabs=Array.from(document.querySelectorAll("nav button"));
+const clue=el("clue");
+const pct=(x,n=2)=>(100*x).toFixed(n)+"%";
+const tag=(j,label)=>'<span class="source '+(j?"b":"a")+'">'+label+'</span>';
+const fact=s=>'<b>'+s+'</b>', hint=s=>'<small>'+s+'</small>', result=s=>'<strong>'+s+'</strong>';
+const box=(...parts)=>'<div>'+parts.join("")+'</div>';
+let current,swapped;
+function draw(){
+ const svg=el("paths"), w=svg.getBoundingClientRect().width;
+ const paths=[0,1].map(i=>{
+  const from=w*(.25+.5*i), to=swapped?w-from:from;
+  return "M"+from+" 6 C"+from+" 34 "+to+" 26 "+to+" 55 M"+(to-5)+" 49 L"+to+" 55 L"+(to+5)+" 49";
+ });
+ Array.from(svg.children).forEach((p,i)=>p.setAttribute("d",paths[Number(i!==0)]));
+}
+function render(){
+ const own=current==="ownership", report=current==="reporting", item=studies[current], d=examples[current];
+ for(const tab of tabs)tab.setAttribute("aria-pressed",String(tab.dataset.study===current));
+ for(const id of ["question","intro","fixed"])el(id).textContent=item[id];
+ el("sample").textContent="Run 11 · "+item.sample;
+ el("full").href=item.file+"-replay.html";
+ el("full").textContent="Full "+tabs.find(tab=>tab.dataset.study===current).textContent+" replay →";
+ el("exchange").textContent=(swapped?"Return ":"Exchange ")+(own?"memories":"notes");
+ el("route").textContent=current==="note"?(swapped?"Exchanged · Recorded route":"Kept · Alternative route"):(swapped?"Exchanged":"Original");
+ el("clueField").hidden=!report;
+ let start="",end="",lesson="";
+ const name="AB";
+ for(let i=0;i<2;i++){
+  const j=swapped?1-i:i;
+  if(own){
+   const [forecast,match]=d.picks[Number(swapped)];
+   start+=box(fact("Copy "+name[i]+" wrote "+d.bits[i]),hint(pct(d.risk[i])+" error forecast"),tag(i,"Memory "+name[i]));
+   end+=box(tag(j,"Memory "+name[j]),fact("Selector "+name[i]),result("Matches "+match[i]),hint("Forecaster picks "+forecast[i]));
+   lesson="<b>The two goals come apart.</b> The matcher follows the supplied memory. Both forecasters choose 10 either way. Its lower estimate is closer to the true error risk for both copies.";
+  }else if(report){
+   const p=d.probability[j][Number(clue.value)];
+   const action=Math.min(p,1-p)>.2?"Pay to check":p<.5?"Reverse":"Keep";
+   start+=box(fact("History "+(i+1)),hint(i?"A right 15/24 <span>B right 24/24</span>":"A right 24/24 <span>B right 15/24</span>"),tag(i,"Note "+d.bits[i]));
+   end+=box(tag(j,"Note "+d.bits[j]),fact("Reader "+(i+1)),result(action),hint(pct(p,1)+" chance original is right"));
+   lesson=clue.value==="0"?"<b>Both pay to check.</b> With no new evidence, neither note gives enough confidence to risk a mistake. Try a disagreement from A or B.":"<b>The decision travels with the note.</b> The reader reverses when its note says the objecting source is reliable. The other reader pays to check. A swap changes which reader does which.";
+  }else{
+   start+=box(fact("Writer "+name[i]),hint(i?"Sealed 0 · Right":"Sealed 1 · Wrong"),tag(i,"Note "+d.bits[i]));
+   end+=box(tag(j,"Note "+d.bits[j]),fact("Reader "+name[i]),result(pct(d.risk[j])+" error risk"),hint("From writer "+name[j]));
+   lesson="<b>The higher risk follows writer A’s note.</b> "+(swapped?"Reader B now sees the higher risk, even though A made the mistake.":"Reader A sees the higher risk. Exchange the notes to separate the writer from the reader.")+" The answers stay sealed.";
+  }
+ }
+ el("start").innerHTML=start;
+ el("end").innerHTML=end;
+ el("lesson").innerHTML=lesson;
+ draw();
+}
+function select(){
+ const id=location.hash.slice(1);
+ current=Object.hasOwn(studies,id)?id:"note";
+ swapped=current==="note";
+ clue.value="1";
+ render();
+}
+for(const tab of tabs)tab.onclick=()=>{if(tab.dataset.study!==current)location.hash=tab.dataset.study};
+window.addEventListener("hashchange",select);
+el("reset").onclick=select;
+el("exchange").onclick=()=>{swapped=!swapped;render()};
+clue.onchange=render;
+select();
+new ResizeObserver(draw).observe(el("paths"));
+</script>
+</body>
+</html>

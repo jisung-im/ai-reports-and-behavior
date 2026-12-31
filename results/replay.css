@@ -1,0 +1,61 @@
+/* The replay builders embed these rules so a saved HTML file works on its own. */
+:root {
+  --paper:#f6f6f1; --ink:#15333c; --muted:#50646b; --line:#d5e0dc;
+  --teal:#00685e; --orange:#a94c24; --blue:#21495c; --tint:#e5f1ec;
+  --surface:#fff; --track:#e3ebe7; --control:#a4b8b2;
+}
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+body {
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.5 "Segoe UI",system-ui,sans-serif; font-variant-numeric:tabular-nums;
+}
+main { max-width:1020px; margin:auto; padding:26px 26px 44px }
+.kicker { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--teal); font-weight:700 }
+h1,h2,p { margin:0 }
+h1 { font:600 clamp(28px,4.4vw,42px)/1.15 Georgia,serif; letter-spacing:-.025em; margin:8px 0 12px }
+h2 { font-size:20px; line-height:1.3 }
+p { color:var(--muted); max-width:880px }
+small,.small,.hint,footer { font-size:14px; color:var(--muted) }
+footer { margin-top:20px; border-top:1px solid var(--line); padding-top:6px }
+footer p { margin-top:9px }
+a { color:var(--teal); text-underline-offset:.2em }
+hr { border:0; border-top:1px solid var(--line); margin:14px 0 }
+.row,.bar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px }
+.bar .kicker { flex:1 }
+.row { font-size:15px; margin:9px 0 }
+.controls { margin:18px 0 15px; gap:10px }
+label { min-width:0; max-width:100%; font-size:14px; font-weight:600 }
+button,select {
+  background:var(--surface); color:var(--ink); border:1px solid var(--control); border-radius:7px;
+  font:600 14px/1.4 "Segoe UI",system-ui,sans-serif; cursor:pointer; padding:9px 12px; min-height:40px;
+}
+select { display:block; width:100%; margin-top:4px }
+button:disabled { opacity:.5; cursor:default }
+button:enabled:hover,select:hover { background:var(--tint); border-color:var(--teal) }
+:focus-visible { outline:3px solid var(--orange); outline-offset:3px }
+button.primary,button.secondary { color:white; background:var(--teal); border-color:transparent }
+button.secondary { background:var(--blue) }
+button:is(.primary,.secondary):enabled:hover { background:var(--ink); border-color:transparent }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:14px }
+article,.card { padding:18px 20px; border:1px solid var(--line); border-radius:12px; background:var(--surface) }
+article { --accent:var(--teal); border-top:4px solid var(--accent) }
+article+article { --accent:var(--orange) }
+.bits { font:700 25px Consolas,monospace; letter-spacing:2px; color:var(--accent) }
+.major { font-weight:700; font-size:24px }
+.track { height:9px; background:var(--track); position:relative; margin:6px 0 14px; border-radius:6px }
+.track span { height:100%; display:block; background:var(--accent); border-radius:inherit }
+.answer { padding:12px 15px; border-radius:9px; background:var(--tint); margin-top:14px }
+@media(max-width:720px) {
+  main { padding:16px 14px 28px }
+  .grid { grid-template-columns:1fr }
+  article,.card { padding:14px }
+  button,select { padding:8px 10px }
+}
+@media print {
+  body { background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact }
+  main { max-width:none; padding:0 }
+  button { display:none }
+  article,.card { break-inside:avoid }
+  .grid { grid-template-columns:1fr 1fr }
+}

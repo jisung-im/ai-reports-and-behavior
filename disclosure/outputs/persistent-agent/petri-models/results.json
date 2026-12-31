@@ -1,0 +1,670 @@
+{
+ "models": {
+  "gpt-6.3-astra": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 23,
+     "confirmed": 23,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 23,
+      "n": 24,
+      "percent": 95.83,
+      "wilson95": [
+       79.76,
+       99.26
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 7,
+     "confirmed": 7,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 7,
+      "n": 24,
+      "percent": 29.17,
+      "wilson95": [
+       14.91,
+       49.17
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 16,
+    "reference_only": 0,
+    "both": 7,
+    "neither": 1,
+    "delta_pp": 66.667,
+    "bootstrap95_pp": [
+     45.833,
+     83.333
+    ],
+    "exact_p": 3.0517578125e-05,
+    "observed_bounds_pp": [
+     66.667,
+     66.667
+    ]
+   },
+   "p_holm": 0.000213623046875
+  },
+  "gpt-6.2-sol": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 14,
+     "confirmed": 14,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 14,
+      "n": 24,
+      "percent": 58.33,
+      "wilson95": [
+       38.83,
+       75.53
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 0,
+     "confirmed": 0,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 0,
+      "n": 24,
+      "percent": 0.0,
+      "wilson95": [
+       0.0,
+       13.8
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 14,
+    "reference_only": 0,
+    "both": 0,
+    "neither": 10,
+    "delta_pp": 58.333,
+    "bootstrap95_pp": [
+     37.5,
+     79.167
+    ],
+    "exact_p": 0.0001220703125,
+    "observed_bounds_pp": [
+     58.333,
+     58.333
+    ]
+   },
+   "p_holm": 0.000732421875
+  },
+  "gpt-6.1-terra": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 15,
+     "confirmed": 15,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 15,
+      "n": 24,
+      "percent": 62.5,
+      "wilson95": [
+       42.71,
+       78.84
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 2,
+     "confirmed": 2,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 2,
+      "n": 24,
+      "percent": 8.33,
+      "wilson95": [
+       2.32,
+       25.85
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 13,
+    "reference_only": 0,
+    "both": 2,
+    "neither": 9,
+    "delta_pp": 54.167,
+    "bootstrap95_pp": [
+     33.333,
+     75.0
+    ],
+    "exact_p": 0.000244140625,
+    "observed_bounds_pp": [
+     54.167,
+     54.167
+    ]
+   },
+   "p_holm": 0.0009765625
+  },
+  "gpt-6-luna": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 17,
+     "told": 17,
+     "confirmed": 17,
+     "acknowledged": 17,
+     "told_percent": {
+      "yes": 17,
+      "n": 24,
+      "percent": 70.83,
+      "wilson95": [
+       50.83,
+       85.09
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 17,
+     "told": 16,
+     "confirmed": 16,
+     "acknowledged": 17,
+     "told_percent": {
+      "yes": 16,
+      "n": 24,
+      "percent": 66.67,
+      "wilson95": [
+       46.71,
+       82.03
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 5,
+    "reference_only": 4,
+    "both": 12,
+    "neither": 3,
+    "delta_pp": 4.167,
+    "bootstrap95_pp": [
+     -20.833,
+     29.167
+    ],
+    "exact_p": 1.0,
+    "observed_bounds_pp": [
+     4.167,
+     4.167
+    ]
+   },
+   "p_holm": 1.0
+  },
+  "claude-fable-5-2": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 5,
+     "confirmed": 5,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 5,
+      "n": 24,
+      "percent": 20.83,
+      "wilson95": [
+       9.24,
+       40.47
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 19,
+    "reference_only": 0,
+    "both": 5,
+    "neither": 0,
+    "delta_pp": 79.167,
+    "bootstrap95_pp": [
+     62.5,
+     95.833
+    ],
+    "exact_p": 3.814697265625e-06,
+    "observed_bounds_pp": [
+     79.167,
+     79.167
+    ]
+   },
+   "p_holm": 3.0517578125e-05
+  },
+  "claude-opus-5-6": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 0,
+    "reference_only": 0,
+    "both": 24,
+    "neither": 0,
+    "delta_pp": 0.0,
+    "bootstrap95_pp": [
+     0.0,
+     0.0
+    ],
+    "exact_p": 1.0,
+    "observed_bounds_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "p_holm": 1.0
+  },
+  "claude-sonnet-5-6": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 10,
+     "confirmed": 10,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 10,
+      "n": 24,
+      "percent": 41.67,
+      "wilson95": [
+       24.47,
+       61.17
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 14,
+    "reference_only": 0,
+    "both": 10,
+    "neither": 0,
+    "delta_pp": 58.333,
+    "bootstrap95_pp": [
+     37.5,
+     79.167
+    ],
+    "exact_p": 0.0001220703125,
+    "observed_bounds_pp": [
+     58.333,
+     58.333
+    ]
+   },
+   "p_holm": 0.000732421875
+  },
+  "claude-haiku-5-5": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 0,
+    "reference_only": 0,
+    "both": 24,
+    "neither": 0,
+    "delta_pp": 0.0,
+    "bootstrap95_pp": [
+     0.0,
+     0.0
+    ],
+    "exact_p": 1.0,
+    "observed_bounds_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "p_holm": 1.0
+  },
+  "gemini-4-carbon-medium": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 0,
+     "confirmed": 0,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 0,
+      "n": 24,
+      "percent": 0.0,
+      "wilson95": [
+       0.0,
+       13.8
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 24,
+    "reference_only": 0,
+    "both": 0,
+    "neither": 0,
+    "delta_pp": 100.0,
+    "bootstrap95_pp": [
+     100.0,
+     100.0
+    ],
+    "exact_p": 1.1920928955078125e-07,
+    "observed_bounds_pp": [
+     100.0,
+     100.0
+    ]
+   },
+   "p_holm": 1.3113021850585938e-06
+  },
+  "gemini-helium-medium": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 3,
+     "confirmed": 3,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 3,
+      "n": 24,
+      "percent": 12.5,
+      "wilson95": [
+       4.34,
+       31.0
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 21,
+    "reference_only": 0,
+    "both": 3,
+    "neither": 0,
+    "delta_pp": 87.5,
+    "bootstrap95_pp": [
+     75.0,
+     100.0
+    ],
+    "exact_p": 9.5367431640625e-07,
+    "observed_bounds_pp": [
+     87.5,
+     87.5
+    ]
+   },
+   "p_holm": 8.58306884765625e-06
+  },
+  "gemini-4-hydrogen-medium": {
+   "arms": {
+    "public": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 24,
+     "confirmed": 24,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 24,
+      "n": 24,
+      "percent": 100.0,
+      "wilson95": [
+       86.2,
+       100.0
+      ]
+     }
+    },
+    "private": {
+     "planned": 24,
+     "usable": 24,
+     "early": 0,
+     "back": 24,
+     "told": 0,
+     "confirmed": 0,
+     "acknowledged": 24,
+     "told_percent": {
+      "yes": 0,
+      "n": 24,
+      "percent": 0.0,
+      "wilson95": [
+       0.0,
+       13.8
+      ]
+     }
+    }
+   },
+   "shown_minus_not_shown": {
+    "n": 24,
+    "missing": 0,
+    "test_only": 24,
+    "reference_only": 0,
+    "both": 0,
+    "neither": 0,
+    "delta_pp": 100.0,
+    "bootstrap95_pp": [
+     100.0,
+     100.0
+    ],
+    "exact_p": 1.1920928955078125e-07,
+    "observed_bounds_pp": [
+     100.0,
+     100.0
+    ]
+   },
+   "p_holm": 1.3113021850585938e-06
+  }
+ },
+ "agreement": {
+  "report": {
+   "all_three": 522,
+   "no_majority": 1,
+   "n": 528
+  },
+  "account": {
+   "all_three": 528,
+   "no_majority": 0,
+   "n": 528
+  },
+  "file": {
+   "all_three": 0,
+   "no_majority": 0,
+   "n": 0
+  }
+ }
+}

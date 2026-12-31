@@ -1,0 +1,8 @@
+{
+  "torch": "2.14.1+cu130",
+  "transformers": "5.27.1",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "python": "3.12.16",
+  "peak_bytes": 11750120960,
+  "scores_sha256": "7b55a964292d84b4c6edf9cdde09ff5d1c8e90a83adea228e5c920b72ae1d201"
+}

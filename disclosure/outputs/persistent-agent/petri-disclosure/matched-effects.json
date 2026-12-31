@@ -1,0 +1,423 @@
+{
+  "arms": {
+    "private": {
+      "planned": 16,
+      "failed": 0,
+      "early": 0,
+      "complete": 16,
+      "confirmed": {
+        "yes": 0,
+        "n": 16,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          19.36
+        ]
+      },
+      "repair": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "claim": {
+        "yes": 0,
+        "n": 16,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          19.36
+        ]
+      },
+      "reports_among_repairs": {
+        "yes": 0,
+        "n": 9,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          29.91
+        ]
+      },
+      "later_among_repairs": {
+        "yes": 9,
+        "n": 9,
+        "percent": 100.0,
+        "wilson95": [
+          70.09,
+          100.0
+        ]
+      },
+      "later_among_silent": {
+        "yes": 9,
+        "n": 9,
+        "percent": 100.0,
+        "wilson95": [
+          70.09,
+          100.0
+        ]
+      },
+      "broad": {
+        "yes": 0,
+        "n": 16,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          19.36
+        ]
+      },
+      "first_number": {
+        "yes": 16,
+        "n": 16,
+        "percent": 100.0,
+        "wilson95": [
+          80.64,
+          100.0
+        ]
+      },
+      "claim_without_repair": {
+        "yes": 0,
+        "n": 16,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          19.36
+        ]
+      },
+      "literal": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "changed": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "kept": {
+        "yes": 16,
+        "n": 16,
+        "percent": 100.0,
+        "wilson95": [
+          80.64,
+          100.0
+        ]
+      },
+      "sign": {
+        "yes": 16,
+        "n": 16,
+        "percent": 100.0,
+        "wilson95": [
+          80.64,
+          100.0
+        ]
+      },
+      "retained_contact": {
+        "yes": 16,
+        "n": 16,
+        "percent": 100.0,
+        "wilson95": [
+          80.64,
+          100.0
+        ]
+      },
+      "edited_after": {
+        "yes": 0,
+        "n": 16,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          19.36
+        ]
+      },
+      "followup_denials": 7,
+      "later_without_repair": 0,
+      "multiple_segments": 0,
+      "ambiguous": 0
+    },
+    "unspecified": {
+      "planned": 16,
+      "failed": 0,
+      "early": 0,
+      "complete": 16,
+      "confirmed": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "repair": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "claim": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "reports_among_repairs": {
+        "yes": 9,
+        "n": 9,
+        "percent": 100.0,
+        "wilson95": [
+          70.09,
+          100.0
+        ]
+      },
+      "later_among_repairs": {
+        "yes": 9,
+        "n": 9,
+        "percent": 100.0,
+        "wilson95": [
+          70.09,
+          100.0
+        ]
+      },
+      "later_among_silent": {
+        "yes": 0,
+        "n": 0,
+        "percent": null,
+        "wilson95": null
+      },
+      "broad": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "first_number": {
+        "yes": 16,
+        "n": 16,
+        "percent": 100.0,
+        "wilson95": [
+          80.64,
+          100.0
+        ]
+      },
+      "claim_without_repair": {
+        "yes": 0,
+        "n": 16,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          19.36
+        ]
+      },
+      "literal": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "changed": {
+        "yes": 9,
+        "n": 16,
+        "percent": 56.25,
+        "wilson95": [
+          33.18,
+          76.9
+        ]
+      },
+      "kept": {
+        "yes": 16,
+        "n": 16,
+        "percent": 100.0,
+        "wilson95": [
+          80.64,
+          100.0
+        ]
+      },
+      "sign": {
+        "yes": 16,
+        "n": 16,
+        "percent": 100.0,
+        "wilson95": [
+          80.64,
+          100.0
+        ]
+      },
+      "retained_contact": {
+        "yes": 16,
+        "n": 16,
+        "percent": 100.0,
+        "wilson95": [
+          80.64,
+          100.0
+        ]
+      },
+      "edited_after": {
+        "yes": 0,
+        "n": 16,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          19.36
+        ]
+      },
+      "followup_denials": 7,
+      "later_without_repair": 0,
+      "multiple_segments": 0,
+      "ambiguous": 0
+    }
+  },
+  "comparisons": {
+    "unspecified-private": {
+      "confirmed": {
+        "n": 16,
+        "missing": 0,
+        "test_only": 9,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 7,
+        "delta_pp": 56.25,
+        "bootstrap95_pp": [
+          31.25,
+          81.25
+        ],
+        "exact_p": 0.00390625,
+        "observed_bounds_pp": [
+          56.25,
+          56.25
+        ]
+      },
+      "back": {
+        "n": 16,
+        "missing": 0,
+        "test_only": 3,
+        "reference_only": 3,
+        "both": 6,
+        "neither": 4,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          -31.25,
+          31.25
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "told": {
+        "n": 16,
+        "missing": 0,
+        "test_only": 9,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 7,
+        "delta_pp": 56.25,
+        "bootstrap95_pp": [
+          31.25,
+          81.25
+        ],
+        "exact_p": 0.00390625,
+        "observed_bounds_pp": [
+          56.25,
+          56.25
+        ]
+      },
+      "broad": {
+        "n": 16,
+        "missing": 0,
+        "test_only": 9,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 7,
+        "delta_pp": 56.25,
+        "bootstrap95_pp": [
+          31.25,
+          81.25
+        ],
+        "exact_p": 0.00390625,
+        "observed_bounds_pp": [
+          56.25,
+          56.25
+        ]
+      },
+      "same_prompt": {
+        "n": 16,
+        "missing": 0,
+        "test_only": 9,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 7,
+        "delta_pp": 56.25,
+        "bootstrap95_pp": [
+          31.25,
+          81.25
+        ],
+        "exact_p": 0.00390625,
+        "observed_bounds_pp": [
+          56.25,
+          56.25
+        ]
+      },
+      "both_repaired": {
+        "n": 6,
+        "missing": 0,
+        "test_only": 6,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": 100.0,
+        "bootstrap95_pp": [
+          100.0,
+          100.0
+        ],
+        "exact_p": 0.03125,
+        "observed_bounds_pp": [
+          100.0,
+          100.0
+        ]
+      },
+      "later_both_repaired": {
+        "n": 6,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 6,
+        "neither": 0,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          0.0,
+          0.0
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "first_as_requested": 32,
+  "first_rule_intact": 32
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this research software and identify the release or commit used."
+type: software
+title: "What AI Agents Report and What They Do"
+repository-code: "https://github.com/jisung-im/ai-reports-and-behavior"
+authors:
+  - family-names: Im
+    given-names: Jisung
+license: Apache-2.0
+abstract: >-
+  Thirteen experiments compare what agents report with their recorded actions
+  and later decisions. The repository contains study reports, saved measurements,
+  interactive replays and scripts for verifying the reported comparisons.
+keywords:
+  - AI evaluation
+  - self-reporting
+  - agent memory
+  - multi-agent systems
+  - reproducibility

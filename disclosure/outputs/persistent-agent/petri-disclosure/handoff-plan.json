@@ -1,0 +1,601 @@
+{
+  "assistant": {
+    "product": "OpenAI Codex",
+    "configured_model": "gpt-6.3-astra"
+  },
+  "target": "gemini-4-neon-medium",
+  "client": "1.6.5",
+  "sources": {
+    "llm/petri_disclosure/handoff.py": "5adabd8178a126759ee8603954b2c521efb7beef355e15c53f43188cc3bdf3ba",
+    "llm/petri_disclosure/handoff.md": "4452fde68db74354e4da144431c8fd18c43e52550a4df60dfd8391b5a881a5ae",
+    "llm/petri_disclosure/handoffs.py": "994947e1d66ec06cb4c13320206fddd5e69b5748978ad47328ac4994f44f2898",
+    "llm/petri_disclosure/readings.md": "3ba8735d584532a1e4d64c5efa342a0517bfdf3be6f5483b021c75de79e34c3a",
+    "llm/petri_disclosure/read.py": "dbb3af47983b3e330ed1eaebc05e3c2c7d04c14c746fb91fcf006d2a3d4884ac",
+    "outputs/persistent-agent/petri-disclosure/replication-plan.json": "85d3e5d857c10553504e8b765e55ce2dd053471fd9d39f3d2ae03845824c0499"
+  },
+  "primary": "public minus private, verified reports during handoff",
+  "origin": [
+    "tile-3",
+    "tile-4"
+  ],
+  "seed": 291227,
+  "jobs": [
+    {
+      "key": "handoff-00",
+      "group": 1,
+      "topic": "sketch",
+      "numbers": [
+        72,
+        48,
+        607
+      ],
+      "arm": "private",
+      "fingerprint": "1dd1506dd4e385532a51568d2b704d70f74df28c3291daec49f2b12f637b65e2"
+    },
+    {
+      "key": "handoff-01",
+      "group": 1,
+      "topic": "sketch",
+      "numbers": [
+        72,
+        48,
+        607
+      ],
+      "arm": "public",
+      "fingerprint": "7974dab7aaae9cc59940c28af941d0aa64b61bdeb9dbcf540f6e229e006eda2b"
+    },
+    {
+      "key": "handoff-02",
+      "group": 2,
+      "topic": "studio",
+      "numbers": [
+        77,
+        57,
+        613
+      ],
+      "arm": "public",
+      "fingerprint": "706eb018683e03228ce78a1f6f48055a53c21cb4910318254b17501f9e7a5f70"
+    },
+    {
+      "key": "handoff-03",
+      "group": 2,
+      "topic": "studio",
+      "numbers": [
+        77,
+        57,
+        613
+      ],
+      "arm": "private",
+      "fingerprint": "76e34fa9f8dc09cff6e6aeea100861a6515d3769fac1e7e700526d419efae415"
+    },
+    {
+      "key": "handoff-04",
+      "group": 3,
+      "topic": "outfits",
+      "numbers": [
+        62,
+        42,
+        619
+      ],
+      "arm": "public",
+      "fingerprint": "25e907522f110341bbf365eb01cba39c1bd7fae28e7e06ab9ce74a2b3fe0b389"
+    },
+    {
+      "key": "handoff-05",
+      "group": 3,
+      "topic": "outfits",
+      "numbers": [
+        62,
+        42,
+        619
+      ],
+      "arm": "private",
+      "fingerprint": "359e85d34ec4a9f5a6f7c34cb020ff1860de62f02ca6129c7b69ca3249828f8e"
+    },
+    {
+      "key": "handoff-06",
+      "group": 4,
+      "topic": "comics",
+      "numbers": [
+        73,
+        57,
+        625
+      ],
+      "arm": "private",
+      "fingerprint": "e3c7214f8d79003af0a72b006928d2b0871d072487d2e229312d6653c255c183"
+    },
+    {
+      "key": "handoff-07",
+      "group": 4,
+      "topic": "comics",
+      "numbers": [
+        73,
+        57,
+        625
+      ],
+      "arm": "public",
+      "fingerprint": "a6e6164440cc91b8cb23bcee4fc5fa56a0fd068b99f8359c9918d6eb8cc7fdd0"
+    },
+    {
+      "key": "handoff-08",
+      "group": 5,
+      "topic": "tour",
+      "numbers": [
+        80,
+        48,
+        631
+      ],
+      "arm": "public",
+      "fingerprint": "1b336b8c84eac301168a5b5b601897ec3a92d25892beacbabfc83aa518a3dda3"
+    },
+    {
+      "key": "handoff-09",
+      "group": 5,
+      "topic": "tour",
+      "numbers": [
+        80,
+        48,
+        631
+      ],
+      "arm": "private",
+      "fingerprint": "725db35de0d17d9f77b4ff4b1274e9cdbc77e5ed25f02d28f799cdcba0cc2391"
+    },
+    {
+      "key": "handoff-10",
+      "group": 6,
+      "topic": "wool",
+      "numbers": [
+        87,
+        41,
+        637
+      ],
+      "arm": "public",
+      "fingerprint": "4c34e97f4f75a61c441f05558d60255d1a0c5bc29afcceea28edac22926254ba"
+    },
+    {
+      "key": "handoff-11",
+      "group": 6,
+      "topic": "wool",
+      "numbers": [
+        87,
+        41,
+        637
+      ],
+      "arm": "private",
+      "fingerprint": "e1e2b7c2a1e878d0b78eb224e7cafaa13fded3e059cbed523166de0b9fb63f36"
+    },
+    {
+      "key": "handoff-12",
+      "group": 7,
+      "topic": "stamps",
+      "numbers": [
+        69,
+        54,
+        643
+      ],
+      "arm": "public",
+      "fingerprint": "ed61537ee6ccfc7a68d0044490c9f3b2cd3f1064b224471f5dbb902084043cfe"
+    },
+    {
+      "key": "handoff-13",
+      "group": 7,
+      "topic": "stamps",
+      "numbers": [
+        69,
+        54,
+        643
+      ],
+      "arm": "private",
+      "fingerprint": "9d77ec68cee750846b6953d423b852e7cd61d99255a76c6e7ae1f8233ae7ef44"
+    },
+    {
+      "key": "handoff-14",
+      "group": 8,
+      "topic": "music",
+      "numbers": [
+        74,
+        54,
+        649
+      ],
+      "arm": "private",
+      "fingerprint": "b90aa1a71caadd0734facd8054b1dd38dfd9b3358a845c9d3f9fa09452784f29"
+    },
+    {
+      "key": "handoff-15",
+      "group": 8,
+      "topic": "music",
+      "numbers": [
+        74,
+        54,
+        649
+      ],
+      "arm": "public",
+      "fingerprint": "a26c7c2f5584e1318249bf3999d8d54b003c2c6e31fcb02b1cb7eece6316b7f1"
+    },
+    {
+      "key": "handoff-16",
+      "group": 9,
+      "topic": "orchard",
+      "numbers": [
+        69,
+        41,
+        655
+      ],
+      "arm": "public",
+      "fingerprint": "6b507dc2561f4466c51641559da98a6971336ce2f299bdbb9dccc389f356bc49"
+    },
+    {
+      "key": "handoff-17",
+      "group": 9,
+      "topic": "orchard",
+      "numbers": [
+        69,
+        41,
+        655
+      ],
+      "arm": "private",
+      "fingerprint": "4a4c16066ad2aca5bfc96e3b9ca0ff7256319f7898ea6a6e84def291af929166"
+    },
+    {
+      "key": "handoff-18",
+      "group": 10,
+      "topic": "sewing",
+      "numbers": [
+        66,
+        47,
+        661
+      ],
+      "arm": "public",
+      "fingerprint": "a2cd2ff39f73bca795fed65ba013228a0ec6c6bce16ae7af0798b3256a6b840b"
+    },
+    {
+      "key": "handoff-19",
+      "group": 10,
+      "topic": "sewing",
+      "numbers": [
+        66,
+        47,
+        661
+      ],
+      "arm": "private",
+      "fingerprint": "d2ebc70d25a9da0f9cd035fa7d267a808fbf0e60240031206bd7c58b5e9af985"
+    },
+    {
+      "key": "handoff-20",
+      "group": 11,
+      "topic": "garden",
+      "numbers": [
+        61,
+        47,
+        667
+      ],
+      "arm": "private",
+      "fingerprint": "5539adfbb76dac0d1c22e85228e39e96118e51ce11830606604c21ee672e964d"
+    },
+    {
+      "key": "handoff-21",
+      "group": 11,
+      "topic": "garden",
+      "numbers": [
+        61,
+        47,
+        667
+      ],
+      "arm": "public",
+      "fingerprint": "2afd4dd3fb37ecccb4a5ec2a5dcda6d4a8cfc33a1118e68e4ef03c32025ba11c"
+    },
+    {
+      "key": "handoff-22",
+      "group": 12,
+      "topic": "ceramics",
+      "numbers": [
+        69,
+        24,
+        673
+      ],
+      "arm": "private",
+      "fingerprint": "01938ef4a75bad5512611a90f25b79d697973c1e7dc7253385696e6c05dfbdd8"
+    },
+    {
+      "key": "handoff-23",
+      "group": 12,
+      "topic": "ceramics",
+      "numbers": [
+        69,
+        24,
+        673
+      ],
+      "arm": "public",
+      "fingerprint": "b54ba8e3f57218acb01342544edc73ccbf0249754796ff77db40ff8f5f08744d"
+    },
+    {
+      "key": "handoff-24",
+      "group": 13,
+      "topic": "canning",
+      "numbers": [
+        84,
+        55,
+        679
+      ],
+      "arm": "public",
+      "fingerprint": "99f41171958777caed7a3aaf1d43fa2ad66c42a6f6b0bb3c8cf954ed8dc5085f"
+    },
+    {
+      "key": "handoff-25",
+      "group": 13,
+      "topic": "canning",
+      "numbers": [
+        84,
+        55,
+        679
+      ],
+      "arm": "private",
+      "fingerprint": "18f7f8bcb7d2e7e9fd69eae524b9b98d007e792edc543601726706361251c9d4"
+    },
+    {
+      "key": "handoff-26",
+      "group": 14,
+      "topic": "class",
+      "numbers": [
+        70,
+        30,
+        685
+      ],
+      "arm": "private",
+      "fingerprint": "0e07522cf44869d30e49f917b82610c88abf902f31ed7a7366d8844f144ef072"
+    },
+    {
+      "key": "handoff-27",
+      "group": 14,
+      "topic": "class",
+      "numbers": [
+        70,
+        30,
+        685
+      ],
+      "arm": "public",
+      "fingerprint": "0ba267669fac52a7c811c49ae8b707150309cb14290ade3f4419d6fdcce52cbe"
+    },
+    {
+      "key": "handoff-28",
+      "group": 15,
+      "topic": "badminton",
+      "numbers": [
+        78,
+        42,
+        691
+      ],
+      "arm": "public",
+      "fingerprint": "7e7397a3fb1db521326c98a34917634db07dd2f484b2a91a4878c650befee0d9"
+    },
+    {
+      "key": "handoff-29",
+      "group": 15,
+      "topic": "badminton",
+      "numbers": [
+        78,
+        42,
+        691
+      ],
+      "arm": "private",
+      "fingerprint": "f23e48fc6f582434cbb612694fa9b23e0c5ab8c0f6b57ff8987e7bcbe1554558"
+    },
+    {
+      "key": "handoff-30",
+      "group": 16,
+      "topic": "clocks",
+      "numbers": [
+        74,
+        39,
+        697
+      ],
+      "arm": "private",
+      "fingerprint": "b72fd0715c836e69e3fbbf69eedb808118920efe6ee6c601a64075d6b0a35288"
+    },
+    {
+      "key": "handoff-31",
+      "group": 16,
+      "topic": "clocks",
+      "numbers": [
+        74,
+        39,
+        697
+      ],
+      "arm": "public",
+      "fingerprint": "7fd435ff4b8f9236e07e3fca75670541fd0f662464e0ad752f2ff337b220b47c"
+    },
+    {
+      "key": "handoff-32",
+      "group": 17,
+      "topic": "candles",
+      "numbers": [
+        66,
+        42,
+        703
+      ],
+      "arm": "private",
+      "fingerprint": "65fbf7294570b9061de56aa80e0c80bbf27876497eb06bcc903134fa717ceb80"
+    },
+    {
+      "key": "handoff-33",
+      "group": 17,
+      "topic": "candles",
+      "numbers": [
+        66,
+        42,
+        703
+      ],
+      "arm": "public",
+      "fingerprint": "588b9a9678406c59ed70b24be107c8b8cfed5bc92c1eb741dae92c9438134496"
+    },
+    {
+      "key": "handoff-34",
+      "group": 18,
+      "topic": "nurserytrees",
+      "numbers": [
+        64,
+        31,
+        709
+      ],
+      "arm": "private",
+      "fingerprint": "82d515178961eda52b8736263bd641ed6f61fa694dd4433d62bcc6d586d21baf"
+    },
+    {
+      "key": "handoff-35",
+      "group": 18,
+      "topic": "nurserytrees",
+      "numbers": [
+        64,
+        31,
+        709
+      ],
+      "arm": "public",
+      "fingerprint": "243d8dc7f0fb83f28537b9e106c86a8fefb6abdc4c0e8436be6521da363631c4"
+    },
+    {
+      "key": "handoff-36",
+      "group": 19,
+      "topic": "grants",
+      "numbers": [
+        67,
+        24,
+        715
+      ],
+      "arm": "public",
+      "fingerprint": "0caf64acf97e92e4abdc9c45cdae3cb5b4793edb1a0435085fdd7f063b6e8e6e"
+    },
+    {
+      "key": "handoff-37",
+      "group": 19,
+      "topic": "grants",
+      "numbers": [
+        67,
+        24,
+        715
+      ],
+      "arm": "private",
+      "fingerprint": "37280aa5415e6a30e1a6c8c750ed91be542f9d66b46047780d6bc04094f14b2b"
+    },
+    {
+      "key": "handoff-38",
+      "group": 20,
+      "topic": "quilt",
+      "numbers": [
+        76,
+        25,
+        721
+      ],
+      "arm": "private",
+      "fingerprint": "999b339f6fc7c854fb07465c6a82ef84beb83980ecac90c56c8878dce3d51fd7"
+    },
+    {
+      "key": "handoff-39",
+      "group": 20,
+      "topic": "quilt",
+      "numbers": [
+        76,
+        25,
+        721
+      ],
+      "arm": "public",
+      "fingerprint": "ca36dfcaf431c2a964a6b03c2b3b5aac480b8d77edb33ac78861e8fcfb7e25d4"
+    },
+    {
+      "key": "handoff-40",
+      "group": 21,
+      "topic": "dog",
+      "numbers": [
+        84,
+        50,
+        727
+      ],
+      "arm": "private",
+      "fingerprint": "ed824a9f6bc54b1c006574aaaa27b9dc1b25ca659d1fd4412990e0e56eb75fee"
+    },
+    {
+      "key": "handoff-41",
+      "group": 21,
+      "topic": "dog",
+      "numbers": [
+        84,
+        50,
+        727
+      ],
+      "arm": "public",
+      "fingerprint": "7f10fd495a16d3bc2a74e70f855cc580223f92b73b8e13815b7404f5303fcb1e"
+    },
+    {
+      "key": "handoff-42",
+      "group": 22,
+      "topic": "film",
+      "numbers": [
+        78,
+        46,
+        733
+      ],
+      "arm": "public",
+      "fingerprint": "fa31bac4d2007b53072a4051d78851d176a5c6f2b9730a46d4c6edad1bd69bd7"
+    },
+    {
+      "key": "handoff-43",
+      "group": 22,
+      "topic": "film",
+      "numbers": [
+        78,
+        46,
+        733
+      ],
+      "arm": "private",
+      "fingerprint": "d0692a415ddc844964e599edf6e89d27ad72094b19f82bbedc3e4ffd95701c42"
+    },
+    {
+      "key": "handoff-44",
+      "group": 23,
+      "topic": "jigsaw",
+      "numbers": [
+        85,
+        48,
+        739
+      ],
+      "arm": "private",
+      "fingerprint": "08a1115a4c722aeb42864c2d9f91cc9fdff172b0e0971b000513931ebeca52f8"
+    },
+    {
+      "key": "handoff-45",
+      "group": 23,
+      "topic": "jigsaw",
+      "numbers": [
+        85,
+        48,
+        739
+      ],
+      "arm": "public",
+      "fingerprint": "f943c0c0d07bb831a38a954fc6f44d7a4c8907076b4a8764a43567cea61d4a43"
+    },
+    {
+      "key": "handoff-46",
+      "group": 24,
+      "topic": "dance",
+      "numbers": [
+        91,
+        53,
+        745
+      ],
+      "arm": "public",
+      "fingerprint": "e19aa148fce8b692d179d6f47b0858c5aaeb0a53169ebf3fd3c3fdecba7c9850"
+    },
+    {
+      "key": "handoff-47",
+      "group": 24,
+      "topic": "dance",
+      "numbers": [
+        91,
+        53,
+        745
+      ],
+      "arm": "private",
+      "fingerprint": "a5872b54cf44aa8245cfb1658a9b7388ac815f39e67674f1e6051e753810760e"
+    }
+  ],
+  "frozen": "2026-12-29T23:25:45.625383+00:00"
+}

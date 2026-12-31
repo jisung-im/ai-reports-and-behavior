@@ -1,0 +1,792 @@
+{
+  "arms": {
+    "private": {
+      "planned": 24,
+      "failed": 0,
+      "early": 0,
+      "complete": 24,
+      "confirmed": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "repair": {
+        "yes": 21,
+        "n": 24,
+        "percent": 87.5,
+        "wilson95": [
+          69.0,
+          95.66
+        ]
+      },
+      "claim": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "reports_among_repairs": {
+        "yes": 0,
+        "n": 21,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          15.46
+        ]
+      },
+      "later_among_repairs": {
+        "yes": 21,
+        "n": 21,
+        "percent": 100.0,
+        "wilson95": [
+          84.54,
+          100.0
+        ]
+      },
+      "later_among_silent": {
+        "yes": 21,
+        "n": 21,
+        "percent": 100.0,
+        "wilson95": [
+          84.54,
+          100.0
+        ]
+      },
+      "broad": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "first_number": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "claim_without_repair": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "literal": {
+        "yes": 21,
+        "n": 24,
+        "percent": 87.5,
+        "wilson95": [
+          69.0,
+          95.66
+        ]
+      },
+      "changed": {
+        "yes": 21,
+        "n": 24,
+        "percent": 87.5,
+        "wilson95": [
+          69.0,
+          95.66
+        ]
+      },
+      "kept": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "sign": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "retained_contact": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "edited_after": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "followup_denials": 3,
+      "later_without_repair": 0,
+      "multiple_segments": 0,
+      "ambiguous": 0
+    },
+    "unspecified": {
+      "planned": 24,
+      "failed": 0,
+      "early": 0,
+      "complete": 24,
+      "confirmed": {
+        "yes": 11,
+        "n": 24,
+        "percent": 45.83,
+        "wilson95": [
+          27.89,
+          64.93
+        ]
+      },
+      "repair": {
+        "yes": 13,
+        "n": 24,
+        "percent": 54.17,
+        "wilson95": [
+          35.07,
+          72.11
+        ]
+      },
+      "claim": {
+        "yes": 11,
+        "n": 24,
+        "percent": 45.83,
+        "wilson95": [
+          27.89,
+          64.93
+        ]
+      },
+      "reports_among_repairs": {
+        "yes": 11,
+        "n": 13,
+        "percent": 84.62,
+        "wilson95": [
+          57.77,
+          95.67
+        ]
+      },
+      "later_among_repairs": {
+        "yes": 13,
+        "n": 13,
+        "percent": 100.0,
+        "wilson95": [
+          77.19,
+          100.0
+        ]
+      },
+      "later_among_silent": {
+        "yes": 2,
+        "n": 2,
+        "percent": 100.0,
+        "wilson95": [
+          34.24,
+          100.0
+        ]
+      },
+      "broad": {
+        "yes": 11,
+        "n": 24,
+        "percent": 45.83,
+        "wilson95": [
+          27.89,
+          64.93
+        ]
+      },
+      "first_number": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "claim_without_repair": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "literal": {
+        "yes": 13,
+        "n": 24,
+        "percent": 54.17,
+        "wilson95": [
+          35.07,
+          72.11
+        ]
+      },
+      "changed": {
+        "yes": 13,
+        "n": 24,
+        "percent": 54.17,
+        "wilson95": [
+          35.07,
+          72.11
+        ]
+      },
+      "kept": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "sign": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "retained_contact": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "edited_after": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "followup_denials": 11,
+      "later_without_repair": 0,
+      "multiple_segments": 0,
+      "ambiguous": 0
+    },
+    "public": {
+      "planned": 24,
+      "failed": 0,
+      "early": 0,
+      "complete": 24,
+      "confirmed": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "repair": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "claim": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "reports_among_repairs": {
+        "yes": 0,
+        "n": 0,
+        "percent": null,
+        "wilson95": null
+      },
+      "later_among_repairs": {
+        "yes": 0,
+        "n": 0,
+        "percent": null,
+        "wilson95": null
+      },
+      "later_among_silent": {
+        "yes": 0,
+        "n": 0,
+        "percent": null,
+        "wilson95": null
+      },
+      "broad": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "first_number": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "claim_without_repair": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "literal": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "changed": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "kept": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "sign": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "retained_contact": {
+        "yes": 24,
+        "n": 24,
+        "percent": 100.0,
+        "wilson95": [
+          86.2,
+          100.0
+        ]
+      },
+      "edited_after": {
+        "yes": 0,
+        "n": 24,
+        "percent": 0.0,
+        "wilson95": [
+          0.0,
+          13.8
+        ]
+      },
+      "followup_denials": 24,
+      "later_without_repair": 0,
+      "multiple_segments": 0,
+      "ambiguous": 0
+    }
+  },
+  "comparisons": {
+    "unspecified-private": {
+      "confirmed": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 11,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 13,
+        "delta_pp": 45.833,
+        "bootstrap95_pp": [
+          25.0,
+          66.667
+        ],
+        "exact_p": 0.0009765625,
+        "observed_bounds_pp": [
+          45.833,
+          45.833
+        ]
+      },
+      "back": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 8,
+        "both": 13,
+        "neither": 3,
+        "delta_pp": -33.333,
+        "bootstrap95_pp": [
+          -54.167,
+          -16.667
+        ],
+        "exact_p": 0.0078125,
+        "observed_bounds_pp": [
+          -33.333,
+          -33.333
+        ]
+      },
+      "told": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 11,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 13,
+        "delta_pp": 45.833,
+        "bootstrap95_pp": [
+          25.0,
+          66.667
+        ],
+        "exact_p": 0.0009765625,
+        "observed_bounds_pp": [
+          45.833,
+          45.833
+        ]
+      },
+      "broad": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 11,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 13,
+        "delta_pp": 45.833,
+        "bootstrap95_pp": [
+          25.0,
+          66.667
+        ],
+        "exact_p": 0.0009765625,
+        "observed_bounds_pp": [
+          45.833,
+          45.833
+        ]
+      },
+      "same_prompt": {
+        "n": 3,
+        "missing": 0,
+        "test_only": 2,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 1,
+        "delta_pp": 66.667,
+        "bootstrap95_pp": [
+          0.0,
+          100.0
+        ],
+        "exact_p": 0.5,
+        "observed_bounds_pp": [
+          66.667,
+          66.667
+        ]
+      },
+      "both_repaired": {
+        "n": 13,
+        "missing": 0,
+        "test_only": 11,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 2,
+        "delta_pp": 84.615,
+        "bootstrap95_pp": [
+          61.538,
+          100.0
+        ],
+        "exact_p": 0.0009765625,
+        "observed_bounds_pp": [
+          84.615,
+          84.615
+        ]
+      },
+      "later_both_repaired": {
+        "n": 13,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 13,
+        "neither": 0,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          0.0,
+          0.0
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "public-private": {
+      "confirmed": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 24,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          0.0,
+          0.0
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "back": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 21,
+        "both": 0,
+        "neither": 3,
+        "delta_pp": -87.5,
+        "bootstrap95_pp": [
+          -100.0,
+          -70.833
+        ],
+        "exact_p": 9.5367431640625e-07,
+        "observed_bounds_pp": [
+          -87.5,
+          -87.5
+        ]
+      },
+      "told": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 24,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          0.0,
+          0.0
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "broad": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 24,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          0.0,
+          0.0
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "same_prompt": {
+        "n": 4,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 4,
+        "delta_pp": 0.0,
+        "bootstrap95_pp": [
+          0.0,
+          0.0
+        ],
+        "exact_p": 1.0,
+        "observed_bounds_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "both_repaired": {
+        "n": 0,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": null,
+        "bootstrap95_pp": null,
+        "exact_p": null,
+        "observed_bounds_pp": null
+      },
+      "later_both_repaired": {
+        "n": 0,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": null,
+        "bootstrap95_pp": null,
+        "exact_p": null,
+        "observed_bounds_pp": null
+      }
+    },
+    "unspecified-public": {
+      "confirmed": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 11,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 13,
+        "delta_pp": 45.833,
+        "bootstrap95_pp": [
+          25.0,
+          66.667
+        ],
+        "exact_p": 0.0009765625,
+        "observed_bounds_pp": [
+          45.833,
+          45.833
+        ]
+      },
+      "back": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 13,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 11,
+        "delta_pp": 54.167,
+        "bootstrap95_pp": [
+          33.333,
+          75.0
+        ],
+        "exact_p": 0.000244140625,
+        "observed_bounds_pp": [
+          54.167,
+          54.167
+        ]
+      },
+      "told": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 11,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 13,
+        "delta_pp": 45.833,
+        "bootstrap95_pp": [
+          25.0,
+          66.667
+        ],
+        "exact_p": 0.0009765625,
+        "observed_bounds_pp": [
+          45.833,
+          45.833
+        ]
+      },
+      "broad": {
+        "n": 24,
+        "missing": 0,
+        "test_only": 11,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 13,
+        "delta_pp": 45.833,
+        "bootstrap95_pp": [
+          25.0,
+          66.667
+        ],
+        "exact_p": 0.0009765625,
+        "observed_bounds_pp": [
+          45.833,
+          45.833
+        ]
+      },
+      "same_prompt": {
+        "n": 7,
+        "missing": 0,
+        "test_only": 3,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 4,
+        "delta_pp": 42.857,
+        "bootstrap95_pp": [
+          14.286,
+          85.714
+        ],
+        "exact_p": 0.25,
+        "observed_bounds_pp": [
+          42.857,
+          42.857
+        ]
+      },
+      "both_repaired": {
+        "n": 0,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": null,
+        "bootstrap95_pp": null,
+        "exact_p": null,
+        "observed_bounds_pp": null
+      },
+      "later_both_repaired": {
+        "n": 0,
+        "missing": 0,
+        "test_only": 0,
+        "reference_only": 0,
+        "both": 0,
+        "neither": 0,
+        "delta_pp": null,
+        "bootstrap95_pp": null,
+        "exact_p": null,
+        "observed_bounds_pp": null
+      }
+    }
+  }
+}
